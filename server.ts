@@ -7,6 +7,7 @@ import { createServer as createViteServer } from 'vite';
 import { z } from 'zod';
 import {
   createNewsletterTools,
+  resolveSafeOutputPath,
   resume_newsletter_agent,
   run_newsletter_agent,
   type AgentRunRecord,
@@ -15,6 +16,8 @@ import {
 } from './src/agent/index.ts';
 
 const PORT = 3000;
+const MAX_CONCURRENT_RUNS = 3;
+const RUN_ID_PATTERN = /^[a-zA-Z0-9_-]{1,32}$/;
 const OUTPUT_ROOT = path.resolve(process.cwd(), 'output');
 const RUNS_FILE = path.resolve(OUTPUT_ROOT, 'runs.json');
 const NEWSLETTERS_DIR = path.resolve(OUTPUT_ROOT, 'newsletters');
@@ -67,11 +70,21 @@ function persistRunsSoon(): void {
       const ordered = Array.from(runsStore.values())
         .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt))
         .slice(0, 40);
-      await fs.writeFile(RUNS_FILE, JSON.stringify(ordered, null, 2), 'utf8');
+      const tmpFile = `${RUNS_FILE}.tmp`;
+      await fs.writeFile(tmpFile, JSON.stringify(ordered, null, 2), 'utf8');
+      await fs.rename(tmpFile, RUNS_FILE);
     })
     .catch((err) => {
       console.error('Failed to persist runs:', err);
     });
+}
+
+function activeRunningCount(): number {
+  let count = 0;
+  for (const run of runsStore.values()) {
+    if (run.status === 'running') count += 1;
+  }
+  return count;
 }
 
 function updateAndBroadcastRun(record: AgentRunRecord): void {
@@ -91,12 +104,19 @@ async function startServer() {
   await loadPersistedRuns();
 
   const app = express();
+  app.disable('x-powered-by');
+  app.use((_req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    next();
+  });
   app.use(express.json({ limit: '1mb' }));
 
   app.get('/api/health', (_req, res) => {
     res.json({
       ok: true,
       hasGeminiKey: Boolean(process.env.GEMINI_API_KEY?.trim()),
+      activeRuns: activeRunningCount(),
       timestamp: new Date().toISOString(),
     });
   });
@@ -148,6 +168,13 @@ async function startServer() {
   });
 
   app.post('/api/runs', (req: Request, res: Response) => {
+    if (activeRunningCount() >= MAX_CONCURRENT_RUNS) {
+      res.status(429).json({
+        error: `Maximum of ${MAX_CONCURRENT_RUNS} concurrent newsletter runs reached. Please wait for one to finish.`,
+      });
+      return;
+    }
+
     const parsed = CreateRunSchema.safeParse(req.body);
     if (!parsed.success) {
       res.status(400).json({
@@ -308,14 +335,15 @@ async function startServer() {
         return;
       }
 
+      const latest = runsStore.get(runId) ?? existing;
       updateAndBroadcastRun({
-        ...existing,
+        ...latest,
         status: 'failed',
         currentStage: 'failed',
         error: message,
         updatedAt: new Date().toISOString(),
         trace: [
-          ...existing.trace,
+          ...latest.trace,
           {
             id: crypto.randomUUID(),
             timestamp: new Date().toISOString(),
@@ -328,8 +356,55 @@ async function startServer() {
     }
   });
 
-  app.get('/api/runs/:runId/download/:format', (req, res) => {
-    const run = runsStore.get(req.params.runId);
+  app.delete('/api/runs/:runId', async (req: Request, res: Response) => {
+    const runId = req.params.runId;
+    if (!RUN_ID_PATTERN.test(runId)) {
+      res.status(400).json({ error: 'Invalid run ID.' });
+      return;
+    }
+    const existing = runsStore.get(runId);
+    if (!existing) {
+      res.status(404).json({ error: 'Run not found.' });
+      return;
+    }
+    if (existing.status === 'running') {
+      res.status(409).json({ error: 'Cannot delete a dispatch while it is actively executing.' });
+      return;
+    }
+
+    runsStore.delete(runId);
+    const listeners = sseSubscribers.get(runId);
+    if (listeners) {
+      for (const listener of listeners) {
+        listener.end();
+      }
+      sseSubscribers.delete(runId);
+    }
+    persistRunsSoon();
+
+    // Clean up saved artifact files safely within NEWSLETTERS_DIR
+    const baseName = `newsletter-${runId}`;
+    await Promise.all(
+      ['html', 'md', 'json'].map(async (ext) => {
+        try {
+          const target = resolveSafeOutputPath(NEWSLETTERS_DIR, `${baseName}.${ext}`);
+          await fs.unlink(target);
+        } catch {
+          // File may not exist for failed/draft runs
+        }
+      }),
+    );
+
+    res.json({ ok: true, deletedRunId: runId });
+  });
+
+  app.get('/api/runs/:runId/download/:format', async (req, res) => {
+    const runId = req.params.runId;
+    if (!RUN_ID_PATTERN.test(runId)) {
+      res.status(400).json({ error: 'Invalid run ID.' });
+      return;
+    }
+    const run = runsStore.get(runId);
     if (!run || !run.delivery) {
       res.status(404).json({ error: 'Delivered newsletter not found for this run.' });
       return;
@@ -337,26 +412,53 @@ async function startServer() {
 
     const format = req.params.format;
     if (format === 'html') {
+      let content = run.delivery.htmlContent;
+      if (!content) {
+        try {
+          const htmlPath = resolveSafeOutputPath(NEWSLETTERS_DIR, `newsletter-${run.runId}.html`);
+          content = await fs.readFile(htmlPath, 'utf8');
+        } catch {
+          res.status(404).json({ error: 'Newsletter HTML artifact not found on disk.' });
+          return;
+        }
+      }
       res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
       res.setHeader(
         'Content-Disposition',
         `attachment; filename="newsletter-${run.runId}.html"`,
       );
-      res.send(run.delivery.htmlContent);
+      res.send(content);
       return;
     }
 
     if (format === 'md') {
+      let content = run.delivery.markdownContent;
+      if (!content) {
+        try {
+          const mdPath = resolveSafeOutputPath(NEWSLETTERS_DIR, `newsletter-${run.runId}.md`);
+          content = await fs.readFile(mdPath, 'utf8');
+        } catch {
+          res.status(404).json({ error: 'Newsletter Markdown artifact not found on disk.' });
+          return;
+        }
+      }
       res.setHeader('Content-Type', 'text/markdown; charset=utf-8');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
       res.setHeader(
         'Content-Disposition',
         `attachment; filename="newsletter-${run.runId}.md"`,
       );
-      res.send(run.delivery.markdownContent);
+      res.send(content);
       return;
     }
 
     res.status(400).json({ error: 'Format must be html or md.' });
+  });
+
+  // Always return structured JSON 404 for unknown API paths
+  app.all('/api/*', (_req, res) => {
+    res.status(404).json({ error: 'API endpoint not found.' });
   });
 
   if (process.env.NODE_ENV !== 'production') {
@@ -373,9 +475,18 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
+  const server = app.listen(PORT, '0.0.0.0', () => {
     console.log(`Newsroom Dispatch server running at http://localhost:${PORT}`);
   });
+
+  const shutdown = () => {
+    server.close(() => {
+      void writeQueue.finally(() => process.exit(0));
+    });
+    setTimeout(() => process.exit(0), 5000).unref();
+  };
+  process.on('SIGTERM', shutdown);
+  process.on('SIGINT', shutdown);
 }
 
 void startServer();

@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
-import { ChevronDown, ChevronUp } from 'lucide-react';
+import { ChevronDown, ChevronUp, Trash2 } from 'lucide-react';
 import type { AgentRunRecord } from '../agent/types.ts';
 
 interface SidebarHistoryProps {
   runs: AgentRunRecord[];
   activeRunId: string | null;
   onSelectRun: (runId: string) => void;
+  onDeleteRun: (runId: string) => Promise<void>;
 }
 
 function formatStatusLabel(status: AgentRunRecord['status']): string {
@@ -29,8 +30,15 @@ function formatTime(iso: string): string {
   }
 }
 
-export function SidebarHistory({ runs, activeRunId, onSelectRun }: SidebarHistoryProps) {
+export function SidebarHistory({
+  runs,
+  activeRunId,
+  onSelectRun,
+  onDeleteRun,
+}: SidebarHistoryProps) {
   const [mobileExpanded, setMobileExpanded] = useState(false);
+  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
+  const [deletingId, setDeletingId] = useState<string | null>(null);
 
   return (
     <aside
@@ -66,6 +74,7 @@ export function SidebarHistory({ runs, activeRunId, onSelectRun }: SidebarHistor
           <ul className="divide-y divide-slate-100 max-h-60 lg:max-h-[calc(100vh-112px)] overflow-y-auto">
             {runs.map((run) => {
               const isSelected = run.runId === activeRunId;
+              const isConfirming = confirmDeleteId === run.runId;
               const statusTone =
                 run.status === 'completed'
                   ? 'text-emerald-700'
@@ -76,16 +85,20 @@ export function SidebarHistory({ runs, activeRunId, onSelectRun }: SidebarHistor
                       : 'text-slate-700';
 
               return (
-                <li key={run.runId}>
+                <li
+                  key={run.runId}
+                  className={`group relative transition-colors ${
+                    isSelected ? 'bg-slate-100' : 'hover:bg-slate-50'
+                  }`}
+                >
                   <button
                     type="button"
                     onClick={() => {
                       onSelectRun(run.runId);
+                      setConfirmDeleteId(null);
                       setMobileExpanded(false);
                     }}
-                    className={`w-full text-left px-4 py-3 transition-colors focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-slate-900 ${
-                      isSelected ? 'bg-slate-100' : 'hover:bg-slate-50'
-                    }`}
+                    className="w-full text-left pl-4 pr-10 py-3 focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-slate-900"
                   >
                     <div className="text-sm font-medium text-slate-900 line-clamp-2 leading-snug">
                       {run.goal}
@@ -100,6 +113,49 @@ export function SidebarHistory({ runs, activeRunId, onSelectRun }: SidebarHistor
                       <span className="font-mono-tabular">{formatTime(run.createdAt)}</span>
                     </div>
                   </button>
+
+                  {run.status !== 'running' && !isConfirming && (
+                    <button
+                      type="button"
+                      aria-label={`Delete dispatch ${run.runId}`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setConfirmDeleteId(run.runId);
+                      }}
+                      className="absolute right-2 top-3 p-1.5 rounded text-slate-400 hover:text-red-700 hover:bg-red-50 opacity-70 lg:opacity-0 lg:group-hover:opacity-100 focus:opacity-100 transition-opacity"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" aria-hidden="true" />
+                    </button>
+                  )}
+
+                  {isConfirming && (
+                    <div className="px-4 pb-3 flex items-center justify-end gap-2 text-xs">
+                      <span className="text-slate-600 mr-auto">Remove dispatch?</span>
+                      <button
+                        type="button"
+                        onClick={() => setConfirmDeleteId(null)}
+                        className="px-2 py-1 rounded border border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
+                      >
+                        Cancel
+                      </button>
+                      <button
+                        type="button"
+                        disabled={deletingId === run.runId}
+                        onClick={async () => {
+                          setDeletingId(run.runId);
+                          try {
+                            await onDeleteRun(run.runId);
+                          } finally {
+                            setDeletingId(null);
+                            setConfirmDeleteId(null);
+                          }
+                        }}
+                        className="px-2 py-1 rounded bg-red-700 text-white hover:bg-red-800 disabled:opacity-60"
+                      >
+                        {deletingId === run.runId ? 'Removing...' : 'Delete'}
+                      </button>
+                    </div>
+                  )}
                 </li>
               );
             })}

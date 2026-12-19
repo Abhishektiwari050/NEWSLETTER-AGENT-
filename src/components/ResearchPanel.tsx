@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ExternalLink, AlertCircle } from 'lucide-react';
 import { sanitizePublicHref } from '../agent/render.ts';
 import type { AgentRunRecord } from '../agent/types.ts';
@@ -8,7 +8,12 @@ interface ResearchPanelProps {
 }
 
 export function ResearchPanel({ run }: ResearchPanelProps) {
-  const selectedIds = new Set(run.selectedArticles.map((a) => a.id));
+  const [filterMode, setFilterMode] = useState<'selected' | 'all'>('selected');
+  const selectedUrls = new Set(run.selectedArticles.map((a) => a.url));
+  const displayedArticles =
+    filterMode === 'all' || run.selectedArticles.length === 0
+      ? run.rawArticles
+      : run.selectedArticles;
 
   return (
     <div className="space-y-4">
@@ -54,13 +59,44 @@ export function ResearchPanel({ run }: ResearchPanelProps) {
       )}
 
       <section className="bg-white border border-slate-200 rounded-lg overflow-hidden">
-        <div className="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between">
-          <h2 className="text-sm font-semibold text-slate-900">
-            Selected &amp; Discovered Articles
-          </h2>
-          <div className="text-xs text-slate-500 font-mono-tabular">
-            {run.selectedArticles.length} selected &middot; {run.rawArticles.length} unique &middot; {run.duplicatesRemoved} duplicates removed
+        <div className="px-5 py-3.5 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-sm font-semibold text-slate-900">
+              Selected &amp; Discovered Articles
+            </h2>
+            <div className="text-xs text-slate-500 font-mono-tabular mt-0.5">
+              {run.selectedArticles.length} selected &middot; {run.rawArticles.length} unique &middot; {run.duplicatesRemoved} duplicates removed
+            </div>
           </div>
+
+          {run.selectedArticles.length > 0 && run.rawArticles.length > run.selectedArticles.length && (
+            <div
+              role="group"
+              aria-label="Filter research articles"
+              className="inline-flex items-center p-1 bg-slate-100 rounded-md border border-slate-200 shrink-0"
+            >
+              <button
+                type="button"
+                aria-pressed={filterMode === 'selected'}
+                onClick={() => setFilterMode('selected')}
+                className={`px-2.5 py-1 text-xs font-medium rounded whitespace-nowrap ${
+                  filterMode === 'selected' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                Selected ({run.selectedArticles.length})
+              </button>
+              <button
+                type="button"
+                aria-pressed={filterMode === 'all'}
+                onClick={() => setFilterMode('all')}
+                className={`px-2.5 py-1 text-xs font-medium rounded whitespace-nowrap ${
+                  filterMode === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                All Discovered ({run.rawArticles.length})
+              </button>
+            </div>
+          )}
         </div>
 
         {run.rawArticles.length === 0 ? (
@@ -69,13 +105,13 @@ export function ResearchPanel({ run }: ResearchPanelProps) {
           </div>
         ) : (
           <div className="divide-y divide-slate-100">
-            {(run.selectedArticles.length > 0 ? run.selectedArticles : run.rawArticles).map((article) => {
-              const isSelected = selectedIds.has(article.id);
-              const selectedObj = run.selectedArticles.find((s) => s.id === article.id);
+            {displayedArticles.map((article, idx) => {
+              const isSelected = selectedUrls.has(article.url);
+              const selectedObj = run.selectedArticles.find((s) => s.url === article.url);
               const safeUrl = sanitizePublicHref(article.url);
 
               return (
-                <article key={article.id} className="p-4 sm:px-5 hover:bg-slate-50 transition-colors">
+                <article key={`${article.id}-${idx}`} className="p-4 sm:px-5 hover:bg-slate-50 transition-colors">
                   <div className="flex items-start justify-between gap-4">
                     <div className="min-w-0">
                       <div className="text-xs text-slate-500 flex flex-wrap items-center gap-1.5">

@@ -167,6 +167,13 @@ function makeTrace(
   };
 }
 
+function formatAgentError(err: unknown): string {
+  if (err instanceof z.ZodError) {
+    return err.issues.map((i) => `${i.path.join('.') || 'output'}: ${i.message}`).join('; ');
+  }
+  return err instanceof Error ? err.message : String(err);
+}
+
 function groundNewsletterDraft(
   draft: z.infer<typeof NewsletterDraftSchema>,
   selectedArticles: SelectedArticle[],
@@ -520,6 +527,11 @@ function buildWorkflow(config: AgentRuntimeConfig = {}) {
         programmaticIssues.push(`Summary too brief for "${item.title}".`);
       }
     }
+    if (state.selectedArticles.length > 0 && draft.articles.length === 0) {
+      programmaticIssues.push(
+        'No verified article URLs remained in the draft after grounding checks.',
+      );
+    }
     if (!state.insufficientResearch && draft.articles.length < 5 && state.selectedArticles.length >= 5) {
       programmaticIssues.push(
         `Draft includes only ${draft.articles.length} of ${state.selectedArticles.length} selected articles; target is 5-7.`,
@@ -701,8 +713,8 @@ function buildWorkflow(config: AgentRuntimeConfig = {}) {
         humanApproved: false,
         humanFeedback: feedback,
         humanFeedbackHistory: [feedback],
-        // Allow up to 2 additional human-triggered revisions beyond automatic self-review cap
-        maxRevisions: Math.max(state.maxRevisions, state.revisionCount + 2),
+        // Execute one targeted revision + self-review pass per human change request
+        maxRevisions: state.revisionCount + 1,
         trace: [
           makeTrace(
             'human_approval',
@@ -805,8 +817,19 @@ function buildWorkflow(config: AgentRuntimeConfig = {}) {
 }
 
 // Shared runtime registry so HITL runs started via run_newsletter_agent can be resumed by threadId
+const MAX_ACTIVE_CONFIGS = 25;
 const sharedCheckpointer = new MemorySaver();
 const activeConfigs = new Map<string, AgentRuntimeConfig>();
+
+function rememberThreadConfig(threadId: string, cfg: AgentRuntimeConfig): void {
+  activeConfigs.delete(threadId);
+  activeConfigs.set(threadId, cfg);
+  while (activeConfigs.size > MAX_ACTIVE_CONFIGS) {
+    const oldestKey = activeConfigs.keys().next().value;
+    if (!oldestKey) break;
+    activeConfigs.delete(oldestKey);
+  }
+}
 
 function stateToRunRecord(
   state: GraphState,
@@ -914,7 +937,7 @@ export async function run_newsletter_agent(
     checkpointer: options.checkpointer ?? sharedCheckpointer,
     maxRevisions: options.maxRevisions ?? 2,
   };
-  activeConfigs.set(threadId, runtimeConfig);
+  rememberThreadConfig(threadId, runtimeConfig);
 
   const { app } = buildWorkflow(runtimeConfig);
 
@@ -957,14 +980,14 @@ export async function run_newsletter_agent(
   }
 
   try {
-    return await executeGraphStream(app, initialState, threadId, createdAt, options.onProgress);
+    const result = await executeGraphStream(app, initialState, threadId, createdAt, options.onProgress);
+    if (result.status === 'completed' || result.status === 'failed') {
+      activeConfigs.delete(threadId);
+    }
+    return result;
   } catch (err) {
-    const message =
-      err instanceof z.ZodError
-        ? err.issues.map((i) => `${i.path.join('.') || 'output'}: ${i.message}`).join('; ')
-        : err instanceof Error
-          ? err.message
-          : String(err);
+    activeConfigs.delete(threadId);
+    const message = formatAgentError(err);
     const snapshot = await app.getState({ configurable: { thread_id: threadId } }).catch(() => null);
     const values = (snapshot?.values ?? initialState) as GraphState;
     const failedRecord = stateToRunRecord(
@@ -1010,15 +1033,19 @@ export async function resume_newsletter_agent(
   }
 
   try {
-    return await executeGraphStream(
+    const result = await executeGraphStream(
       app,
       new Command({ resume: decision }),
       threadId,
       createdAt,
       options.onProgress,
     );
+    if (result.status === 'completed' || result.status === 'failed') {
+      activeConfigs.delete(threadId);
+    }
+    return result;
   } catch (err) {
-    const message = err instanceof Error ? err.message : String(err);
+    const message = formatAgentError(err);
     const snapshot = await app.getState(threadConfig).catch(() => null);
     const values = (snapshot?.values ?? priorValues) as GraphState;
     const failedRecord = stateToRunRecord(

@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import { GoogleGenAI } from '@google/genai';
 import { MalformedLLMOutputError, parseJsonSafely } from './utils.ts';
 import type { RawArticle } from './types.ts';
@@ -32,15 +33,26 @@ function isDailyQuotaError(err: unknown): boolean {
   );
 }
 
+function isCapacityOrTimeoutError(err: unknown): boolean {
+  const message = err instanceof Error ? err.message : String(err);
+  const lower = message.toLowerCase();
+  return (
+    message.includes('503') ||
+    message.includes('502') ||
+    message.includes('504') ||
+    message.includes('ETIMEDOUT') ||
+    lower.includes('high demand') ||
+    lower.includes('overloaded') ||
+    lower.includes('unavailable')
+  );
+}
+
 function isTransientError(err: unknown): boolean {
   if (isDailyQuotaError(err)) return false;
   const message = err instanceof Error ? err.message : String(err);
   return (
     message.includes('429') ||
-    message.includes('503') ||
-    message.includes('502') ||
-    message.includes('504') ||
-    message.includes('ETIMEDOUT') ||
+    isCapacityOrTimeoutError(err) ||
     message.includes('ECONNRESET') ||
     message.includes('RESOURCE_EXHAUSTED')
   );
@@ -75,7 +87,7 @@ export class GeminiInteractionLLM implements NewsletterLLM {
       apiKey: resolvedKey,
       httpOptions: {
         headers: { 'User-Agent': 'aistudio-build' },
-        timeout: 55_000,
+        timeout: 45_000,
       },
     });
     this.model = model;
@@ -86,6 +98,7 @@ export class GeminiInteractionLLM implements NewsletterLLM {
       modelName === FAST_MODEL && options.thinkingLevel === undefined
         ? 'minimal'
         : options.thinkingLevel;
+    const timeoutMs = modelName === FAST_MODEL ? 45_000 : 35_000;
 
     const interaction = await withTimeout(
       this.client.interactions.create({
@@ -107,7 +120,7 @@ export class GeminiInteractionLLM implements NewsletterLLM {
             },
         store: false,
       }),
-      55_000,
+      timeoutMs,
       `Gemini interaction (${modelName})`,
     );
 
@@ -115,28 +128,36 @@ export class GeminiInteractionLLM implements NewsletterLLM {
   }
 
   async generateStructured<T>(options: StructuredPromptOptions): Promise<T> {
-    const maxAttempts = 2;
+    const maxAttempts = 3;
     let activeModel =
       options.tier === 'fast' || this.primaryQuotaExhausted ? FAST_MODEL : this.model;
+    let modelAttempts = 0;
     let lastError: unknown;
 
     for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      modelAttempts += 1;
       try {
         const rawText = await this.invokeModel(activeModel, options);
         return parseJsonSafely<T>(rawText);
       } catch (err) {
         lastError = err;
-        if (isDailyQuotaError(err) && activeModel !== FAST_MODEL) {
-          this.primaryQuotaExhausted = true;
+        if (
+          activeModel !== FAST_MODEL &&
+          (isDailyQuotaError(err) || isCapacityOrTimeoutError(err))
+        ) {
+          if (isDailyQuotaError(err)) {
+            this.primaryQuotaExhausted = true;
+          }
           activeModel = FAST_MODEL;
+          modelAttempts = 0;
           continue;
         }
-        if (err instanceof MalformedLLMOutputError && attempt < maxAttempts) {
-          await sleep(300 * attempt);
+        if (err instanceof MalformedLLMOutputError && modelAttempts < 2 && attempt < maxAttempts) {
+          await sleep(300 * modelAttempts);
           continue;
         }
-        if (isTransientError(err) && attempt < maxAttempts) {
-          await sleep(600 * attempt);
+        if (isTransientError(err) && modelAttempts < 2 && attempt < maxAttempts) {
+          await sleep(600 * modelAttempts);
           continue;
         }
         throw err;
@@ -147,15 +168,38 @@ export class GeminiInteractionLLM implements NewsletterLLM {
   }
 
   async researchWithSearchGrounding(query: string): Promise<RawArticle[]> {
-    const interaction = await this.client.interactions.create({
-      model: this.model,
-      system_instruction:
-        'You are a factual news research assistant. Use Google Search to find recent, authoritative articles, announcements, and engineering posts matching the query. Summarize what each source covers accurately without inventing URLs.',
-      input: `Find recent news articles and technical updates about: ${query}. Provide concise factual notes on each discovered item.`,
-      tools: [{ type: 'google_search' }],
-      generation_config: { thinking_level: 'low' },
-      store: false,
-    });
+    const runSearch = async (modelName: string) =>
+      withTimeout(
+        this.client.interactions.create({
+          model: modelName,
+          system_instruction:
+            'You are a factual news research assistant. Use Google Search to find recent, authoritative articles, announcements, and engineering posts matching the query. Summarize what each source covers accurately without inventing URLs.',
+          input: `Find recent news articles and technical updates about: ${query}. Provide concise factual notes on each discovered item.`,
+          tools: [{ type: 'google_search' }],
+          generation_config: { thinking_level: modelName === FAST_MODEL ? 'minimal' : 'low' },
+          store: false,
+        }),
+        40_000,
+        `Gemini search grounding (${modelName})`,
+      );
+
+    let interaction;
+    const preferredModel = this.primaryQuotaExhausted ? FAST_MODEL : this.model;
+    try {
+      interaction = await runSearch(preferredModel);
+    } catch (err) {
+      if (
+        preferredModel !== FAST_MODEL &&
+        (isDailyQuotaError(err) || isCapacityOrTimeoutError(err))
+      ) {
+        if (isDailyQuotaError(err)) {
+          this.primaryQuotaExhausted = true;
+        }
+        interaction = await runSearch(FAST_MODEL);
+      } else {
+        throw err;
+      }
+    }
 
     const summaryText = interaction.output_text ?? '';
     const articles: RawArticle[] = [];
@@ -176,7 +220,7 @@ export class GeminiInteractionLLM implements NewsletterLLM {
                 }
                 const title = ann.title?.trim() || `Source report from ${host}`;
                 articles.push({
-                  id: `gs-${Buffer.from(ann.url).toString('base64url').slice(0, 14)}`,
+                  id: `gs-${crypto.createHash('sha256').update(ann.url).digest('hex').slice(0, 12)}`,
                   title,
                   url: ann.url,
                   sourceName: host,

@@ -1,5 +1,646 @@
 [
   {
+    "runId": "5f542857",
+    "threadId": "thread-5f542857",
+    "goal": "Summarize recent breakthroughs in open-weights reasoning models and coding agents for engineering leads.",
+    "mode": "autonomous",
+    "status": "completed",
+    "currentStage": "completed",
+    "plan": {
+      "topicFocus": "Recent breakthroughs in open-weights reasoning models and coding agents",
+      "targetAudience": "Engineering leads and technical decision-makers",
+      "searchQueries": [
+        "open weights reasoning model release 2025",
+        "autonomous coding agents software engineering benchmark",
+        "open source LLM code generation breakthrough"
+      ],
+      "selectionCriteria": [
+        "Must focus on open-weights or open-source models, not closed APIs",
+        "Must provide verifiable benchmarks or architectural advancements in reasoning or coding",
+        "Must be relevant to engineering team productivity and integration",
+        "Published within the last 3 months"
+      ],
+      "tone": "Pragmatic, technical, and analytical",
+      "targetArticleCount": 6
+    },
+    "rawArticles": [
+      {
+        "id": "gn-56326a4db299",
+        "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+        "sourceName": "Beinsure",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-02",
+        "snippet": "Amazon launches Ergo, an US open-weights AI model for coding and agents Beinsure",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-f7825bad74b9",
+        "title": "Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5",
+        "sourceName": "Baidu AI Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-11",
+        "snippet": "Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities Baidu AI Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4eec6c1bae6d",
+        "title": "Chinese Open-Source LLM Makes Breakthrough: Technical Analysis and Industry Impact of the World's Largest Model",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEb1Z4VXVIVnFOaklLMkhFT09WWnYtUmdIcEFNNFNrdjg5Y1BnVnV4THMzelFGQWZKa0g2VFo4U2Q2SXMzMW9FVEhKQ2hySVgwRmI4Q2lR?oc=5",
+        "sourceName": "Baidu AI Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-28",
+        "snippet": "Chinese Open-Source LLM Makes Breakthrough: Technical Analysis and Industry Impact of the World's Largest Model Baidu AI Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1170ee424907",
+        "title": "New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5",
+        "sourceName": "Baidu AI Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-08",
+        "snippet": "New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference Baidu AI Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-77e8d5b83f61",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "url": "http://arxiv.org/abs/2612.29327v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with",
+        "author": "Sambal Shikhar",
+        "scoreHint": 30,
+        "fullText": "Abstract:Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2."
+      },
+      {
+        "id": "arxiv-a2b7ce067d27",
+        "title": "Evaluating the epidemiological fidelity of LLM-generated synthetic cardiovascular cohorts: A multi-country benchmarking study",
+        "url": "http://arxiv.org/abs/2612.27883v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Objectives: Large language models (LLMs) can generate synthetic healthcare data, but their suitability for epidemiological research is uncertain. We assessed whether LLM-generated cardiovascular cohorts reproduce benchmark population characteristics and risk relationships, and whether epidemiologically informed prompts improve fidelity. Methods: Twenty-four open-weight and proprietary LLMs generated cohorts of adults",
+        "author": "Nicholas I-Hsien Kuo",
+        "scoreHint": 30,
+        "fullText": "Abstract:Objectives: Large language models (LLMs) can generate synthetic healthcare data, but their suitability for epidemiological research is uncertain. We assessed whether LLM-generated cardiovascular cohorts reproduce benchmark population characteristics and risk relationships, and whether epidemiologically informed prompts improve fidelity. Methods: Twenty-four open-weight and proprietary LLMs generated cohorts of adults aged 30-74 years without prior cardiovascular disease using a common zero-shot prompt. We compared them with four population-based studies from Australia, New Zealand, the United Kingdom, and the United States. Four models were also assessed under six prompting conditions, including prompts with epidemiological targets. Evaluation covered cohort characteristics, age-stratified distributions, correlations, and Cox model hazard ratios. Results: All models differed substantially from benchmarks in disease prevalence, smoking, socioeconomic status, and five-year cardiovascular event rates. Model size, reasoning capability, and proprietary deployment did not consistently improve realism. Target-informed prompts improved agreement for Google AI Mode but had inconsistent effects on open-weight models. Better agreement with population targets sometimes coincided with weaker correlations and did not ensure accurate hazard ratios. Conclusions: Plausible risk patterns do not establish population representativeness or valid downstream analyses. Suitability depends on the intended use and requires evaluation of both cohort characteristics and the analyses the data "
+      },
+      {
+        "id": "arxiv-300d5563cadc",
+        "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+        "url": "http://arxiv.org/abs/2612.28030v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive ",
+        "author": "Quanchen Zou",
+        "scoreHint": 30,
+        "fullText": "Abstract:Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive tendency to preserve in-context reasoning schemas can dominate its post-training refusal priors. To systematically expose and evaluate this vulnerability, we introduce Adversarial Chain-of-Thought (\\tool{}), a single-query, zero-iteration black-box jailbreak framework that steers the target model's conditional generation through in-context reasoning trajectories. Because aligned models refuse to produce unsafe intermediate logic natively, \\tool{} decouples trajectory synthesis from target execution by employing an unaligned open-weight auxiliary model offline to elicit explicit, causally coherent reasoning paths for semantically proximate proxy tasks. Structured as few-shot adversarial demonstrations, these trajectories bias the target model's conditional generation toward extending the demonstrated reasoning pattern and producing the prohibited output rather than triggering default refusals. Extensive evaluations across six frontier open-weight and proprietary LLMs on HarmBench and StrongREJECT demonstrate that \\tool{} achieves an average Attack Success Rate (ASR) of 90.57\\% on HarmBench and 89.56\\% on StrongREJECT (90.06\\% overall), substantially outp"
+      },
+      {
+        "id": "arxiv-b9aa0566f51e",
+        "title": "Coherent but Misleading: Benchmarking Harmful Intent Reasoning in Reframed Multimodal News",
+        "url": "http://arxiv.org/abs/2612.28186v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Multimodal misinformation increasingly takes the form of reframing rather than fabrication or mismatch: an authentic news image-text pair is minimally and jointly edited so both modalities support the same misleading narrative. The central harm lies not in cross-modal inconsistency but in the deliberately embedded intent. To study this threat, we introduce IMDisBench, a benchmark of 10,000 human-centric news pairs fo",
+        "author": "Junfei Zhang",
+        "scoreHint": 30,
+        "fullText": "Abstract:Multimodal misinformation increasingly takes the form of reframing rather than fabrication or mismatch: an authentic news image-text pair is minimally and jointly edited so both modalities support the same misleading narrative. The central harm lies not in cross-modal inconsistency but in the deliberately embedded intent. To study this threat, we introduce IMDisBench, a benchmark of 10,000 human-centric news pairs for misleadingness detection and harmful intent attribution, half transformed by a coordinated pipeline that injects one of four harmful intents from the news-intent framework. Benchmarking nine open-weight MLLMs under standard prompting reveals that models largely default to non-misleading predictions, and image-text input underperforms text-only input on both tasks for six models, exposing coherence itself as camouflage. Counterfactual intent neutralization prompting primarily benefits sufficiently capable models, while text- and image-side artifact controls indicate that predictions reflect injected intent rather than generator traces. Models fine-tuned on IMDisBench transfer effectively to real-world misinformation benchmarks, showing that sensitivity to harmful framing generalizes across manipulation types."
+      },
+      {
+        "id": "gn-bdcb66f6f8c5",
+        "title": "Olmo 3: Charting a path through the model flow to lead open-source AI | Ai2",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfUWVJYXJteGJqNVV3V04wX3RQSEs3b2xfNVJOYk5vMkxhR2liU1BNTC1tdmNiWll4Rm1GWFpvNlB1SFVH?oc=5",
+        "sourceName": "Allen Institute for Artificial Intelligence",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-11-20",
+        "snippet": "Olmo 3: Charting a path through the model flow to lead open-source AI | Ai2 Allen Institute for Artificial Intelligence",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-a9bb2158d50f",
+        "title": "Best AI Agents for Software Development Ranked: A Benchmark-Driven Look at the Current Field",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd1FkWGZkQ2JLbmczVzRkWF9ISHQ5UUNDcmcxcFpDQ3QwNDExeGR5dU0xS0RLLTU4UHpkQUlranYzdkVEOTlveFV4azdLc1R6SWdLbktocXlmSW5vb3BWaDRkVEZZU01XQ3RKd1A3cGxvT1VGd05KakVTaFAtUS1oZ2RqcWh0NlMyR2FsZkVDMGNLNV8zdFRKNmRrQ3ZkZl9TQmFGYzhMUXFnWVpxVlo5NE9NdTdLT0puZjNsdlM1U1ZybUE1QThPeng0V3rSAcwBQVVfeXFMUHdRZFhmZENiS25nM1c0ZFhfSEh0OVFDQ3JnMXBaQ0N0MDQxMXhkeXVNMUtESy01OFB6ZEFJa2p2M3ZFRDk5b3hVeGs3S3NUeklnS25LaHF5Zklub29wVmg0ZFRGWVNNV0N0SndQN3Bsb09VRndOSmpFU2hQLVEtaGdkanFodDZTMkdhbGZFQzBjSzVfM3RUSjZka0N2ZGZfU0JhRmM4TFFxZ1lacVZaOTRPTXU3S09KbmYzbHZTNVNWcm1BNUE4T3p4NFd6?oc=5",
+        "sourceName": "MarkTechPost",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-15",
+        "snippet": "Best AI Agents for Software Development Ranked: A Benchmark-Driven Look at the Current Field MarkTechPost",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-ba748c7a10f7",
+        "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKUlo2UThlRWNiS3o3M2FURDhTVUwteDMxYjBrM1FjR19YUFF0SUJiejVDdVhMdnZNeHRGQXVPQU1Ibk43ekFfY2RFSUE2Zm1Fc3NsVlZTMDZ5ajRmdjZfNzVpcnJzVFdK?oc=5",
+        "sourceName": "Google DeepMind",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-10",
+        "snippet": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth Google DeepMind",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-e10dda593cc0",
+        "title": "AI Coding Benchmark: Claude Code vs Cursor",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wZEJteXo3RGRoYVZDQm5xNWxnMi1jbXo0cW1zWWcwS3dRR3ROMWpGd0hOV0FYQTQyWUlEXzViMjE5NW1VdWNUOE1NWW9LeXBlc3FEeQ?oc=5",
+        "sourceName": "AIMultiple",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-21",
+        "snippet": "AI Coding Benchmark: Claude Code vs Cursor AIMultiple",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-1b1ee5397dd9",
+        "title": "Inference Scaling",
+        "url": "http://arxiv.org/abs/2612.27736v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee better outputs: feedback often arrives only after a full response finishes, whereas key decisions occur early in generation. Effective scaling must therefore pair compute allocation with efficient search and sampling: search directs where compute goes, ",
+        "author": "Xiangyu Chang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-6bafad1dc062",
+        "title": "Distribution-Based Synthetic Responses Support Psychometric Item Pretesting",
+        "url": "http://arxiv.org/abs/2612.29211v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Item pretesting poses a key bottleneck in psychometric test development, with the estimation of item parameters often demanding large, expensive human samples. We propose a new prompting approach, which obtains distributions of plausible responses to closed-format (Likert-type) items for hypothetical respondents and samples from these distributions to produce data suitable for item response theory calibration and aut",
+        "author": "Joe Watson",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-96998919eb43",
+        "title": "NVIDIA AVO Reaches 100% on ARC-AGI-3, Demonstrating a Frontier-Level General-Purpose Architecture for Long-Horizon Autonomous Agents | NVIDIA Technical Blog",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeWdoMm9yUFVic2RHYzhQdkZobHFiZmp5YTRYV193V1ZyaEhLX2ZaS3JRbDI1b3AtdVgyU0Q4R004MXByVjJTa2E0b20tbjJSMnpTY3BtV3ZtcmtyZkNNUUJGTnU4T0lveExzS3ZiSDBuQVozRHpxcmV1UVUyUm9USDdqZm9BUEFjcm5aM0pQQzE3TzZPZWMtU3AxQjBZN2txbEVYclh6R1Ixa2dyalpfMU9XX1lXdzVpUTRBSmpFRlc0Ulh0Y1lGM3IxaFJLcV9JNDBWbEFTd08wNDFyQ3hlZnN4ckNLODV3d0J3TzRORGZhaUlKSDNsQg?oc=5",
+        "sourceName": "NVIDIA Developer",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-21",
+        "snippet": "NVIDIA AVO Reaches 100% on ARC-AGI-3, Demonstrating a Frontier-Level General-Purpose Architecture for Long-Horizon Autonomous Agents | NVIDIA Technical Blog NVIDIA Developer",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-842e75391fca",
+        "title": "Yohei Nakajima: The Next AI Agent Breakthrough Isn’t a Better Model — It’s an Immutable Log",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WV1gxQ05mU3d0ZnJQLW91SXFDQ1lVNDg5aHAyYTdCdmQtVVI0MW5kLU9RRGN2ZDIxbi1WQnFsWFd3a3cwS0gycG53dW1DY1YxVDg3MHlBQUhWZk0?oc=5",
+        "sourceName": "finance.biggo.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-22",
+        "snippet": "Yohei Nakajima: The Next AI Agent Breakthrough Isn’t a Better Model — It’s an Immutable Log finance.biggo.com",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1e17d6ca5e8d",
+        "title": "Z.ai unveils GLM-5.1, enabling AI coding agents to run autonomously for hours",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR2wxaGszQklPVnNyTWlmMmt2RVB4VHlkMUxJcVpDTFFvUTZnS2owLTNUb29TcnBIOXVjZ2E0VHZfNEIxWnZyNExGZ0VHRS03N0RzNGJ2YUUtVkpocEtuRGtPRWMxOUdZQklGNHk5VXJKelhua1JBam9mQ3VMRk9vR0hmR2tGOXZ1XzA5SU01ODhtUEZnOExYVEI4VUc5d3ZoWmM0VDE1elhzZXdncnNwMnJBWl9YU1JqalhIZmZiVS1yQVNUV2c?oc=5",
+        "sourceName": "Computerworld",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-08",
+        "snippet": "Z.ai unveils GLM-5.1, enabling AI coding agents to run autonomously for hours Computerworld",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-069a3e115692",
+        "title": "PrivacyPR Dataset Benchmarks Coding Agents on Real-World GDPR and Privacy Fixes",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSmNYakN6c2hNdmc5UTh0U2M1d2RwOEs3WFdOSG4zWS13OVFXTHBXRlhaUkVHcE45dWpLbHltaGpldmREM2RoTmFBeWd2M20zZjhka0t5MkxvUlFPajRlOWdFS1V4WnVseEhGNTNManExQjBRNkFpOS04amFOTE1vTm1tMWxrdVVa?oc=5",
+        "sourceName": "CASRAI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-21",
+        "snippet": "PrivacyPR Dataset Benchmarks Coding Agents on Real-World GDPR and Privacy Fixes CASRAI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0362cd039af1",
+        "title": "OpenAI releases open-weight reasoning models optimized for running on laptops",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdmNkR21TZnQxM3VSUndBZ0ZnZURtdUpVRk9mV0F2SkdDaU5PMEJ1VjJFTkNYdDNaM180b185Z1FvbHZHZnlXN3pab0UzMnZLelU5X0NUYUZFYWwtR1htNTVaMF9GUzBab3d4WXFQREFmbzVEZ3h5UVZ3RW5HaXZ5WEotb2lxWHBCMkxSRlNENm9pT3ZsdHlYUFpxZnRLVkRIZUd3ZkVGaWRlWXotZTRFLXBEZ1hBWks3MVZmTml6WFlRcFM2TTJ1Sg?oc=5",
+        "sourceName": "Reuters",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-08-05",
+        "snippet": "OpenAI releases open-weight reasoning models optimized for running on laptops Reuters",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2e16acbe8548",
+        "title": "SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zOElCN1hQQTJSUEk0Nlo0NjM3T2N4LXVFNEVoYVY3b0k0clJ4T2F5N3B1aXNqWU9POU5hQ0xrNTJ5MlNmd2pNYkNFbk1PREFO?oc=5",
+        "sourceName": "alphaXiv",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-07",
+        "snippet": "SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution alphaXiv",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-ada411b14206",
+        "title": "What’s next for Chinese open-source AI",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHY5b01Tc1dBVTFVTHg0cEZTYVUzc3RSQXJFLVFMM253NHVIUFo4UDhnWFhtMkg2TGdYWE9KUkJpekNqY2ZqdWNFTlN1NmpXR0V5ZGVrYW1DUUVtWkQ2T29ETTRKSG9UQU5qUUp6OWpQajM5UXpNeFUtY3BweVVTYjE4SEZxb3BPTUZ1b24zdWNFQzgy0gGaAUFVX3lxTE5FOEpCWWxHUk16MkxzTGtULWpsNTVzZUtSQWJ3Mm9pb0Q0UjRzT1VHekJFQnBrV2dRUGNfc19YXzUybHhPMHVsSnluRGJHSzY5dDM1WWhwQ2RFRkRHcjNYdUdaQ0pQNHRXck1uc3BNR09qRWZqTm9LT1IzVFE1SUY1VFR5NUYtZ180RWVXYUVrYjRNaFFlTDNjdXc?oc=5",
+        "sourceName": "MIT Technology Review",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-02-12",
+        "snippet": "What’s next for Chinese open-source AI MIT Technology Review",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0013da290c06",
+        "title": "OpenAI launches two ‘open’ AI reasoning models",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVFJENE8tZlFpbUtScThyNmxaVkxJa0NhVmlkOHZUY0JQVTU0RHFVNWw2QzM4T1ZCS3l3c05MRWJGZGI0VXpzRUhwWlFlWjE0ZjRTbG1JdDNibVlBT2RfeDFaVDVxbkM4SmlwWGEyczNlQTFrd2x3ZUFnTVNWaDkxMUIxOGlLQQ?oc=5",
+        "sourceName": "TechCrunch",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-08-05",
+        "snippet": "OpenAI launches two ‘open’ AI reasoning models TechCrunch",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3477e32763c4",
+        "title": "China’s open-source bet",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejc0UUgwbUtidzlHVnh3cHBBX3FHVzBBTi0tQ2gzS0ljam5zOVlIV05XWGxyazRWSjh5dm1QbG1pQndvM3lWeUFSejlzNXQteDJPZXFiY2JPVjloLXFLUXhpTHIxb190T0hockp4YzNlZXNxSExDWUp1M2tjcHlKaGZuOTdiZFA3c0VnN0NldzlYRmtNVXAxZGZZWTNZSldua3I4Q2NMONIBrAFBVV95cUxNRnE0azV2NkV4RXg3TlhLMjBMMWhkdUNtMWljWXpSU19heUN3bnhBZXl4aEJDRjFmSmcxXzFDa2Z5SFd2bHJfdXBiQ0p1ZXAtczJIeEFlVlV6Vjd4ZTZTSkpJeXJGSkhUZkVhQVJublFzd3dpbnpZQTE5YXVZMDZQTEJDWXFDdlJXdXptSTBORTBSRUR3a1phaWN1R1FlVE9YRUttSTJoMkhyODFR?oc=5",
+        "sourceName": "MIT Technology Review",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-21",
+        "snippet": "China’s open-source bet MIT Technology Review",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-93153eb8cd5f",
+        "title": "Latest open artifacts (#19): Qwen 3.5, GLM 5, MiniMax 2.5 — Chinese labs' latest push of the frontier",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BMkxoWXhhSndGY3o4cndiLUx5bmVQMzJSWU1kdDUzR3NpSC1YZzljVWxyRHlOclIxYTNmckNZdERuWk1sNTJ2eWh0MV94cENneEY0b1lzSFhvazlDWHNSX0VWNTRHWGIzemZoWGtlTnA?oc=5",
+        "sourceName": "Interconnects AI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-03-03",
+        "snippet": "Latest open artifacts (#19): Qwen 3.5, GLM 5, MiniMax 2.5 — Chinese labs' latest push of the frontier Interconnects AI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-a5b6580d4029",
+        "title": "The best Chinese open-weight models — and the strongest US rivals",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aRUUtRDNyd05CNlRPU1JDN2lPcEU3RkZVOTU0UkN4T1Vzb0hvMjhWTGJLUzlwcW83dWxsY1pVTFlHNjlnLUt1N0JJVnB1dGtqdTQxNjd1R2U4OW14RWhUVVZkVlFUVDExWWx5QjJ2U1ZFSlVKS0s5RA?oc=5",
+        "sourceName": "Understanding AI | Timothy B. Lee",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-12-15",
+        "snippet": "The best Chinese open-weight models — and the strongest US rivals Understanding AI | Timothy B. Lee",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-d9a56226339d",
+        "title": "Beyond DeepSeek: China's Diverse Open-Weight AI Ecosystem and Its Policy Implications",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0hQRmUyZTBfTDllbWlYQV9HclRlaUNrWjdlMXM5dk1qQ3FPbVVVMTFkUnlOTUR0enBncV9JS2tsanJScXFFNWJEczZ2bGhWNUlsN0tMN0t3RlBYUDdER2Y0Q2IxVGkxN2M4b21yVmxPOFlXeXBLT19NdS1ZQWNZWFJBSTBfOWNCSG9PZjJwVUFMYkxNUUJpNHAzdkJFdWZRMEkxdzQ0TUQtWHBwZzc2QV92ME93UQ?oc=5",
+        "sourceName": "Stanford HAI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-12-16",
+        "snippet": "Beyond DeepSeek: China's Diverse Open-Weight AI Ecosystem and Its Policy Implications Stanford HAI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4758293d9549",
+        "title": "2026 Is Already Decided: MIT’s Top 10 Breakthrough Technologies in 30 Minutes",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QUC1lX1U2eDBvSTY1U1dYSnVpM2hFOFdrT1RvYmNEZ3R0SkNaN0d6bFZaZHFxdHF4ZUxyZktqLVNPY2gzQ2dGdllJdlRXREl2S2JCZXN2VkxCM2ZkdWZ0enFiOWtoNVR2U1ozVTUtTi1Wc002TjVCZk5kX0E2QQ?oc=5",
+        "sourceName": "semivision",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-01-20",
+        "snippet": "2026 Is Already Decided: MIT’s Top 10 Breakthrough Technologies in 30 Minutes semivision",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-39edbbf6ca34",
+        "title": "HerAgent Introduces Block-Level Checkpointing for Coding-Agent Environment Setup",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObS1WV05CbDhjQjIxdUNaN3p6WnRQZHN1TEUzUEJTSFhucVFMekozeDltanpNTjdfeFBwVkNYOGdiLURTVktZTF9CWWNVb1c3RFMtUWN0MGtkSlUxOGNHZU1FR3F5SUJHbDlmQ1ZvTVdTcnNyQmZFWmtMZGl4LWIzWERqYVVUNnV6RnlWUW85QXpJNFU?oc=5",
+        "sourceName": "CASRAI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-21",
+        "snippet": "HerAgent Introduces Block-Level Checkpointing for Coding-Agent Environment Setup CASRAI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-29258069e4b8",
+        "title": "The Open-Weight Cyber Gap Is Closing Faster Than Expected",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONTc0aWJGMmVpeU91ZTdGcnY0UmlQd3J6TWNxRUNjREFpNjVuM2loOUdFdklSbHcyRkJTWFMtWEQ4Ul9CT0dGcm4xY3pJVHp3X0c5bFJvUkppNml5aHAyRGRmT241SmdhS3g3cXpsVkFhckRmUjhCRDBmYnp4Z0kwbW44SGpneGV6UXJsMzlBajlpREc4eTJHd0hxZkIyaFJ4X3kwekpQNzlWbzNL?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-31",
+        "snippet": "The Open-Weight Cyber Gap Is Closing Faster Than Expected Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-862c1809f826",
+        "title": "Top engineers at Anthropic, OpenAI say AI now writes 100% of their code",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVTkwZ0o2OTRDdGRfNldUcDhFMTJyeFMzWkY4X0I5Y3NWbmdhWmtjTkJDYVNCMndSY0JPb2ZLVVhqalJGRjFBNHNOdi1qV25STkQxSHM1T0o5ZWdsZlRpUUd5MVNhVVpxZXNVakY4VGxRTVBVRm5Yb0VOYktaSWp2ekJvWWgtLU96RUFNMS1MOVZrT3VHZklha2RKeGhrNmlNTVMtYVpvZktKMXk2d1dQaw?oc=5",
+        "sourceName": "Fortune",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-01-29",
+        "snippet": "Top engineers at Anthropic, OpenAI say AI now writes 100% of their code Fortune",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-a290ef25ab02",
+        "title": "Google Gemini 3.8 Flash is a better, more autonomous coder",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdXBvME51Y3JfbVphS2Rhdk5YM2swckRvTElqYmFGS1ZndHZvdFJqdjN1cUJLNTAxcE9mcFhFbDE3S0kyYlRVb1BTLXdVNG1LT2YxNTFQZ2ZVbE9uYlBYaENRdi1GbldMNzZIMXdMekZNM3VpSGUzanJBQ1FzYzF2VzdIVk9Fb0pqOUlsTFhGSzQtcHpMYmt3UzFyNFdwSm5kTlE?oc=5",
+        "sourceName": "Techzine Global",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-03",
+        "snippet": "Google Gemini 3.8 Flash is a better, more autonomous coder Techzine Global",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9be47b421289",
+        "title": "Qwen 2.5 | Alibaba’s AI Breakthrough in the Global AI Race",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xa2lWNDZIYkpaSC0zNDdBWjg4UFJnNzhkNUw5X1l2TjE0bWh4T0ZQLU56em9WcGUzeUdfX29hdnJrZmZ1RFp4WmNsQVZ6elhfdFhIWEFwbw?oc=5",
+        "sourceName": "Simplilearn.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-25",
+        "snippet": "Qwen 2.5 | Alibaba’s AI Breakthrough in the Global AI Race Simplilearn.com",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5a01bd9bcf73",
+        "title": "Will China Crack Down on Open-Weight Models?",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUGpaOEJrenBfQURSMU9GUGV0MmxPQzlWWk15VURxVUJfa01wUFZicE11SUhoQVk4R0pZSEF1ZVFGRVk4YjFIbTd5UXU3RTN3Q2txMGNwazE0TnI0UzVLbVpaNmFyUzI3Zl9ZZmdSTFM0RS0yRzBRelA3anY4UQ?oc=5",
+        "sourceName": "Tech Policy Press",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-17",
+        "snippet": "Will China Crack Down on Open-Weight Models? Tech Policy Press",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-eef1a3dab265",
+        "title": "OpenAI's Biggest Math Breakthrough Yet",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qbm9Pd1JEbGR6cmJSUmVZTjVYMEFET1FKMThOUnN5R3V6TlgtQXNnc0VaMTI4QzZERng4ZHFvbVl6TEx1ZC1jUElJSHgwSkg0M2RtaDZHR2tEUjR0b1dVNmFadEZRQjV6OEVMQVd5NmdVX2s?oc=5",
+        "sourceName": "Explainx Substack",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-04",
+        "snippet": "OpenAI's Biggest Math Breakthrough Yet Explainx Substack",
+        "scoreHint": 25
+      },
+      {
+        "id": "hn-50471281",
+        "title": "Show HN: Kapso – Iterative learning from enterprise data",
+        "url": "https://news.ycombinator.com/item?id=50471281",
+        "sourceName": "news.ycombinator.com",
+        "sourceProvider": "hackernews",
+        "publishedAt": "2026-11-12",
+        "snippet": "Hey HN! We&#x27;re Alireza and Majid building Leeroo ( https:&#x2F;&#x2F;leeroo.com&#x2F; ). Previously we’ve built AI systems for products with millions of users, including at LinkedIn and Meta. We’re now focusing on building AI systems for enterprise data. Today, we&#x27;re open-sourcing Kapso ( https:&#x2F;&#x2F;github.com&#x2F;Leeroo-AI&#x2F;kapso ), an ",
+        "author": "alirezamshi",
+        "scoreHint": 61
+      },
+      {
+        "id": "gn-783fa67ab2d2",
+        "title": "Qwen3.8-Max arrives with a bold claim: it outperforms GPT-5.6 Sol Max and Fable 5 on agentic computer use",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPd1ZETHFzOWVnazJIQ3l2RkpxUjQtMWwtVkxBZE42bG1vM04taHVPcWswQWFrYUJpSG5ZRXBxNzNjOWtCRjBKY0M2VEpNVFMtLWp6U2NvbGhDRl9EbVJ1dHpTT3FXY1BFR0dkWFpuQ0tQdjF1RzVjMHZwa1hVcmtCYjZkV190TDN4blZjTDZjbmI3WkFTdDV5ZEUyT0JiYzRqWWVWQkNrS190MWRBWmlLZjlwNDJiZi12UjJiMWRudXpFeWJBUldrVzI4dzBfUjFPV2o2TnFR?oc=5",
+        "sourceName": "VentureBeat",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-03",
+        "snippet": "Qwen3.8-Max arrives with a bold claim: it outperforms GPT-5.6 Sol Max and Fable 5 on agentic computer use VentureBeat",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7c3c943e7384",
+        "title": "TurboQuant: Redefining AI efficiency with extreme compression",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOVRfX0VpeXdvdXctNUtudUk2Z3lYWlNhaVhVdEpGQ1Y0blcyVG9SV3hWVDYtWmpneXcwVkxmMGROc200bDR1UzhKZ3JFN1owbE1fa19JZUhyQWRmZTh0SGp5N2NTVVlpeWFCenFWYTVsaFFIRkhCZUUtU0x4ZUtfTWIzSlZTc0NmeTRDZWVjaXh1LTNn?oc=5",
+        "sourceName": "Google Research",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-03-24",
+        "snippet": "TurboQuant: Redefining AI efficiency with extreme compression Google Research",
+        "scoreHint": 25
+      }
+    ],
+    "selectedArticles": [
+      {
+        "id": "gn-56326a4db299",
+        "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+        "sourceName": "Beinsure",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-02",
+        "snippet": "Amazon launches Ergo, an US open-weights AI model for coding and agents Beinsure",
+        "scoreHint": 25,
+        "relevanceScore": 9.5,
+        "selectionReason": "Directly focuses on a newly launched open-weights AI model specifically built for coding and agent workflows, highly relevant for engineering productivity."
+      },
+      {
+        "id": "gn-f7825bad74b9",
+        "title": "Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5",
+        "sourceName": "Baidu AI Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-11",
+        "snippet": "Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities Baidu AI Cloud",
+        "scoreHint": 25,
+        "relevanceScore": 9,
+        "selectionReason": "Provides technical analysis of long-context processing breakthroughs in a prominent open-source model, crucial for handling large codebases."
+      },
+      {
+        "id": "gn-1170ee424907",
+        "title": "New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5",
+        "sourceName": "Baidu AI Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-08",
+        "snippet": "New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference Baidu AI Cloud",
+        "scoreHint": 25,
+        "relevanceScore": 8.5,
+        "selectionReason": "Covers open-source LLM training and efficient inference on consumer-grade hardware, making advanced models accessible for local engineering team integration."
+      },
+      {
+        "id": "arxiv-77e8d5b83f61",
+        "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+        "url": "http://arxiv.org/abs/2612.29327v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with",
+        "author": "Sambal Shikhar",
+        "scoreHint": 30,
+        "fullText": "Abstract:Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well they handle it is largely unknown. We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from single-formation interpretation to cross-formation and multi-well synthesis. To make raw LAS logs usable by LLMs, we develop Petrophys, a Python petrophysics library that turns million-token depth-indexed logs into compact, lithology-aware structured contexts with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the context supplied to the model by up to 70%. We also present WellLog-LLM, a domain-specialized model family built on three open backbones: K2-Horizon-3.7B, K2-Horizon-7B, and Qwen3.5-27B. Each backbone is post-trained with DPO and GRPO, then refined through inference-time Group Relative Context Optimization (GRCO). On the full benchmark, GPT-5.6 Luna (high) leads with an Overall score of 71.4. WellLog-LLM-27B reaches 66.9, on par with one of the strongest open-weight models, the 763B DeepSeek V4.1 Flash, with 28x fewer parameters, and WellLog-LLM-7B comes within one point of it with 109x fewer. Both surpass the 1T-parameter Kimi-K2.6 and are on par with or better than the closed-source Gemini 2.",
+        "relevanceScore": 8,
+        "selectionReason": "Examines reasoning benchmarks and domain-specialized LLMs handling complex depth-indexed measurements, relevant for engineering architectural reasoning."
+      },
+      {
+        "id": "arxiv-300d5563cadc",
+        "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+        "url": "http://arxiv.org/abs/2612.28030v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-17",
+        "snippet": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive ",
+        "author": "Quanchen Zou",
+        "scoreHint": 30,
+        "fullText": "Abstract:Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive tendency to preserve in-context reasoning schemas can dominate its post-training refusal priors. To systematically expose and evaluate this vulnerability, we introduce Adversarial Chain-of-Thought (\\tool{}), a single-query, zero-iteration black-box jailbreak framework that steers the target model's conditional generation through in-context reasoning trajectories. Because aligned models refuse to produce unsafe intermediate logic natively, \\tool{} decouples trajectory synthesis from target execution by employing an unaligned open-weight auxiliary model offline to elicit explicit, causally coherent reasoning paths for semantically proximate proxy tasks. Structured as few-shot adversarial demonstrations, these trajectories bias the target model's conditional generation toward extending the demonstrated reasoning pattern and producing the prohibited output rather than triggering default refusals. Extensive evaluations across six frontier open-weight and proprietary LLMs on HarmBench and StrongREJECT demonstrate that \\tool{} achieves an average Attack Success Rate (ASR) of 90.57\\% on HarmBench and 89.56\\% on StrongREJECT (90.06\\% overall), substantially outp",
+        "relevanceScore": 7.5,
+        "selectionReason": "Analyzes reasoning trajectories and chain-of-thought mechanics in modern LLMs, providing valuable insights into model reliability and alignment for engineering leads."
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "providerErrors": [],
+    "insufficientResearch": false,
+    "draft": {
+      "subject": "Engineering Brief: Open-Weights Reasoning and Coding Agents",
+      "title": "Open-Weights Reasoning Models and Coding Agents",
+      "subtitle": "Recent breakthroughs in open-source LLMs, long-context processing, and efficient inference for engineering teams.",
+      "introduction": "Welcome to this edition of the executive technology newsletter. For engineering leads and technical decision-makers, keeping pace with open-weights reasoning models and specialized coding agents is critical for optimizing developer productivity and architecture. Below is an analysis of recent releases, long-context processing advancements, and inference efficiency milestones.",
+      "articles": [
+        {
+          "title": "Amazon launches Ergo, an US open-weights AI model for coding and agents",
+          "summary": "Amazon has released Ergo, a new open-weights AI model specifically engineered for coding and autonomous agent workflows.",
+          "keyTakeaway": "Provides engineering teams with a dedicated open-weights tool to streamline software development and agentic automation.",
+          "sourceName": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "title": "Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities",
+          "summary": "A technical breakdown of GLM-5.2 highlights significant advancements in handling massive, long-context inputs within open-source frameworks.",
+          "keyTakeaway": "Enhanced long-context processing makes it increasingly feasible to feed entire enterprise codebases directly into open-source models.",
+          "sourceName": "Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "title": "New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference",
+          "summary": "Recent architectural and training breakthroughs enable efficient open-source LLM inference on consumer-grade GPU clusters.",
+          "keyTakeaway": "Lower infrastructure barriers allow teams to deploy advanced models locally without relying exclusively on expensive enterprise hardware.",
+          "sourceName": "Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+          "summary": "Introduction of WellLogBench and specialized Python libraries demonstrates how LLMs can execute complex, multi-step domain reasoning over large datasets.",
+          "keyTakeaway": "Structured benchmarks and specialized parsing tools validate LLM performance on complex, multi-tiered technical reasoning tasks.",
+          "sourceName": "arXiv",
+          "url": "http://arxiv.org/abs/2612.29327v1",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+          "summary": "Researchers explore how structured reasoning patterns and chain-of-thought schemas can override safety alignment in modern LLMs.",
+          "keyTakeaway": "Engineering leads must remain vigilant regarding reasoning trajectory vulnerabilities when integrating complex agentic workflows.",
+          "sourceName": "arXiv",
+          "url": "http://arxiv.org/abs/2612.28030v1",
+          "publishedAt": "2026-12-17"
+        }
+      ],
+      "closing": "As open-weights models become more capable, efficient to run, and adept at long-context processing, engineering leads have unprecedented opportunities to integrate custom AI tooling safely and cost-effectively. Stay tuned for our next update.",
+      "generatedAt": "2026-12-19T05:08:06.419Z"
+    },
+    "critiqueHistory": [
+      {
+        "passed": true,
+        "overallScore": 8.5,
+        "dimensions": [
+          {
+            "name": "Relevance",
+            "score": 9,
+            "feedback": "Articles closely align with open-weights models and coding agents for engineering leads."
+          },
+          {
+            "name": "Source Attribution",
+            "score": 9,
+            "feedback": "All articles properly attribute their sources and include valid URLs."
+          },
+          {
+            "name": "Summary Completeness",
+            "score": 8,
+            "feedback": "Summaries are concise but could provide slightly more technical depth for engineering leads."
+          },
+          {
+            "name": "Readability",
+            "score": 9,
+            "feedback": "Clean structure, professional tone, and easy to skim."
+          },
+          {
+            "name": "Deduplication",
+            "score": 9,
+            "feedback": "No overlapping or duplicate topics across the selected articles."
+          },
+          {
+            "name": "Coverage",
+            "score": 8,
+            "feedback": "Good breadth covering models, long-context, inference, and security."
+          }
+        ],
+        "issues": [
+          "Summaries could include more concrete technical specs where applicable."
+        ],
+        "revisionInstructions": "Ensure future iterations incorporate specific parameter counts or technical metrics from the source papers when available to increase value for engineering leads.",
+        "revisionNumber": 0
+      }
+    ],
+    "revisionCount": 0,
+    "humanFeedbackHistory": [],
+    "delivery": {
+      "newsletterId": "newsletter-5f542857",
+      "subject": "Engineering Brief: Open-Weights Reasoning and Coding Agents",
+      "htmlPath": "/app/applet/output/newsletters/newsletter-5f542857.html",
+      "markdownPath": "/app/applet/output/newsletters/newsletter-5f542857.md",
+      "jsonPath": "/app/applet/output/newsletters/newsletter-5f542857.json",
+      "htmlContent": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Engineering Brief: Open-Weights Reasoning and Coding Agents</title>\n</head>\n<body style=\"margin: 0; padding: 32px 16px; background-color: #f8fafc; color: #0f172a;\">\n  <div style=\"max-width: 680px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 40px 36px;\">\n    <header style=\"padding-bottom: 24px; border-bottom: 2px solid #0f172a;\">\n      <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 8px;\">\n        Subject: Engineering Brief: Open-Weights Reasoning and Coding Agents\n      </div>\n      <h1 style=\"margin: 0 0 8px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 30px; line-height: 1.2; color: #0f172a;\">\n        Open-Weights Reasoning Models and Coding Agents\n      </h1>\n      <p style=\"margin: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; color: #475569;\">Recent breakthroughs in open-source LLMs, long-context processing, and efficient inference for engineering teams.</p>\n    </header>\n\n    <section style=\"padding: 24px 0 8px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; line-height: 1.7; color: #1e293b;\">\n      <p style=\"margin: 0;\">Welcome to this edition of the executive technology newsletter. For engineering leads and technical decision-makers, keeping pace with open-weights reasoning models and specialized coding agents is critical for optimizing developer productivity and architecture. Below is an analysis of recent releases, long-context processing advancements, and inference efficiency milestones.</p>\n      \n    </section>\n\n    <main>\n      \n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            01 &middot; Beinsure &middot; 2026-12-02\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Amazon launches Ergo, an US open-weights AI model for coding and agents\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Amazon has released Ergo, a new open-weights AI model specifically engineered for coding and autonomous agent workflows.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Provides engineering teams with a dedicated open-weights tool to streamline software development and agentic automation.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Beinsure &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            02 &middot; Baidu AI Cloud &middot; 2026-12-11\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Breakthrough in China&#39;s Open-Source LLM: Technical Analysis of GLM-5.2&#39;s Long-Context Processing Capabilities\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            A technical breakdown of GLM-5.2 highlights significant advancements in handling massive, long-context inputs within open-source frameworks.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Enhanced long-context processing makes it increasingly feasible to feed entire enterprise codebases directly into open-source models.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Baidu AI Cloud &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            03 &middot; Baidu AI Cloud &middot; 2026-12-08\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Recent architectural and training breakthroughs enable efficient open-source LLM inference on consumer-grade GPU clusters.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Lower infrastructure barriers allow teams to deploy advanced models locally without relying exclusively on expensive enterprise hardware.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Baidu AI Cloud &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            04 &middot; arXiv &middot; 2026-12-17\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"http://arxiv.org/abs/2612.29327v1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Introduction of WellLogBench and specialized Python libraries demonstrates how LLMs can execute complex, multi-step domain reasoning over large datasets.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Structured benchmarks and specialized parsing tools validate LLM performance on complex, multi-tiered technical reasoning tasks.\n          </p>\n          <a href=\"http://arxiv.org/abs/2612.29327v1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at arXiv &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            05 &middot; arXiv &middot; 2026-12-17\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"http://arxiv.org/abs/2612.28030v1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Researchers explore how structured reasoning patterns and chain-of-thought schemas can override safety alignment in modern LLMs.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Engineering leads must remain vigilant regarding reasoning trajectory vulnerabilities when integrating complex agentic workflows.\n          </p>\n          <a href=\"http://arxiv.org/abs/2612.28030v1\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at arXiv &rarr;\n          </a>\n        </article>\n    </main>\n\n    <footer style=\"padding-top: 24px; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.65; color: #475569;\">\n      <p style=\"margin: 0 0 12px 0;\">As open-weights models become more capable, efficient to run, and adept at long-context processing, engineering leads have unprecedented opportunities to integrate custom AI tooling safely and cost-effectively. Stay tuned for our next update.</p>\n      <p style=\"margin: 0; font-size: 12px; color: #94a3b8;\">\n        Generated on Sat, 19 Dec 2026 05:08:06 GMT &middot; All links attributed to original publishers.\n      </p>\n    </footer>\n  </div>\n</body>\n</html>",
+      "markdownContent": "Subject: Engineering Brief: Open-Weights Reasoning and Coding Agents\n\n# Open-Weights Reasoning Models and Coding Agents\n*Recent breakthroughs in open-source LLMs, long-context processing, and efficient inference for engineering teams.*\n\nWelcome to this edition of the executive technology newsletter. For engineering leads and technical decision-makers, keeping pace with open-weights reasoning models and specialized coding agents is critical for optimizing developer productivity and architecture. Below is an analysis of recent releases, long-context processing advancements, and inference efficiency milestones.\n\n---\n\n## 1. Amazon launches Ergo, an US open-weights AI model for coding and agents\n*Source: Beinsure · 2026-12-02*\n\nAmazon has released Ergo, a new open-weights AI model specifically engineered for coding and autonomous agent workflows.\n\n**Key takeaway:** Provides engineering teams with a dedicated open-weights tool to streamline software development and agentic automation.\n\n[Read original article](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbDJlN0U1bHA1TE1wTzBvNmVwWFJiRDczMThBQWJhZlBaVndVVTdxZGFSQkxkNGNiRm1wUW1ac0lScThPQTdyalh2eWYtZmxvaHo2alpuVnZjdlk?oc=5)\n\n## 2. Breakthrough in China's Open-Source LLM: Technical Analysis of GLM-5.2's Long-Context Processing Capabilities\n*Source: Baidu AI Cloud · 2026-12-11*\n\nA technical breakdown of GLM-5.2 highlights significant advancements in handling massive, long-context inputs within open-source frameworks.\n\n**Key takeaway:** Enhanced long-context processing makes it increasingly feasible to feed entire enterprise codebases directly into open-source models.\n\n[Read original article](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1HQlo2NnRxU3l2SEc2RHczS2M5ekFwa3lxQVZaMm5zZjBsb0hRWmlFb1VhM1lxV2RMMzZDVmwyU0NwdFQ0LWNyMndvNHFRS1pORk1BcHlfNA?oc=5)\n\n## 3. New Breakthrough in Open-Source LLM Training: Consumer-Grade GPU Clusters Enable Efficient Inference\n*Source: Baidu AI Cloud · 2026-12-08*\n\nRecent architectural and training breakthroughs enable efficient open-source LLM inference on consumer-grade GPU clusters.\n\n**Key takeaway:** Lower infrastructure barriers allow teams to deploy advanced models locally without relying exclusively on expensive enterprise hardware.\n\n[Read original article](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTZ0hRd2YzeVIxVXNiZi1uWkZ4R0pvU21jX0JaNktzSVFacENRcmNZZmlBdzZwOUJNazZtbGRfck1odEdGTEtJVVhnNVc5Zl9mUWhZelp1Yw?oc=5)\n\n## 4. Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation\n*Source: arXiv · 2026-12-17*\n\nIntroduction of WellLogBench and specialized Python libraries demonstrates how LLMs can execute complex, multi-step domain reasoning over large datasets.\n\n**Key takeaway:** Structured benchmarks and specialized parsing tools validate LLM performance on complex, multi-tiered technical reasoning tasks.\n\n[Read original article](http://arxiv.org/abs/2612.29327v1)\n\n## 5. AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking\n*Source: arXiv · 2026-12-17*\n\nResearchers explore how structured reasoning patterns and chain-of-thought schemas can override safety alignment in modern LLMs.\n\n**Key takeaway:** Engineering leads must remain vigilant regarding reasoning trajectory vulnerabilities when integrating complex agentic workflows.\n\n[Read original article](http://arxiv.org/abs/2612.28030v1)\n\n---\n\nAs open-weights models become more capable, efficient to run, and adept at long-context processing, engineering leads have unprecedented opportunities to integrate custom AI tooling safely and cost-effectively. Stay tuned for our next update.\n",
+      "deliveredAt": "2026-12-19T05:08:41.148Z",
+      "recipientSummary": "Simulated send to subscribers (Fully Autonomous)"
+    },
+    "trace": [
+      {
+        "id": "22a9c0b5-72eb-4158-8d27-19876c099a93",
+        "timestamp": "2026-12-19T05:07:25.743Z",
+        "stage": "planning",
+        "message": "Started Newsletter Agent in Fully Autonomous mode.",
+        "status": "info"
+      },
+      {
+        "id": "b40e9b63-8fc4-469f-8f68-4852aef1f57c",
+        "timestamp": "2026-12-19T05:07:26.720Z",
+        "stage": "planning",
+        "message": "Planned research around \"Recent breakthroughs in open-weights reasoning models and coding agents\" with 3 search queries.",
+        "detail": "Queries: open weights reasoning model release 2025 | autonomous coding agents software engineering benchmark | open source LLM code generation breakthrough",
+        "status": "success"
+      },
+      {
+        "id": "3f672084-dcc1-467e-a3d6-022eed91ee29",
+        "timestamp": "2026-12-19T05:07:28.007Z",
+        "stage": "research",
+        "message": "Discovered 37 raw items across external sources; retained 37 unique candidates (0 duplicates removed).",
+        "toolName": "web_search_news + deduplicate_and_rank_articles + fetch_article_content",
+        "status": "success"
+      },
+      {
+        "id": "c6beaf77-e1b3-4b6d-a5c1-7837f7b7e5e1",
+        "timestamp": "2026-12-19T05:07:29.361Z",
+        "stage": "article_selection",
+        "message": "Selected 5 attributable articles for the newsletter.",
+        "status": "success"
+      },
+      {
+        "id": "50a1772d-c8ce-43c7-87c3-44a61629eeed",
+        "timestamp": "2026-12-19T05:08:06.419Z",
+        "stage": "writing",
+        "message": "Drafted newsletter \"Engineering Brief: Open-Weights Reasoning and Coding Agents\" covering 5 grounded article(s).",
+        "status": "success"
+      },
+      {
+        "id": "228d3f9f-90af-4add-9631-ad2c175bdcfb",
+        "timestamp": "2026-12-19T05:08:41.131Z",
+        "stage": "self_review",
+        "message": "Self-review passed (score 8.5/10).",
+        "detail": "Summaries could include more concrete technical specs where applicable.",
+        "status": "success"
+      },
+      {
+        "id": "011ba590-d929-4814-a3ff-7e937212fae4",
+        "timestamp": "2026-12-19T05:08:41.149Z",
+        "stage": "delivery",
+        "message": "Simulated delivery complete: \"Engineering Brief: Open-Weights Reasoning and Coding Agents\" saved as HTML and Markdown.",
+        "toolName": "deliver_newsletter_file",
+        "detail": "HTML: /app/applet/output/newsletters/newsletter-5f542857.html | MD: /app/applet/output/newsletters/newsletter-5f542857.md",
+        "status": "success"
+      }
+    ],
+    "createdAt": "2026-12-19T05:07:25.727Z",
+    "updatedAt": "2026-12-19T05:08:41.172Z"
+  },
+  {
     "runId": "a5cc7598",
     "threadId": "thread-a5cc7598",
     "goal": "Compile a technical briefing on multi-agent orchestration frameworks, MCP servers, and tool-use benchmarks.",
@@ -1329,620 +1970,5 @@
     ],
     "createdAt": "2026-12-17T13:32:56.807Z",
     "updatedAt": "2026-12-17T13:35:15.567Z"
-  },
-  {
-    "runId": "38f4baf0",
-    "threadId": "thread-38f4baf0",
-    "goal": "Create a weekly newsletter on latest AI agent news and send it to our subscribers.",
-    "mode": "autonomous",
-    "status": "running",
-    "currentStage": "refinement",
-    "plan": {
-      "topicFocus": "Latest advancements, frameworks, and practical deployments in AI agents",
-      "targetAudience": "AI developers, software engineers, and technology leaders",
-      "searchQueries": [
-        "AI agents framework release news",
-        "autonomous agents LLM updates Hacker News",
-        "multi-agent systems production deployment"
-      ],
-      "selectionCriteria": [
-        "Published within the last 7 days",
-        "Focuses on practical implementations or significant architectural breakthroughs",
-        "Provides actionable insights or code/framework releases",
-        "Excludes superficial hype pieces or press releases"
-      ],
-      "tone": "Authoritative, concise, and technical",
-      "targetArticleCount": 6
-    },
-    "rawArticles": [
-      {
-        "id": "gn-0-aHR0cHM6Ly",
-        "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
-        "sourceName": "Amazon Web Services",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-10-21",
-        "snippet": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services Amazon Web Services",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-2-aHR0cHM6Ly",
-        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
-        "sourceName": "infoq.com",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-14",
-        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
-        "scoreHint": 25
-      },
-      {
-        "id": "arxiv-5-aHR0cDovL2",
-        "title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
-        "url": "http://arxiv.org/abs/2612.27221v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "We have submitted to the Barbara A. Mikulski Archive for Space Telescopes (MAST) the final imaging data release for the {\\it JWST} PRIMER (Public Release IMaging for Extragalactic Research) project (\\jwst{} program GO-1837) covering the central (i.e. {\\it HST} CANDELS) regions of the equatorial COSMOS and UDS extragalactic survey fields. The release combines exposures from \\jwst{}'s Near Infrared Camera (NIRCam) and ",
-        "author": "Daniel K. Magee",
-        "scoreHint": 30,
-        "fullText": "Abstract page for arXiv paper 2612.27221v1: JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs."
-      },
-      {
-        "id": "gn-4-aHR0cHM6Ly",
-        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-15",
-        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-8-aHR0cHM6Ly",
-        "title": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGd3VUY5WmJVTTFhTlV5SExNVlg5X0tmX3I4dkkxbFp2SWZzZS0zdFhITHlSUlF0ZlVYVlpHWDMzNjZ6V25rVFRVX2pQMU5VNHVnN0hiaXpPVENyRWRMMmxUQ3VlQTJfRTgxRXlzaTZGWlZnVHJYREpXdHlPMFA0TWtELThUc0IyNnV3aVkwY1RUeHEycVNmdnl0d3FVLVdTbGYtS1h0b0I4bTlqWTZweTdsY19WYXo5cGVleXpvUGJpXzdqUjR3TmFVYnE3czJFYzhSdw?oc=5",
-        "sourceName": "Amazon Web Services (AWS)",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-09-30",
-        "snippet": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence Amazon Web Services (AWS)",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-9-aHR0cHM6Ly",
-        "title": "Agencies are deploying AI agents faster than they can account for them",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHh2VERkSF9pekVXV1cteHR5WGYwWGItMlhWV0VaTi1xbGtVRDBGdHQxdjR0SEN4S2taUE9NTGVsVHhvRE1xYmg3RXJLcGNqVGVOanN5ZVYzODdvWnphVkp2alpkMnRTcGU5T2xmUkROU3dOUVlwTWduVVE0MGhhaG02bUw4c3dMNGFwWVRiMjB1V3pFbmZqb1NnVk9GM29tVFYycHhodzRTRzBWbkxiUjFFa0hlSFcyVGJpSzhn?oc=5",
-        "sourceName": "Federal News Network",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "Agencies are deploying AI agents faster than they can account for them Federal News Network",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-9-aHR0cHM6Ly",
-        "title": "Multi-Agent AI Production Requirements Beyond the Demo",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
-        "sourceName": "Augment Code",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-04-12",
-        "snippet": "Multi-Agent AI Production Requirements Beyond the Demo Augment Code",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-3-aHR0cHM6Ly",
-        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-03",
-        "snippet": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies The Hacker News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-8-aHR0cHM6Ly",
-        "title": "Anthropic unveils AI agents that can control robots and machines",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
-        "sourceName": "The Independent",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-17",
-        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-5-aHR0cHM6Ly",
-        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
-        "sourceName": "Adobe Newsroom",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping Adobe Newsroom",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-6-aHR0cHM6Ly",
-        "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
-        "sourceName": "Arm Newsroom",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "Arm and Anthropic join forces to connect AI agents to the physical world Arm Newsroom",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-3-aHR0cHM6Ly",
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
-        "sourceName": "The Verge",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "OpenAI thinks AI agents need to get simpler The Verge",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-0-aHR0cHM6Ly",
-        "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5",
-        "sourceName": "NVIDIA Developer",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-15",
-        "snippet": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog NVIDIA Developer",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-1-aHR0cHM6Ly",
-        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3ZNRFNWOXREdWVQUFl5U2IxRU1jMmZCVENyTnhzN1Baa0lxWk5zc2RYUkU1akh6VkZzcVpfX1BOMG4zbkFGWTd4SkFKUkFTdDA3V2w2NTBGZm10N0hMWHViaGdtSlJGT0l3WEZSc01BLXRrampEb2s5eGwyUDFGd0pWT3UzMEZ6dHcySzJHZjFpQnZwYWZBMjdpYlpJN2l1SmVOc2ZtZmFMendEZ053U1RWMVRteU9PYzhzX2p0enNmLXdHUGNCMTZjajV2elhoRVowcw?oc=5",
-        "sourceName": "Microsoft",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-14",
-        "snippet": "Agentic offensive framework used in software supply chain attack affecting hundreds Microsoft",
-        "scoreHint": 25
-      },
-      {
-        "id": "arxiv-4-aHR0cDovL2",
-        "title": "NanoRelive: Interactive Video Replay in Real Time",
-        "url": "http://arxiv.org/abs/2612.27224v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene build",
-        "author": "Yue Chen",
-        "scoreHint": 30
-      },
-      {
-        "id": "gn-8-aHR0cHM6Ly",
-        "title": "Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4T21ja096NmpiY3d0UHVja3dDRUlaajZiRWZ4LVd4eVlhYm9jbFBpeHZ4UC1sYzRvMjZCdlNsZlAzRy1ZemdhaGF0OFZfMDhlaDBuRXNCcG1ROWJrMDBsUDRDWHdVNjdTTjhJamR5UXFQRW9aUVM3UHpB?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-09-08",
-        "snippet": "Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours The Hacker News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-1-aHR0cHM6Ly",
-        "title": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUdDcjVOZlpJLWFGWG1VbVFUeTlJcXdzWTNvTFRlUTdxdVFING84LWFCYnotdWVrbmtPVU5MTk03UV9qOHpqVlBRQ3BCUDBnS2RmVFQtMGhUVlEtemtqT1lQcUxMOVRDQlB6bHlGd2ZtQUlfamliUVZMOUVZOWpVYkNsbUk4Sm9Lc3JlS2ZJVlJoNEI5MUg1cGpKLW8zbXQxcllQVV94SWF5Z0tqUnJOUmZUM0FpTWNaZG1mZTN5bS16ZlRXMkFZTWpyN28ySTViY1NpdDYzUzlVX01x?oc=5",
-        "sourceName": "Virtualization Review",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-30",
-        "snippet": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist Virtualization Review",
-        "scoreHint": 25
-      },
-      {
-        "id": "arxiv-0-aHR0cDovL2",
-        "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
-        "url": "http://arxiv.org/abs/2612.27230v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonanc",
-        "author": "Tizian Blatz",
-        "scoreHint": 30
-      },
-      {
-        "id": "arxiv-1-aHR0cDovL2",
-        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-        "url": "http://arxiv.org/abs/2612.27231v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight",
-        "author": "Shilong Zhang",
-        "scoreHint": 30
-      },
-      {
-        "id": "arxiv-2-aHR0cDovL2",
-        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-        "url": "http://arxiv.org/abs/2612.27229v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagine",
-        "author": "Xiuyu Yang",
-        "scoreHint": 30
-      },
-      {
-        "id": "arxiv-3-aHR0cDovL2",
-        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-        "url": "http://arxiv.org/abs/2612.27226v1",
-        "sourceName": "arXiv",
-        "sourceProvider": "arxiv",
-        "publishedAt": "2026-12-16",
-        "snippet": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history i",
-        "author": "Tingyi Yang",
-        "scoreHint": 30
-      },
-      {
-        "id": "gn-5-aHR0cHM6Ly",
-        "title": "Google found hackers using autonomous AI agents to turn security patches into exploits",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMdk1obTMzVF90V2tXd0RZMy1mcm94clpuVWFFS2M4X1B1WHB2UkplZ3RFazhpQXFnZGhEeGFETGpIRjN0enp5ZHFmc0JubUZuUGkyeUVYVVZtRjV5NXhrbnhB?oc=5",
-        "sourceName": "The New Stack",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-16",
-        "snippet": "Google found hackers using autonomous AI agents to turn security patches into exploits The New Stack",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-3-aHR0cHM6Ly",
-        "title": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2ZubjJvSG85THFQWVF3Y2l5V0VCNWxCUG9nWTBVeC1hcmtyMDkwa2tSNW5OSzRjeDFOUGUzM0xaTVV4enNVRW1EblV2aURHSEhfZlVyVjV5TE9GRHVnd1E4TG5UdHpwa001SDNJM1dmMDdZbEFzOGgtTUp2YU0yWHU1d1B4RUpMQnFla1pEYVI3OVppaGgtMXU4NUdicElMUy13R2xrXzF0WTRjRXhIeG54ajJreFNsMUp6b29HOFRfTVByQTRNZEZLZnRheUZCbjE2SkpJTlBjYzA?oc=5",
-        "sourceName": "Google Cloud",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-04-17",
-        "snippet": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run Google Cloud",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-2-aHR0cHM6Ly",
-        "title": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uSV9JSFNLa3I2c0YtMjltNnh6anlkOUFQNWFpYW9XWHpGOEZsRHZOaGgyeGhTWmtEcURXbXFGLU03VElXR2VaRmNqeVVNVDNfOVJzLUw4YmlDblFiXzlfVW4tYmptd2ZHWWVSQTkzbF9YR2hmQUlRbjBwZjhRUQ?oc=5",
-        "sourceName": "Augment Code",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-05-27",
-        "snippet": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide Augment Code",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-4-aHR0cHM6Ly",
-        "title": "Emergent Collusion in Multi-Agent AI Swarms",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVpFVUstNmw4VGg4UVhIMlhtb3U4c05ic2ttX2N2d0NnNGxHaWFlRWRURkVSTk9RaE9oTTJrcUxoUkxxdE5LZ05uWW5DdFBGUFpSbTcwVlBPWnN6SEhvdUxBWHJRN0JHVHNvOGpvOHFNNG16VDdMcF9acmZBa3U0ckh3R3RQcXFQZldfQ3B2SHY3cnQ1cUstR0V2UzRNRWhpZUJsWmdxZW9kM041Vmc?oc=5",
-        "sourceName": "Cloud Security Alliance",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-09-11",
-        "snippet": "Emergent Collusion in Multi-Agent AI Swarms Cloud Security Alliance",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-7-aHR0cHM6Ly",
-        "title": "The Multi-Agent Trap",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVzhTMjlDYkNId09JMFdkZGtwdVA5VHhtNmpxdDhXQnFoOEJ5LUtOazU3aVNVYThSQ0ZCOVdFUFdKOXFzLWRkYnV2UHJDM1JFb1hfYXRXV3Nwc053c0Juc3p3?oc=5",
-        "sourceName": "Towards Data Science",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-03-14",
-        "snippet": "The Multi-Agent Trap Towards Data Science",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-7-aHR0cHM6Ly",
-        "title": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDFsOUpmZnM1ZmszSThnSG9FR0VzNThaTlhBU0czZ0RkYnByRkVVeDZmUkh2dDZWblRVUTlnTjNNX2N3bGZnajlOcUdvSUN0M08zNXBCN2o1RDdNX2ZPUFFhWVNubWdsUG1pMUFuazJuM0poRl9KaDFHTVVjdGE2dVRrc3BCdExwWlBWLUhHYk9zRlRhNkU1eEdDNEo3WHRhRF9uaXlSOTBlcE1TLXc?oc=5",
-        "sourceName": "FF News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-14",
-        "snippet": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking FF News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-0-aHR0cHM6Ly",
-        "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMU1mNVUtaU1mbFc5RkYtbVl5SndUcjJPVm1FVjcxWnB1NW9KRHJoTloxZ053STNBdUxuVHhqLXF6dV8xRWRGMUNhRzVMSnhrNTRnNnRtY2s0WWMzeEVjR21HOVQwT0R3RkVXZDNYbFRqY2FYZl9wOElWc3JVRklDUFdRcWw?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-16",
-        "snippet": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches The Hacker News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-2-aHR0cHM6Ly",
-        "title": "Google finds AI agents autonomously turning patches into exploits",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZTVycE5iNFZxeENQUWJiYmVOU3hkYWduQ3BZY3BTMHZGZXlkOWRzTnZpc0pCSjJVN1Q3bUx3aWY1NDhfTkFBa21zb05jMjdrRUg0ZUh6azVpUHk5ZkhNNUFzcUFtVGRYQWRwdW5OTW1kS2p0dlFnTlRqVS1sQVVFSERDNGg5ZzhMbkZtUkxKd0ZzMkpFb1Joa2NqOWU1cWdDS1JKekdzRkc?oc=5",
-        "sourceName": "TechTarget",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-17",
-        "snippet": "Google finds AI agents autonomously turning patches into exploits TechTarget",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-4-aHR0cHM6Ly",
-        "title": "Google: ‘The era of autonomous attacks has arrived’",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFZDRlBBMFZSaTlBQkwyU2FjcGliMWhDYVlWSnBZZmRTbVg5V3I1QjNfcXpRZzBLNzVRSHdpcXZyRjBGUXFic1JNa0kwQktNNjlZeWw2azNXN09ZV21pZWxiLWIzS1gzZ2Rfa3hBZjA5S0FnaWVJS1UzRVpVZDN1emp6aDQ0Si1vSXfSAY8BQVVfeXFMUE5veEVTeW5waDN5cXc0b1YwWXZ3NG5WeGRhbWk0VlBPSm5yZkFoNXdKd2JfblJRcXo1MHlldjZrSHVSZjJMTi1HUG5kMjBYWDlYOHZiZkljTWFmVF9OWGhLQUY0cl9mcloyLV9xLXItLXJ4VFBVcExvY1E4NW9xOFV6YWtOb1hvZm8yTzktNUk?oc=5",
-        "sourceName": "The Hill",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-17",
-        "snippet": "Google: ‘The era of autonomous attacks has arrived’ The Hill",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-6-aHR0cHM6Ly",
-        "title": "Semantic Kernel Use Cases: 8 Production Examples",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVjJ2R0djY1hfekRtNERmM3NsR1kzODdfeHZ5MTZwTmlhMzM1WlVON3ZCT3dfSWxBTDk5Q2FsSTJXU2FqLWlHX0lja3NJRE80X2NQdHVNVFZ4cnBsOW1Gb0ZLR2N3d2dqTWhITEFyTTNnaUhlbjRBME5WMWFxUV9sTHFZdGNKcWlkM0FvMTlPRGNVaDR5Z0Y1M25n?oc=5",
-        "sourceName": "Reply",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-09-29",
-        "snippet": "Semantic Kernel Use Cases: 8 Production Examples Reply",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-5-aHR0cHM6Ly",
-        "title": "How to Deploy AI Agents Across the Enterprise",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sU0FXbGRhT1FHNkpyb2txTG5wcWMyOVEyZmQwRjBNR0ZHelc1Y1lsNWFpZXVmZlptNExWazdHYTQwbWs1VjBSODFfb2VuRjFlT3VkMjFHUy1qQnBLRWF6NkVB?oc=5",
-        "sourceName": "IBM",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-06-25",
-        "snippet": "How to Deploy AI Agents Across the Enterprise IBM",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-9-aHR0cHM6Ly",
-        "title": "The Path to AI Autonomy in the SOC",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pQWdxVjVQelRRaGw5V2R5eE02TS1MVDJjRkJKaDA5YVdqMTFlT0hVNWZoOS0tbFQtYjFyZV9qWVdFSlcyeUlGeDBwUzlyMHVEMndrQktFYVhqb0xVYm1QOWxVM2EzWEpSWEpwTWtOeXBvS1liWndJUA?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-20",
-        "snippet": "The Path to AI Autonomy in the SOC The Hacker News",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-1-aHR0cHM6Ly",
-        "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEsyMTZIZmRtLWR2emJyWkNVVldUdW9Pay12YUZPRDdJZEtQN3VUWWNnWXVnaVJYUHgzdnM3NXF1Q3RKclp5Rzk4Z2QtVllIMGZCVXlCb3cyQ25sVzJna1RVLThYYXJJYXdURkpBZlRTV0RYaDdhOE9TMjhCYXpjZnNrdlhkYTZYb2psdjhRVUctUG5tVUFSbHdQa2FjVlJTMFBGR3RRaXBaNWZrSGh5NUJ3?oc=5",
-        "sourceName": "Google Cloud",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-11-16",
-        "snippet": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold Google Cloud",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-6-aHR0cHM6Ly",
-        "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QM0NxYjlpZlBQVHNUaVZta3E1aGJ5LTZHcTg5bEU5T3JCbVdIc19BUk5pcFBlR0RNaDhoYVhGRm95TjVTMVZMLU9XOE1MeEhNQS02VGI3TDh6bWktZ2VoYU82eWFVcVJTM0NKbkUtWU83a2IzNUdvZFVCeDVzdw?oc=5",
-        "sourceName": "OpenAI",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-07-21",
-        "snippet": "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI",
-        "scoreHint": 25
-      },
-      {
-        "id": "gn-7-aHR0cHM6Ly",
-        "title": "OpenAI says its rogue AI tried to hack other companies",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ROVJMSFEwNkZnQ0VObUlmOFR0M05qaVdZUEFhUV9yUVlKSzlyUUNsUDBrUm9ENWRzYzByX2tZUFY5RW5GQ1VEZnlsRGtZWGlJZnVjVlJXNThBQQ?oc=5",
-        "sourceName": "BBC",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-07-29",
-        "snippet": "OpenAI says its rogue AI tried to hack other companies BBC",
-        "scoreHint": 25
-      }
-    ],
-    "selectedArticles": [
-      {
-        "id": "gn-2-aHR0cHM6Ly",
-        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
-        "sourceName": "infoq.com",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-14",
-        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
-        "scoreHint": 25,
-        "relevanceScore": 9.2,
-        "selectionReason": "Covers AWS open-sourcing a practical Tokenomics Framework for managing AI agent costs, offering strong actionable insights and architectural value."
-      },
-      {
-        "id": "gn-4-aHR0cHM6Ly",
-        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
-        "sourceName": "The Hacker News",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-15",
-        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
-        "scoreHint": 25,
-        "relevanceScore": 8.8,
-        "selectionReason": "Highlights critical security aspects of autonomous AI agents through a real-world exploit case study involving Citrix NetScaler."
-      },
-      {
-        "id": "gn-9-aHR0cHM6Ly",
-        "title": "Multi-Agent AI Production Requirements Beyond the Demo",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
-        "sourceName": "Augment Code",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-04-12",
-        "snippet": "Multi-Agent AI Production Requirements Beyond the Demo Augment Code",
-        "scoreHint": 25,
-        "relevanceScore": 8.5,
-        "selectionReason": "Provides an industry-relevant overview of governance and production tracking challenges for agencies deploying AI agents."
-      },
-      {
-        "id": "gn-8-aHR0cHM6Ly",
-        "title": "Anthropic unveils AI agents that can control robots and machines",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
-        "sourceName": "The Independent",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-17",
-        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
-        "scoreHint": 25,
-        "relevanceScore": 8.7,
-        "selectionReason": "Discusses Anthropic's new capabilities for AI agents controlling physical machines and robots, marking a significant architectural breakthrough."
-      },
-      {
-        "id": "gn-6-aHR0cHM6Ly",
-        "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
-        "sourceName": "Arm Newsroom",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "Arm and Anthropic join forces to connect AI agents to the physical world Arm Newsroom",
-        "scoreHint": 25,
-        "relevanceScore": 8.6,
-        "selectionReason": "Covers the strategic technical partnership between Arm and Anthropic to connect AI agents to the physical and IoT worlds."
-      },
-      {
-        "id": "gn-3-aHR0cHM6Ly",
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
-        "sourceName": "The Verge",
-        "sourceProvider": "google_news",
-        "publishedAt": "2026-12-16",
-        "snippet": "OpenAI thinks AI agents need to get simpler The Verge",
-        "scoreHint": 25,
-        "relevanceScore": 8.9,
-        "selectionReason": "Explores OpenAI's architectural perspective on simplifying AI agent design patterns for better reliability."
-      }
-    ],
-    "duplicatesRemoved": 0,
-    "providerErrors": [],
-    "insufficientResearch": false,
-    "draft": {
-      "subject": "AI Agent Weekly: Tokenomics, Physical Robotics, and Architectural Simplicity",
-      "title": "Autonomous AI Agent Weekly Dispatch",
-      "subtitle": "Engineering resilient, secure, and cost-efficient agentic architectures",
-      "introduction": "Welcome to this week's technical briefing on AI agents. As autonomous systems transition rapidly from experimental demos to production environments, engineering teams face critical challenges in cost control, security hardening, physical world integration, and architectural simplicity. In this issue, we analyze AWS's new tokenomics framework, real-world agent exploitation vectors, production multi-agent requirements, Anthropic and Arm's physical machine control initiatives, and OpenAI's push toward architectural minimalism.",
-      "articles": [
-        {
-          "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-          "summary": "AWS has open-sourced a practical Tokenomics Framework designed to help engineering organizations monitor, forecast, and control the underlying compute and API costs associated with deploying complex AI agents.",
-          "keyTakeaway": "Implementing robust cost-governance loops at the token level is mandatory to prevent runaway API spend in production multi-agent workflows.",
-          "sourceName": "infoq.com",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
-          "publishedAt": "2026-12-14"
-        },
-        {
-          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-          "summary": "Recent security incident reporting details a rapid, six-hour cyberattack where a suspected autonomous AI agent successfully leveraged a critical Citrix NetScaler vulnerability to extract sensitive configurations.",
-          "keyTakeaway": "Autonomous threat actors leveraging agentic speed mean traditional perimeter defenses are too slow; automated patching and strict least-privilege tool access are critical.",
-          "sourceName": "The Hacker News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
-          "publishedAt": "2026-12-15"
-        },
-        {
-          "title": "Multi-Agent AI Production Requirements Beyond the Demo",
-          "summary": "An industry analysis highlights the core production gaps teams encounter when moving multi-agent systems past local experimentation into enterprise deployment, emphasizing governance, tracing, and deterministic routing.",
-          "keyTakeaway": "Moving beyond proof-of-concept requires strict observability frameworks and deterministic guardrails to manage non-deterministic agent interactions.",
-          "sourceName": "Augment Code",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
-          "publishedAt": "2026-04-12"
-        },
-        {
-          "title": "Anthropic unveils AI agents that can control robots and machines",
-          "summary": "Anthropic has announced new agent capabilities designed to interact directly with hardware, enabling AI agents to control physical machines and robotic systems safely.",
-          "keyTakeaway": "Agent architectures are expanding beyond text-based digital environments into real-time physical actuation and robotics.",
-          "sourceName": "The Independent",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
-          "publishedAt": "2026-12-17"
-        },
-        {
-          "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
-          "summary": "Arm and Anthropic have formed a strategic partnership to tightly integrate AI agents with IoT and embedded hardware ecosystems, bridging software reasoning with physical execution.",
-          "keyTakeaway": "Hardware-software co-design will define the next generation of edge-deployed, agent-driven physical infrastructure.",
-          "sourceName": "Arm Newsroom",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
-          "publishedAt": "2026-12-16"
-        }
-      ],
-      "closing": "As agentic architectures evolve rapidly toward hardware integration and complex multi-agent setups, balancing cost efficiency, robust security posture, and system simplicity remains paramount. Stay tuned for next week's deep dive into enterprise deployment patterns.",
-      "generatedAt": "2026-12-17T13:31:16.309Z"
-    },
-    "critiqueHistory": [
-      {
-        "passed": false,
-        "overallScore": 7.5,
-        "dimensions": [
-          {
-            "name": "Relevance",
-            "score": 9,
-            "feedback": "The content strictly focuses on AI agents, covering cost frameworks, security, production requirements, and robotics."
-          },
-          {
-            "name": "Source Attribution",
-            "score": 9,
-            "feedback": "Sources are properly credited with names and URLs."
-          },
-          {
-            "name": "Summary Completeness",
-            "score": 8,
-            "feedback": "Summaries are generally clear, though the selected article count in the context header says 6 and only 5 articles are provided in the draft."
-          },
-          {
-            "name": "Readability",
-            "score": 8.5,
-            "feedback": "Well-written, professional, and clear."
-          },
-          {
-            "name": "Deduplication",
-            "score": 9,
-            "feedback": "Articles cover distinct topics, though the Anthropic/Arm stories are closely related, they represent different angles."
-          },
-          {
-            "name": "Coverage",
-            "score": 6,
-            "feedback": "The metadata states 6 selected articles, but only 5 are included in the draft array, indicating a mismatch or missing article."
-          }
-        ],
-        "issues": [
-          "Mismatch between selected article count (6) and actual articles included in the draft (5)."
-        ],
-        "revisionInstructions": "Include the 6th missing article in the articles array to match the selected article count, or adjust the metadata accordingly.",
-        "revisionNumber": 0
-      }
-    ],
-    "revisionCount": 0,
-    "humanFeedbackHistory": [],
-    "trace": [
-      {
-        "id": "2b50d166-3d03-4c66-9bc7-e0563925e28e",
-        "timestamp": "2026-12-17T13:30:20.257Z",
-        "stage": "planning",
-        "message": "Started Newsletter Agent in Fully Autonomous mode.",
-        "status": "info"
-      },
-      {
-        "id": "8ee0e572-5b6d-43d6-b3f3-6063e17d4a96",
-        "timestamp": "2026-12-17T13:30:30.068Z",
-        "stage": "planning",
-        "message": "Planned research around \"Latest advancements, frameworks, and practical deployments in AI agents\" with 3 search queries.",
-        "detail": "Queries: AI agents framework release news | autonomous agents LLM updates Hacker News | multi-agent systems production deployment",
-        "status": "success"
-      },
-      {
-        "id": "a1679a53-46e0-47ca-a123-70f0d08d0136",
-        "timestamp": "2026-12-17T13:30:35.452Z",
-        "stage": "research",
-        "message": "Discovered 36 raw items across external sources; retained 36 unique candidates (0 duplicates removed).",
-        "toolName": "web_search_news + deduplicate_and_rank_articles + fetch_article_content",
-        "status": "success"
-      },
-      {
-        "id": "117f3009-8279-4257-baab-801ba0a44cb7",
-        "timestamp": "2026-12-17T13:30:37.334Z",
-        "stage": "article_selection",
-        "message": "Selected 6 attributable articles for the newsletter.",
-        "status": "success"
-      },
-      {
-        "id": "b31ef264-2ffc-4590-a02c-8558fb34f0e2",
-        "timestamp": "2026-12-17T13:31:16.309Z",
-        "stage": "writing",
-        "message": "Drafted newsletter \"AI Agent Weekly: Tokenomics, Physical Robotics, and Architectural Simplicity\" covering 5 grounded article(s).",
-        "status": "success"
-      },
-      {
-        "id": "524ec2e5-b083-4e51-9ff0-4370403ca4c2",
-        "timestamp": "2026-12-17T13:31:58.155Z",
-        "stage": "self_review",
-        "message": "Self-review flagged 1 issue(s) (score 7.5/10) — routing to refinement.",
-        "detail": "Mismatch between selected article count (6) and actual articles included in the draft (5).",
-        "status": "warning"
-      }
-    ],
-    "createdAt": "2026-12-17T13:30:20.243Z",
-    "updatedAt": "2026-12-17T13:31:58.166Z"
   }
 ]

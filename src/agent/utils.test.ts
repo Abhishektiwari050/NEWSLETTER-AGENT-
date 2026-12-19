@@ -14,6 +14,7 @@ import {
   resolveSafeOutputPath,
   sanitizeHref,
 } from './utils.ts';
+import { extractArticleText, searchArxiv } from './tools.ts';
 import type { NewsletterDraft, RawArticle } from './types.ts';
 
 test('assertSafeExternalUrl allows public https/http URLs and blocks SSRF targets', () => {
@@ -23,6 +24,9 @@ test('assertSafeExternalUrl allows public https/http URLs and blocks SSRF target
   assert.throws(() => assertSafeExternalUrl('http://169.254.169.254/latest/meta-data'), UnsafeUrlError);
   assert.throws(() => assertSafeExternalUrl('http://192.168.1.10/admin'), UnsafeUrlError);
   assert.throws(() => assertSafeExternalUrl('http://10.0.0.5/secret'), UnsafeUrlError);
+  assert.throws(() => assertSafeExternalUrl('http://100.64.0.1/internal'), UnsafeUrlError);
+  assert.throws(() => assertSafeExternalUrl('http://224.0.0.1/multicast'), UnsafeUrlError);
+  assert.throws(() => assertSafeExternalUrl('http://[::ffff:127.0.0.1]/secret'), UnsafeUrlError);
   assert.throws(() => assertSafeExternalUrl('file:///etc/passwd'), UnsafeUrlError);
   assert.throws(() => assertSafeExternalUrl('javascript:alert(1)'), UnsafeUrlError);
 });
@@ -129,4 +133,56 @@ test('resolveSafeOutputPath blocks directory traversal', () => {
   const neutralized = resolveSafeOutputPath(base, '../../etc/passwd');
   assert.equal(neutralized.startsWith(base + path.sep), true);
   assert.equal(path.basename(neutralized), 'passwd');
+});
+
+test('extractArticleText blocks SSRF redirects and extracts clean arXiv abstracts', async () => {
+  const redirectMock: typeof fetch = async () =>
+    new Response(null, {
+      status: 302,
+      headers: { location: 'http://127.0.0.1:3000/api/runs' },
+    });
+
+  await assert.rejects(
+    () => extractArticleText('https://news.example.com/article', redirectMock),
+    UnsafeUrlError,
+  );
+
+  const arxivMock: typeof fetch = async () =>
+    new Response(
+      '<html><head><title>Paper Title</title></head><body><blockquote class="abstract">Abstract: Multi-agent coordination benchmark evaluating tool-use reliability across real tasks.</blockquote><p>arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly.</p></body></html>',
+      { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    );
+
+  const extracted = await extractArticleText('https://arxiv.org/abs/2612.12345', arxivMock);
+  assert.equal(extracted.text.includes('Multi-agent coordination benchmark'), true);
+  assert.equal(extracted.text.toLowerCase().includes('arxivlabs'), false);
+});
+
+test('searchArxiv builds AND-joined keyword queries for higher relevance', async () => {
+  let requestedUrl = '';
+  const mockFetch: typeof fetch = async (input) => {
+    requestedUrl = String(input);
+    return new Response('<feed></feed>', {
+      status: 200,
+      headers: { 'content-type': 'application/xml' },
+    });
+  };
+
+  await searchArxiv('multi-agent orchestration MCP servers', mockFetch);
+  assert.equal(requestedUrl.includes('all:multi+AND+all:agent+AND+all:orchestration+AND+all:mcp'), true);
+});
+
+test('searchGoogleNewsRss assigns unique IDs to links sharing the same URL prefix', async () => {
+  const { searchGoogleNewsRss } = await import('./tools.ts');
+  const rss = `<?xml version="1.0" encoding="UTF-8"?><rss><channel>
+    <item><title>First Story - Source A</title><link>https://news.google.com/rss/articles/ARTICLE_ONE</link><source>Source A</source></item>
+    <item><title>Second Story - Source B</title><link>https://news.google.com/rss/articles/ARTICLE_TWO</link><source>Source B</source></item>
+  </channel></rss>`;
+  const mockFetch: typeof fetch = async () =>
+    new Response(rss, { status: 200, headers: { 'content-type': 'application/xml' } });
+  const items = await searchGoogleNewsRss('ai agents', mockFetch);
+  const itemsSecondQuery = await searchGoogleNewsRss('mcp servers', mockFetch);
+  assert.equal(items.length, 2);
+  assert.notEqual(items[0].id, items[1].id);
+  assert.equal(items[0].id, itemsSecondQuery[0].id);
 });

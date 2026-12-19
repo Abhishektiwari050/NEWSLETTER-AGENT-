@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import * as cheerio from 'cheerio';
@@ -9,6 +10,7 @@ import {
   renderNewsletterHtml,
   renderNewsletterMarkdown,
   resolveSafeOutputPath,
+  tokenizeTitle,
 } from './utils.ts';
 import type { NewsletterLLM } from './llm.ts';
 import type { DeliveryArtifact, NewsletterDraft, RawArticle } from './types.ts';
@@ -20,26 +22,81 @@ export interface SearchProvidersDeps {
 }
 
 const DEFAULT_TIMEOUT_MS = 7000;
-const MAX_FETCH_BYTES = 250_000;
+const MAX_HTML_BYTES = 250_000;
+const MAX_FEED_BYTES = 1_500_000;
+const MAX_REDIRECTS = 3;
+
+async function readBodyWithLimit(res: Response, maxBytes: number): Promise<string> {
+  if (!res.body) {
+    return (await res.text()).slice(0, maxBytes);
+  }
+  const reader = res.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    if (!value) continue;
+    const remaining = maxBytes - total;
+    if (remaining <= 0) {
+      await reader.cancel().catch(() => {});
+      break;
+    }
+    if (value.byteLength > remaining) {
+      chunks.push(value.subarray(0, remaining));
+      total += remaining;
+      await reader.cancel().catch(() => {});
+      break;
+    }
+    chunks.push(value);
+    total += value.byteLength;
+  }
+  const merged = new Uint8Array(total);
+  let offset = 0;
+  for (const chunk of chunks) {
+    merged.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return new TextDecoder('utf-8', { fatal: false }).decode(merged);
+}
 
 async function fetchTextWithTimeout(
   fetchImpl: typeof fetch,
   url: string,
   timeoutMs = DEFAULT_TIMEOUT_MS,
-): Promise<{ status: number; ok: boolean; contentType: string; text: string }> {
+  maxBytes = MAX_FEED_BYTES,
+): Promise<{ status: number; ok: boolean; contentType: string; text: string; finalUrl: string }> {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
+  let currentUrl = url;
   try {
-    const res = await fetchImpl(url, {
-      signal: controller.signal,
-      headers: {
-        'User-Agent': 'NewsroomDispatchAgent/1.0 (+https://example.org)',
-        Accept: 'application/json, application/xml, text/xml, text/html;q=0.9',
-      },
-    });
-    const contentType = res.headers.get('content-type') ?? '';
-    const text = await res.text();
-    return { status: res.status, ok: res.ok, contentType, text };
+    for (let hop = 0; hop <= MAX_REDIRECTS; hop += 1) {
+      const safe = assertSafeExternalUrl(currentUrl);
+      const res = await fetchImpl(safe.toString(), {
+        signal: controller.signal,
+        redirect: 'manual',
+        headers: {
+          'User-Agent': 'NewsroomDispatchAgent/1.0 (+https://example.org)',
+          Accept: 'application/json, application/xml, text/xml, text/html;q=0.9',
+        },
+      });
+
+      if (res.status >= 300 && res.status < 400) {
+        const location = res.headers.get('location');
+        if (!location || hop === MAX_REDIRECTS) {
+          throw new Error(`Too many or empty redirects fetching ${safe.hostname}`);
+        }
+        const resolved = new URL(location, safe.toString()).toString();
+        assertSafeExternalUrl(resolved);
+        currentUrl = resolved;
+        continue;
+      }
+
+      const contentType = res.headers.get('content-type') ?? '';
+      const text = await readBodyWithLimit(res, maxBytes);
+      return { status: res.status, ok: res.ok, contentType, text, finalUrl: safe.toString() };
+    }
+    throw new Error('Exceeded redirect limit');
   } finally {
     clearTimeout(timer);
   }
@@ -135,7 +192,7 @@ export async function searchGoogleNewsRss(query: string, fetchImpl: typeof fetch
       parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate.toISOString().slice(0, 10) : undefined;
 
     results.push({
-      id: `gn-${idx}-${Buffer.from(link).toString('base64url').slice(0, 10)}`,
+      id: `gn-${crypto.createHash('sha256').update(link).digest('hex').slice(0, 12)}`,
       title: cleanTitle,
       url: link,
       sourceName: sourceText || 'Google News',
@@ -150,7 +207,12 @@ export async function searchGoogleNewsRss(query: string, fetchImpl: typeof fetch
 }
 
 export async function searchArxiv(query: string, fetchImpl: typeof fetch): Promise<RawArticle[]> {
-  const url = `https://export.arxiv.org/api/query?search_query=all:${encodeURIComponent(query)}&sortBy=submittedDate&sortOrder=descending&max_results=6`;
+  const tokens = Array.from(new Set(tokenizeTitle(query))).slice(0, 4);
+  const expr =
+    tokens.length > 0
+      ? tokens.map((t) => `all:${t}`).join('+AND+')
+      : `all:${encodeURIComponent(query)}`;
+  const url = `https://export.arxiv.org/api/query?search_query=${expr}&sortBy=submittedDate&sortOrder=descending&max_results=6`;
   const res = await fetchTextWithTimeout(fetchImpl, url);
   if (!res.ok) {
     throw new Error(`arXiv API failed with HTTP ${res.status}`);
@@ -174,7 +236,7 @@ export async function searchArxiv(query: string, fetchImpl: typeof fetch): Promi
     }
 
     results.push({
-      id: `arxiv-${idx}-${Buffer.from(link).toString('base64url').slice(0, 10)}`,
+      id: `arxiv-${crypto.createHash('sha256').update(link).digest('hex').slice(0, 12)}`,
       title,
       url: link,
       sourceName: 'arXiv',
@@ -194,7 +256,7 @@ export async function extractArticleText(
   fetchImpl: typeof fetch,
 ): Promise<{ title?: string; text: string }> {
   const safeUrl = assertSafeExternalUrl(rawUrl);
-  const res = await fetchTextWithTimeout(fetchImpl, safeUrl.toString(), 5500);
+  const res = await fetchTextWithTimeout(fetchImpl, safeUrl.toString(), 5500, MAX_HTML_BYTES);
   if (!res.ok) {
     throw new Error(`Fetch returned HTTP ${res.status}`);
   }
@@ -203,16 +265,29 @@ export async function extractArticleText(
     return { text: '' };
   }
 
-  const body = res.text.slice(0, MAX_FETCH_BYTES);
-  const $ = cheerio.load(body);
-  $('script, style, noscript, iframe, nav, footer, header').remove();
+  const $ = cheerio.load(res.text);
+  $('script, style, noscript, iframe, nav, footer, header, aside, [role="contentinfo"], [role="navigation"]').remove();
 
   const pageTitle = $('title').first().text().replace(/\s+/g, ' ').trim() || undefined;
+
+  // Prefer the real paper abstract on arXiv instead of site chrome/boilerplate
+  if (safeUrl.hostname.endsWith('arxiv.org') && safeUrl.pathname.startsWith('/abs/')) {
+    const abstractText = $('blockquote.abstract')
+      .first()
+      .text()
+      .replace(/^Abstract:\s*/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+    if (abstractText.length > 40) {
+      return { title: pageTitle, text: abstractText.slice(0, 1600) };
+    }
+  }
+
   const metaDesc = $('meta[name="description"]').attr('content')?.trim() ?? '';
   const paragraphs = $('article p, main p, p')
     .map((_, p) => $(p).text().replace(/\s+/g, ' ').trim())
     .get()
-    .filter((p) => p.length > 45)
+    .filter((p) => p.length > 45 && !p.toLowerCase().includes('arxivlabs'))
     .slice(0, 6);
 
   const combined = [metaDesc, ...paragraphs].filter(Boolean).join(' ').slice(0, 1600);

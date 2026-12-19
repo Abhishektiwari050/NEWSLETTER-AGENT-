@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Code, Download, Eye, FileText, MailCheck } from 'lucide-react';
+import { Check, Code, Copy, Download, Eye, FileText, MailCheck } from 'lucide-react';
 import { renderNewsletterHtml, renderNewsletterMarkdown } from '../agent/render.ts';
 import type { AgentRunRecord } from '../agent/types.ts';
 
@@ -9,8 +9,17 @@ interface NewsletterPreviewProps {
 
 type PreviewFormat = 'rendered' | 'markdown' | 'html';
 
+function displayRelativePath(rawPath: string): string {
+  const marker = 'output/newsletters/';
+  const idx = rawPath.indexOf(marker);
+  if (idx !== -1) return rawPath.slice(idx);
+  const parts = rawPath.split('/');
+  return parts[parts.length - 1] ?? rawPath;
+}
+
 export function NewsletterPreview({ run }: NewsletterPreviewProps) {
   const [viewFormat, setViewFormat] = useState<PreviewFormat>('rendered');
+  const [copiedTarget, setCopiedTarget] = useState<'subject' | 'body' | null>(null);
 
   const htmlOutput = useMemo(() => {
     if (run.delivery?.htmlContent) return run.delivery.htmlContent;
@@ -24,6 +33,18 @@ export function NewsletterPreview({ run }: NewsletterPreviewProps) {
     return '';
   }, [run.delivery, run.draft]);
 
+  const copyText = async (target: 'subject' | 'body', text: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedTarget(target);
+      setTimeout(() => {
+        setCopiedTarget((curr) => (curr === target ? null : curr));
+      }, 1800);
+    } catch {
+      // Clipboard API unavailable in restricted contexts
+    }
+  };
+
   if (!run.draft) {
     return (
       <div className="bg-white border border-slate-200 rounded-lg p-8 text-center">
@@ -35,6 +56,9 @@ export function NewsletterPreview({ run }: NewsletterPreviewProps) {
       </div>
     );
   }
+
+  const bodyToCopy = viewFormat === 'html' ? htmlOutput : markdownOutput;
+  const copyLabel = viewFormat === 'html' ? 'Copy HTML' : 'Copy Markdown';
 
   return (
     <div className="space-y-4">
@@ -50,12 +74,13 @@ export function NewsletterPreview({ run }: NewsletterPreviewProps) {
                 Simulated Delivery Saved &middot; {run.delivery.recipientSummary}
               </div>
               <div className="text-emerald-800 font-mono-tabular mt-0.5 break-all">
-                Saved files: {run.delivery.htmlPath} &amp; {run.delivery.markdownPath}
+                Saved files: {displayRelativePath(run.delivery.htmlPath)} &amp;{' '}
+                {displayRelativePath(run.delivery.markdownPath)}
               </div>
             </div>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
             <a
               href={`/api/runs/${encodeURIComponent(run.runId)}/download/html`}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-900 bg-white border border-slate-300 rounded-md hover:bg-slate-50 whitespace-nowrap shrink-0"
@@ -76,51 +101,91 @@ export function NewsletterPreview({ run }: NewsletterPreviewProps) {
 
       <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
         <div className="px-4 py-3 border-b border-slate-200 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <div className="text-xs text-slate-500">Email Subject</div>
-            <div className="text-sm font-semibold text-slate-900 truncate">
-              {run.draft.subject}
+            <div className="flex items-center gap-2 min-w-0">
+              <div className="text-sm font-semibold text-slate-900 truncate">
+                {run.draft.subject}
+              </div>
+              <button
+                type="button"
+                aria-label="Copy subject line"
+                onClick={() => void copyText('subject', run.draft!.subject)}
+                className="inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-medium text-slate-600 hover:text-slate-900 rounded border border-slate-200 hover:bg-slate-50 whitespace-nowrap shrink-0"
+              >
+                {copiedTarget === 'subject' ? (
+                  <>
+                    <Check className="w-3 h-3 text-emerald-700" aria-hidden="true" />
+                    Copied
+                  </>
+                ) : (
+                  <>
+                    <Copy className="w-3 h-3" aria-hidden="true" />
+                    Copy
+                  </>
+                )}
+              </button>
             </div>
           </div>
 
-          <div
-            role="group"
-            aria-label="Newsletter output format"
-            className="inline-flex items-center p-1 bg-slate-100 rounded-md border border-slate-200 shrink-0"
-          >
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
             <button
               type="button"
-              aria-pressed={viewFormat === 'rendered'}
-              onClick={() => setViewFormat('rendered')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
-                viewFormat === 'rendered' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
-              }`}
+              onClick={() => void copyText('body', bodyToCopy)}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-200 rounded-md hover:bg-slate-50 whitespace-nowrap shrink-0"
             >
-              <Eye className="w-3.5 h-3.5" aria-hidden="true" />
-              Preview
+              {copiedTarget === 'body' ? (
+                <>
+                  <Check className="w-3.5 h-3.5 text-emerald-700" aria-hidden="true" />
+                  Copied
+                </>
+              ) : (
+                <>
+                  <Copy className="w-3.5 h-3.5" aria-hidden="true" />
+                  {copyLabel}
+                </>
+              )}
             </button>
-            <button
-              type="button"
-              aria-pressed={viewFormat === 'markdown'}
-              onClick={() => setViewFormat('markdown')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
-                viewFormat === 'markdown' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
-              }`}
+
+            <div
+              role="group"
+              aria-label="Newsletter output format"
+              className="inline-flex items-center p-1 bg-slate-100 rounded-md border border-slate-200 shrink-0"
             >
-              <FileText className="w-3.5 h-3.5" aria-hidden="true" />
-              Markdown
-            </button>
-            <button
-              type="button"
-              aria-pressed={viewFormat === 'html'}
-              onClick={() => setViewFormat('html')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
-                viewFormat === 'html' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
-              }`}
-            >
-              <Code className="w-3.5 h-3.5" aria-hidden="true" />
-              HTML
-            </button>
+              <button
+                type="button"
+                aria-pressed={viewFormat === 'rendered'}
+                onClick={() => setViewFormat('rendered')}
+                className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
+                  viewFormat === 'rendered' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <Eye className="w-3.5 h-3.5" aria-hidden="true" />
+                Preview
+              </button>
+              <button
+                type="button"
+                aria-pressed={viewFormat === 'markdown'}
+                onClick={() => setViewFormat('markdown')}
+                className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
+                  viewFormat === 'markdown' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <FileText className="w-3.5 h-3.5" aria-hidden="true" />
+                Markdown
+              </button>
+              <button
+                type="button"
+                aria-pressed={viewFormat === 'html'}
+                onClick={() => setViewFormat('html')}
+                className={`inline-flex items-center gap-1.5 px-3 py-1 text-xs font-medium rounded whitespace-nowrap shrink-0 ${
+                  viewFormat === 'html' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600'
+                }`}
+              >
+                <Code className="w-3.5 h-3.5" aria-hidden="true" />
+                HTML
+              </button>
+            </div>
           </div>
         </div>
 

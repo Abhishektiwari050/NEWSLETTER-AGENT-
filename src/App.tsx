@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { AlertCircle } from 'lucide-react';
+import { AlertCircle, X } from 'lucide-react';
 import type { AgentRunRecord, ExecutionMode } from './agent/types.ts';
 import { CritiquePanel } from './components/CritiquePanel.tsx';
 import { GoalComposer } from './components/GoalComposer.tsx';
@@ -191,6 +191,27 @@ export default function App() {
     }
   };
 
+  const handleDeleteRun = async (runId: string) => {
+    setApiError(null);
+    try {
+      const res = await fetch(`/api/runs/${encodeURIComponent(runId)}`, {
+        method: 'DELETE',
+      });
+      const data = (await res.json()) as { error?: string };
+      if (!res.ok) {
+        setApiError(data.error ?? 'Failed to delete dispatch.');
+        return;
+      }
+      setRuns((prev) => {
+        const remaining = prev.filter((r) => r.runId !== runId);
+        setActiveRunId((curr) => (curr === runId ? (remaining[0]?.runId ?? null) : curr));
+        return remaining;
+      });
+    } catch (err) {
+      setApiError(err instanceof Error ? err.message : 'Network error deleting dispatch.');
+    }
+  };
+
   const handleNewDispatch = () => {
     setActiveRunId(null);
     setValidationError(null);
@@ -235,6 +256,7 @@ export default function App() {
             setActiveRunId(id);
             setApiError(null);
           }}
+          onDeleteRun={handleDeleteRun}
         />
 
         <main className="flex-1 min-w-0 p-4 sm:p-6 lg:p-8 max-w-6xl space-y-5">
@@ -254,13 +276,23 @@ export default function App() {
           {apiError && (
             <div
               role="alert"
-              className="bg-red-50 border border-red-200 rounded-lg p-4 flex items-start gap-2.5 text-xs text-red-900"
+              className="bg-red-50 border border-red-200 rounded-lg p-4 flex items-start justify-between gap-3 text-xs text-red-900"
             >
-              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-700" aria-hidden="true" />
-              <div>
-                <span className="font-semibold">Error: </span>
-                {apiError}
+              <div className="flex items-start gap-2.5">
+                <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-700" aria-hidden="true" />
+                <div>
+                  <span className="font-semibold">Error: </span>
+                  {apiError}
+                </div>
               </div>
+              <button
+                type="button"
+                aria-label="Dismiss error"
+                onClick={() => setApiError(null)}
+                className="p-0.5 rounded text-red-700 hover:bg-red-100 shrink-0"
+              >
+                <X className="w-3.5 h-3.5" aria-hidden="true" />
+              </button>
             </div>
           )}
 
@@ -283,6 +315,7 @@ export default function App() {
 
               {activeRun.status === 'awaiting_approval' && (
                 <HitlApprovalBar
+                  key={activeRun.runId}
                   isSubmitting={isResuming}
                   onApprove={handleApprove}
                   onRequestChanges={handleRequestChanges}

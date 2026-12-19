@@ -76,9 +76,15 @@ function isPrivateOrLoopbackHostname(hostname: string): boolean {
     return true;
   }
 
-  // IPv6 private/link-local ranges
+  // IPv6 private/link-local/mapped ranges
   if (lower.includes(':')) {
-    if (lower.startsWith('fe80:') || lower.startsWith('fc') || lower.startsWith('fd') || lower === '::') {
+    if (
+      lower.startsWith('fe80:') ||
+      lower.startsWith('fc') ||
+      lower.startsWith('fd') ||
+      lower.startsWith('::ffff:') ||
+      lower === '::'
+    ) {
       return true;
     }
   }
@@ -87,7 +93,8 @@ function isPrivateOrLoopbackHostname(hostname: string): boolean {
   const ipv4Match = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/.exec(lower);
   if (ipv4Match) {
     const [a, b] = [Number(ipv4Match[1]), Number(ipv4Match[2])];
-    if (a === 127 || a === 10 || a === 0) return true;
+    if (a === 127 || a === 10 || a === 0 || a >= 224) return true;
+    if (a === 100 && b >= 64 && b <= 127) return true;
     if (a === 169 && b === 254) return true;
     if (a === 172 && b >= 16 && b <= 31) return true;
     if (a === 192 && b === 168) return true;
