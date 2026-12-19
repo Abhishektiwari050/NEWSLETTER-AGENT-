@@ -1,0 +1,6 @@
+{
+  "name": "Newsroom Dispatch Agent",
+  "description": "Autonomous LangGraph newsletter agent with multi-source web research, self-reflection critique, and Human-in-the-Loop editorial approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

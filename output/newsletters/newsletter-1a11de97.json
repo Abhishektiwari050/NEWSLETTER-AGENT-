@@ -1,0 +1,52 @@
+{
+  "subject": "Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits",
+  "title": "Autonomous AI Agent Dispatch",
+  "subtitle": "Navigating the latest breakthroughs in agent economics, robotics, enterprise architecture, and security.",
+  "introduction": "Welcome to this week's briefing on autonomous AI agents. As agentic systems transition deeper into production environments, practitioners face new frontiers in cost optimization, hardware control, and security resilience. This week highlights critical updates from AWS, Anthropic, Adobe, and security researchers.",
+  "articles": [
+    {
+      "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+      "summary": "AWS has open-sourced a new tokenomics framework specifically engineered to help developers and enterprises monitor, control, and optimize operational costs associated with running AI agents.",
+      "keyTakeaway": "Cost containment is becoming a first-class citizen in agent architecture as multi-step reasoning loops drive up token consumption.",
+      "sourceName": "infoq.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
+      "summary": "Amazon Web Services outlines five core architectural hurdles encountered when scaling multi-agent systems in enterprise environments, offering practical solutions derived from Deep Insight's deployment.",
+      "keyTakeaway": "Overcoming latency and coordination bottlenecks requires robust orchestration patterns tailored for multi-agent workflows.",
+      "sourceName": "Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
+      "publishedAt": "2026-10-21"
+    },
+    {
+      "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+      "summary": "Adobe has announced specialized tooling designed to help brands adapt as personal AI consumer agents fundamentally transform digital commerce and customer acquisition.",
+      "keyTakeaway": "Commerce interfaces must evolve to accommodate machine-to-machine interactions driven by personal shopping agents.",
+      "sourceName": "Adobe Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "title": "Anthropic unveils AI agents that can control robots and machines",
+      "summary": "Anthropic expands the operational boundaries of its AI models by introducing agents capable of direct control over physical robots and industrial machinery.",
+      "keyTakeaway": "Bridging digital reasoning models with physical hardware actuation opens up massive potential for industrial automation.",
+      "sourceName": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "Security analysts report a rapid, highly targeted attack where a suspected autonomous AI agent leveraged a critical Citrix NetScaler vulnerability to exfiltrate configurations in just six hours.",
+      "keyTakeaway": "Autonomous agents present unprecedented velocity in threat execution, demanding equally automated and rapid defensive responses.",
+      "sourceName": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+      "publishedAt": "2026-12-15"
+    }
+  ],
+  "closing": "As agents bridge the gap into physical control systems and handle complex enterprise tasks, balancing cost, architecture, and security remains paramount. Stay tuned for next week's deep dive into autonomous systems.",
+  "generatedAt": "2026-12-17T13:34:39.095Z",
+  "deliveredAt": "2026-12-17T13:35:15.537Z",
+  "recipientSummary": "Simulated send to subscribers (Fully Autonomous)"
+}

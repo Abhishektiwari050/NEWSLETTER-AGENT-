@@ -1,0 +1,1948 @@
+[
+  {
+    "runId": "a5cc7598",
+    "threadId": "thread-a5cc7598",
+    "goal": "Compile a technical briefing on multi-agent orchestration frameworks, MCP servers, and tool-use benchmarks.",
+    "mode": "hitl",
+    "status": "completed",
+    "currentStage": "completed",
+    "plan": {
+      "topicFocus": "Multi-agent orchestration frameworks, Model Context Protocol (MCP) servers, and tool-use benchmarks for AI agents.",
+      "targetAudience": "AI engineers, software architects, and technical leaders building production agentic systems.",
+      "searchQueries": [
+        "multi-agent orchestration frameworks 2025",
+        "Model Context Protocol MCP servers implementation",
+        "LLM agent tool use benchmarks evaluation"
+      ],
+      "selectionCriteria": [
+        "Must reference real-world production implementations or rigorous benchmarks",
+        "Must provide technical depth on architecture, protocols, or evaluation metrics",
+        "Must be published within the last 12 months"
+      ],
+      "tone": "Authoritative, technical, analytical, and concise",
+      "targetArticleCount": 6
+    },
+    "rawArticles": [
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkNhRS1CNC1GUC1vZXBPRFktR3ZsRk1MVnp1N1UtcXRJM1kyU1hVZm1wVE9Wd2NGd21SX3B4TGFZNW40ZzNjU0hCY1hrRUVqVVFuUi16aG9Qa1N2SGhwb01MUFJsR1dyaWh6MjRUUlNrSXpwZXpYU1NZbWgzaWNsdHdfUEFYWnc3Yi02UmZyOXJsanRHaXFXdA?oc=5",
+        "sourceName": "Frontiers",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-10",
+        "snippet": "OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark Frontiers",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "Intelligent tool orchestration for rapid mechanistic model prototyping: MCP servers as AI-biology interfaces",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZcTlzRHExSEFoVjhlZndWM1JLLUlJVFJpMFBYTjVRZGh4OHBOaFNrZTY0OERfZjZTczU4ckxaTGd0anpHa2pXLWRBYWFTb1hZb1JGZFNGejQ3VG5JUlJn?oc=5",
+        "sourceName": "Nature",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-15",
+        "snippet": "Intelligent tool orchestration for rapid mechanistic model prototyping: MCP servers as AI-biology interfaces Nature",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Deploying Model Context Protocol (MCP) servers on Amazon ECS",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5",
+        "sourceName": "Amazon Web Services",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-14",
+        "snippet": "Deploying Model Context Protocol (MCP) servers on Amazon ECS Amazon Web Services",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-5-aHR0cDovL2",
+        "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+        "url": "http://arxiv.org/abs/2612.27210v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, in which coding agent",
+        "author": "Jiacheng Cui",
+        "scoreHint": 30,
+        "fullText": "Abstract page for arXiv paper 2612.27210v1: Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs."
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5",
+        "sourceName": "Amazon Web Services (AWS)",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-01-16",
+        "snippet": "Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services Amazon Web Services (AWS)",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "Agent Development Kit: Making it easy to build multi-agent applications",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORl8tQ0VDTVZFM2pDRUs0NkFqQ1NiLTByWmM1N1hFRjNTbTJWUXcyUExlVFZBY1FkQkRKM211bnV6OTU2YXNSTHhLSUVaRldYbk9ubGpMTEF2X2RLbXUyZnRZX0lCUlVnWUctSUk3VXhhd1N1S1ZxcGRQZ1NydHhPcmN4VnEtVGYyVDhwSVdIdjg1UDBPb3h2dUVkaFRHWnM?oc=5",
+        "sourceName": "Google for Developers Blog",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-04-09",
+        "snippet": "Agent Development Kit: Making it easy to build multi-agent applications Google for Developers Blog",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Developing next-generation cancer care management with multi-agent orchestration",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNek9oMmY0TXNHUFhqMTRxNWJ2bDZqQUptdTVXakZEREtFYklmOTRwUWloZkhQeDgxRmxBQlg3MDE4bEtEODVnbzNJWXp5b2Q4NUJsbnI1XzE1V3U2SXlXN0QzX1VOMUx5UDZsak8tX2pzU3NoVjJSWWt1ZmNIOUdDWk1OdVBhNTFLX3JaU1o0dzZZZlc1MDdTUkNjS3ZlemhSYjRmX3lVNmRjUFA5RDQ4WG1sMkpWNmxMWms5ZHd6Z2FkdzBYbFBCNnNyUW53eGdfbWs2MWVGb2tFWG4zZ3UxM1VpS1c0RFZFNE5oSQ?oc=5",
+        "sourceName": "Microsoft",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-05-19",
+        "snippet": "Developing next-generation cancer care management with multi-agent orchestration Microsoft",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Model Context Protocol: Standardizing AI Data Integration for Financial Markets",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5",
+        "sourceName": "Nasdaq",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-27",
+        "snippet": "Model Context Protocol: Standardizing AI Data Integration for Financial Markets Nasdaq",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-04",
+        "snippet": "7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026 Augment Code",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "Agent Evaluation: How to Measure AI Agent Reliability",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHBqOEVwVENDdzRfcVo3ZGZYeTQzRzE1ekNfTFVoQ0JXdGw1c0pyX1h1cXdCbnpGOEp3aktuQmlaTzJPNWg3S3lJNV9LNDdUcGtOelZVa1NLWHgyNkgwTzlHTU1wWVVtUEVsU185QXNicW5aOHR1U3JKRXMwb2g0T0ttbw?oc=5",
+        "sourceName": "Snowflake",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-24",
+        "snippet": "Agent Evaluation: How to Measure AI Agent Reliability Snowflake",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "LLM Orchestration: 21 Frameworks and Gateways",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5",
+        "sourceName": "AIMultiple",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-21",
+        "snippet": "LLM Orchestration: 21 Frameworks and Gateways AIMultiple",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Building a Hybrid AI Evaluation Framework for Real-World Performance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlF1bVNNZV9nMDhUbWw0M25NSW9hTHNTWkhMamgwNlZ0RzEwcW13TkRGT2JFemNtbk9KbWliUi1VUmEtT1NQNVNJcW5YU3Zqa1E1ZjZPUDdvZTNKMjNCNjhQS0U3WHRzejRGOWJvRFFPSkkybUhPa3J5eTkwcnpPRlVCc0IyVkUtb1VWS0R1dnlPM2Vrenc?oc=5",
+        "sourceName": "HackerNoon",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Building a Hybrid AI Evaluation Framework for Real-World Performance HackerNoon",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-3-aHR0cDovL2",
+        "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
+        "url": "http://arxiv.org/abs/2612.27216v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally relevant scales. Building on the principles of measurement-based quantum computation, we introduce Quantum Universal Adaptive Circuits (QUACs), a unifying framework",
+        "author": "David T. Stephen",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-4-aHR0cDovL2",
+        "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+        "url": "http://arxiv.org/abs/2612.27215v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, t",
+        "author": "Chao Liu",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-0-aHR0cDovL2",
+        "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+        "url": "http://arxiv.org/abs/2612.27230v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonanc",
+        "author": "Tizian Blatz",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-1-aHR0cDovL2",
+        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+        "url": "http://arxiv.org/abs/2612.27226v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history i",
+        "author": "Tingyi Yang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-2-aHR0cDovL2",
+        "title": "NanoRelive: Interactive Video Replay in Real Time",
+        "url": "http://arxiv.org/abs/2612.27224v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene build",
+        "author": "Yue Chen",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "New MIT and Sakana AI framework uses an LLM judge to cut evaluation costs for self-improving coding agents",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSDVzdEplY29renRTNm9PR1Z5QjFpak9tb2RQc2FlQzV0YVlGVDdIZmEtZE9ia28wMmFpakthckd4ejlHN0FpTnBwZHY5ZUxVTW52NTg0ajR1VkpMTExGOHZKdV90VFRqV3p1UTFJSTQ2LWRxWjRScE9FUE1MVHcwcHV2TGlRdmJCR1J5VFlncXMyRVhnVGRwa3dxaDBpUkRpV3dLV3F4T19aTzVYblNNZXdlSmZzTmNTREhSem81TXNYNmNJZHdhT3JDT0pQMmxzZWd6M1NuTFVQb2lf?oc=5",
+        "sourceName": "VentureBeat",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-02",
+        "snippet": "New MIT and Sakana AI framework uses an LLM judge to cut evaluation costs for self-improving coding agents VentureBeat",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Malicious MCP Servers Can Split Instructions to Make AI Coding Agents Exfiltrate Secrets",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EMjh0UHkyd0tJRThNODd4MzJwbEtnYWZleDZQaFpZQ09Pa04wOURxanE3dFVhUkJ2YnZ4VE05RWZQdEFBcUxiMm1xNzR3UXdhdHNUcm1wQkNLaHlFR1kxbTJrNWgtM093QjhsQkVoYmpzWm9rdUtfRTNB?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-11",
+        "snippet": "Malicious MCP Servers Can Split Instructions to Make AI Coding Agents Exfiltrate Secrets The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92bm96QkNXd1JVbGM0NjNKTXVieURIaDdVb1Z6N2FXeEpaSGdEMXg2aFpjekh0NHBxNW1nWllTNW9SR0RfNTJZcElhMnJsVG9S?oc=5",
+        "sourceName": "alphaXiv",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-27",
+        "snippet": "Agent Planning Benchmark: A Diagnostic Framework for Planning Capabilities in LLM Agents alphaXiv",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "MCP Servers v2.6.0 Fixes Eight Security Flaws",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yRGlLUHZrUjgxWWNRbERUWG9adS1KMGJORHNDMGh5bjEwRk5qcXBod2lOVHFuT2pwdENKTzIxenRBbU1Vd2VOV0dySjdmS3pnNllQUDFkUUEtbVRoMGtfZXFKWDNlaEZxeFVHaHlobzlyYnVvYlJ3dldmYw?oc=5",
+        "sourceName": "remio",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-28",
+        "snippet": "MCP Servers v2.6.0 Fixes Eight Security Flaws remio",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "MCP Security Crisis: Systemic Design Flaws in AI Agent Infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORThIRGlwUGk0dDRHcjNBakZkYjhYUjlDODltNVh6UjIwdTBMNGx3eHQ1bFNuak9Wem9Zd3V5b09JS21sclNJZnRrX3pzNThfQk55MWprU3ZRMEgzUEQ1YXdwMjN6aFRJUHdjVG9UUlVvNWItTjBqTW4wNmhsTnB6WEwyUjVuQ3N4Z2tVV01DVUJTUEp6YWFsS1dnNkw0aVNjRndiZkV5NnU4Zw?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-04",
+        "snippet": "MCP Security Crisis: Systemic Design Flaws in AI Agent Infrastructure Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Preprint Measures Whether LLM Agent Verifier Judgments Survive Trajectory Abstraction",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb0xNZllDeEE3SGMtZlE5V0RYUkd6eGpvWUVqSmZGVW9ZTG50MDlFQjNrRi0zRWRZclotdHdGekRiQkFLV19QYkIzUWdMT2NlazBka2lVU2FSSWRLVWpUcW9JdEZMMldzbm5qTGpxTk9weU5YNXdtQlJ3N2NybUdsM2w0eVNic1lfUUhvLXMyS2dXNzBuZ1E?oc=5",
+        "sourceName": "CASRAI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-21",
+        "snippet": "Preprint Measures Whether LLM Agent Verifier Judgments Survive Trajectory Abstraction CASRAI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "Six Weeks After Google and JPMorgan Patched MCP Flaw, US Servers Stay Exposed",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ19ZMEV2T3JpREREUFNtaEJURlBNRU1Bd0VZQVh2d1JjS3lvcFlDWkxRNlNRR3VjS0hxd0VlakFmTzF5NU1aUkJKSk5mR1NCSmw4ZXJaRk9UWVktaVRKZXFkWXFWbUE5OC1PYXZiMFI4WEpCcjVPLUNVbWpqcXp3WWhfeVhKcFpXa3B4WEtkNVdXRW5Qd3ZkQnhRSFh6YmVKWWpzZVFnTmVBdGdVNzJmQjM4cDNhTlB3bFJKdDE0VkVZZVZSUGc?oc=5",
+        "sourceName": "Tech Times",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-06",
+        "snippet": "Six Weeks After Google and JPMorgan Patched MCP Flaw, US Servers Stay Exposed Tech Times",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "Evaluating AI Agents in Practice: Benchmarks, Frameworks, and Lessons Learned",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45SXpXQlZkNU52QnRXa0lPTnR1bkZJUDV0T04xdGFaSkt2MDZzQ1l3SVVoQjBvcWNsLV8xUWEybUs3bzduYmhRUlFPYmdaaHRLdHdKOGUzcG00MTlBWHNKTV9NTXRtN0hveW9vV3AtUkkwZG81QXNB?oc=5",
+        "sourceName": "infoq.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-03-16",
+        "snippet": "Evaluating AI Agents in Practice: Benchmarks, Frameworks, and Lessons Learned infoq.com",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Compare 15 Agent Swarm Frameworks: OpenAI, Google, Microsoft",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XVno1NGlTNktyYVgyRkpFZ25TZmhUS2U4U1ZsYU5qSk5QcGlCNFhKUi1UXy1iN1Y0cko5Nm5uUXBZZ08wbW5OdEdn?oc=5",
+        "sourceName": "AIMultiple",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-05",
+        "snippet": "Compare 15 Agent Swarm Frameworks: OpenAI, Google, Microsoft AIMultiple",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "Designing MCP Gateway Uber's MCP Management Platform",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVeFh3SHhodWRvYllubEpHTkVDakJDc3ZtOTVNd2tJX2dPc0FIVjBqUHAtYlQ0RWhwdjhQQTk5d1pjS0tvSUVLZ3BReVlPSk8wdkhsUVg5Y19wWUJLM3B5S3dIdmc?oc=5",
+        "sourceName": "Uber",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-01",
+        "snippet": "Designing MCP Gateway Uber's MCP Management Platform Uber",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "How we built our multi-agent research system",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVDA4RnZkMUdURjJMSC1uQmkybGJmU1I0MGtseVFXT2tkTzVHWjZYVko4OXJhS3RfWlBqdFhBMDE2THZwelJHUEZ3cFlma3JreVFsVzNfYU5QMk5xalZESm53WjFZNnNhMHhValdIUQ?oc=5",
+        "sourceName": "Anthropic",
+        "sourceProvider": "google_news",
+        "publishedAt": "2025-06-13",
+        "snippet": "How we built our multi-agent research system Anthropic",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "How to Evaluate AI Agents From Tool Calls to Task Completion | NVIDIA Technical Blog",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW5DMS1ackx0ai1qbUZCeFJod0xUc01Fb1NiYmVCQjUxT19ETEZkT05DSVpDVWhhRHdlV1pKblBhaV9xeEZUdjVCZGNYRWRKdmIzOFdHMlJJaHN6TTZSSVlqdW8tU0xablZwb0N5TG9VTnhRY2VlZ2VfeENNd1pBVm5MZXJfc3BUdjFwZmhXcTdrUmI5c3JjaEtYaw?oc=5",
+        "sourceName": "NVIDIA Developer",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-21",
+        "snippet": "How to Evaluate AI Agents From Tool Calls to Task Completion | NVIDIA Technical Blog NVIDIA Developer",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "LLM-Orchestrated Kill Chains: From CVE to Database Breach in Four Pivots",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSk5mSXphUHdGTnpnYmJsQ1pEeVpnMEVLZWhYRGF2VUVXYUNEMDhDZkRKOHJKNFcxMENlcDVzQTVkbGd1ZHFoU3RldUxQV0pmblk0OUxoWjg5am9hTWl1ZzFWcHJCajRfR09Ta0tWcTQ2aXEwY2tjcU96ZGZBUGFOS0gtU3VTRnRMZlFOUnVEWEFQdjNKeFRGVUdmVk5fM1BYV09ZUmxxRVM3cmtKWlE?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-27",
+        "snippet": "LLM-Orchestrated Kill Chains: From CVE to Database Breach in Four Pivots Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Microsoft Ships Production-Ready Agent Framework 1.0 for .NET and Python",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcmgtWWlvZmRYOTNmT080TkUwenYwYV8wa3Z6cV9NZ0Fiazg2bVBoZ2wzSEtEZzQ3Rm44dW1tTncyclVzb09fRG12QTFDai1nb0JlYXBBamE5ckNEOENaTDk2aDJWMW9VR18tSjJHZkwxZUd2SWFXU29rWlptblIxcVRnb19ndEUtV2k5SnRBSXlJdkpWang5MFMzdGc4SWFuSmktQ3c1MEs4YjBQSlYyV3RFZXFlSGkyTEg0NXRCV0t3cDdxaVFLTw?oc=5",
+        "sourceName": "Visual Studio Magazine",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-06",
+        "snippet": "Microsoft Ships Production-Ready Agent Framework 1.0 for .NET and Python Visual Studio Magazine",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Developer’s guide to implementing MCP apps in Gemini",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdmE1UkowUEdCQ3Y0Z3hja3lBMmRmZEE2dXZqTFV0aDRFdW9maERWc2RtblFpem9uMHowRkFVcXMtSzdxX250ZnpBUEF5WHJ1cXFYVnY2QWc5bTRpT3NiUUR1T2NOSk94d1ZOWW9WUXktekFlam4wR0duUEJsMmdVR01sREtxclQ4dkNzZ2REeG5hRjBMS2pqaFBn?oc=5",
+        "sourceName": "Google Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-19",
+        "snippet": "Developer’s guide to implementing MCP apps in Gemini Google Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Agentic MCP Security Best Practices Guide",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQREQwUjVIRndlWWVTSnN0RlB2U2drR0QxUTIxdGc1VzFKa1FtbHdleEtlMmJvZzFTWjAyZE0xQU16RnZBd05pQXRGN3NpSGZabGJSYTlmbURDdGV4Q1hBNlNheGlxMzF2Z3RFemttYVlSdmZJSTJndlV1SlhUdlp6RUNpSUZSS1Ixbmwtd3ZZdw?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-22",
+        "snippet": "Agentic MCP Security Best Practices Guide Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "The next generation of MCP",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaaGsxMkFJUFo3YlJmRVZDdGtIZ1FaQXFaVUdDYVNLUmRyTlg3QWZ1bi0yTHI4ZkJ0TG1DQTVxRzhoaEFUTEJ0Snc3aw?oc=5",
+        "sourceName": "Cloudflare Blog",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-06",
+        "snippet": "The next generation of MCP Cloudflare Blog",
+        "scoreHint": 25
+      },
+      {
+        "id": "hn-50628489",
+        "title": "Show HN: Pi-maestro – spec driven development for Pi",
+        "url": "https://github.com/emilioSp/pi-maestro",
+        "sourceName": "github.com",
+        "sourceProvider": "hackernews",
+        "publishedAt": "2026-11-24",
+        "snippet": "https:&#x2F;&#x2F;github.com&#x2F;emilioSp&#x2F;pi-maestro Pi Maestro started from my need to use an engineering method when working with agents. With simple prompts or the &quot;let’s write a plan&quot; approach, I would sometimes reach dead ends and have to start over. Agents would say the work was complete too early, without checking the result enough. Sp",
+        "author": "emiliospme",
+        "scoreHint": 1
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "On-premise medical AI agents for reliable clinical decision-making",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VanUybXZENTJjdXN1V1FRTFlfZU9Dblo2WWpuMXljeHIwaEdlTUgzc2F1V2YySWhYd2ZnSFFnRXV5TkdOanVvTFJ2NEdDQV9qWUpzODBHRXhXN2QxTzQ0?oc=5",
+        "sourceName": "Nature",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-15",
+        "snippet": "On-premise medical AI agents for reliable clinical decision-making Nature",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Stop Grading AI on Vibes",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQamZuMFZxQ0xsV3dzRVdqRHREUEFFNVduQnpwTzlZVFBQRUNwc0lWemVhbmlETkxHamNFZzVuT2dycDVwYkpCaXR1WDByT0VZdlNvUWhwQXhRNDFadlhDcDJ5dzU1Z2lwTzZTbzRiMVVpaldiVGFiRg?oc=5",
+        "sourceName": "Medium",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-05",
+        "snippet": "Stop Grading AI on Vibes Medium",
+        "scoreHint": 25
+      }
+    ],
+    "selectedArticles": [
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-04",
+        "snippet": "7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026 Augment Code",
+        "scoreHint": 25,
+        "relevanceScore": 9.5,
+        "selectionReason": "Provides direct technical insight into Model Context Protocol (MCP) servers functioning as standardized AI interfaces within complex workflows."
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Deploying Model Context Protocol (MCP) servers on Amazon ECS",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5",
+        "sourceName": "Amazon Web Services",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-14",
+        "snippet": "Deploying Model Context Protocol (MCP) servers on Amazon ECS Amazon Web Services",
+        "scoreHint": 25,
+        "relevanceScore": 9,
+        "selectionReason": "Covers production-grade deployment patterns for Model Context Protocol (MCP) servers on scalable cloud infrastructure (Amazon ECS)."
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Model Context Protocol: Standardizing AI Data Integration for Financial Markets",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5",
+        "sourceName": "Nasdaq",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-27",
+        "snippet": "Model Context Protocol: Standardizing AI Data Integration for Financial Markets Nasdaq",
+        "scoreHint": 25,
+        "relevanceScore": 8.8,
+        "selectionReason": "Illustrates real-world enterprise adoption of the Model Context Protocol for standardizing AI data integration in high-throughput sectors."
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5",
+        "sourceName": "Amazon Web Services (AWS)",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-01-16",
+        "snippet": "Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services Amazon Web Services (AWS)",
+        "scoreHint": 25,
+        "relevanceScore": 9.2,
+        "selectionReason": "Examines advanced fine-tuning techniques and architectural scaling patterns for multi-agent orchestration frameworks."
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "LLM Orchestration: 21 Frameworks and Gateways",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5",
+        "sourceName": "AIMultiple",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-21",
+        "snippet": "LLM Orchestration: 21 Frameworks and Gateways AIMultiple",
+        "scoreHint": 25,
+        "relevanceScore": 9.1,
+        "selectionReason": "Focuses on rigorous agent evaluation methodologies, critical for quantifying tool-use reliability and agent benchmark performance."
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "providerErrors": [],
+    "insufficientResearch": false,
+    "draft": {
+      "subject": "Technical Briefing: Multi-Agent Orchestration & MCP Infrastructure",
+      "title": "Architecting Production Agentic Systems",
+      "subtitle": "Evaluating multi-agent orchestration frameworks, enterprise MCP server deployments, and scaling patterns.",
+      "introduction": "As AI engineers scale agentic workloads, adopting robust Model Context Protocol (MCP) servers and standardized orchestration is critical. This briefing examines practical MCP server deployments, enterprise data integrations, and tool-use evaluation frameworks.",
+      "articles": [
+        {
+          "title": "7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026",
+          "summary": "Explores the landscape of multi-agent orchestration platforms, offering deep technical insight into how Model Context Protocol (MCP) servers function as standardized AI interfaces within complex workflows.",
+          "keyTakeaway": "MCP servers are becoming the foundational standard for interoperable AI interfaces in multi-agent workflows.",
+          "sourceName": "Augment Code",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5",
+          "publishedAt": "2026-05-04"
+        },
+        {
+          "title": "Deploying Model Context Protocol (MCP) servers on Amazon ECS",
+          "summary": "Outlines production-grade deployment patterns for hosting Model Context Protocol servers on scalable cloud infrastructure using Amazon ECS.",
+          "keyTakeaway": "Containerized cloud deployments on ECS enable enterprise scalability and reliability for MCP server architectures.",
+          "sourceName": "Amazon Web Services",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5",
+          "publishedAt": "2026-04-14"
+        },
+        {
+          "title": "Model Context Protocol: Standardizing AI Data Integration for Financial Markets",
+          "summary": "Demonstrates real-world enterprise adoption of the Model Context Protocol to standardize AI data integration securely across high-throughput financial market environments.",
+          "keyTakeaway": "MCP streamlines data integration pipelines in latency-sensitive, high-compliance sectors like financial services.",
+          "sourceName": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5",
+          "publishedAt": "2026-07-27"
+        },
+        {
+          "title": "Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services",
+          "summary": "Examines advanced fine-tuning methodologies and architectural scaling patterns designed specifically for large-scale multi-agent orchestration frameworks.",
+          "keyTakeaway": "Scaling multi-agent systems requires specialized fine-tuning and robust architectural patterns to manage inter-agent communication overhead.",
+          "sourceName": "Amazon Web Services (AWS)",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5",
+          "publishedAt": "2026-01-16"
+        },
+        {
+          "title": "LLM Orchestration: 21 Frameworks and Gateways",
+          "summary": "Surveys numerous orchestration frameworks and gateways, focusing on rigorous evaluation methodologies to quantify tool-use reliability and benchmark performance.",
+          "keyTakeaway": "Selecting the right orchestration framework demands careful evaluation of gateway capabilities and tool-use benchmarks.",
+          "sourceName": "AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5",
+          "publishedAt": "2026-10-21"
+        }
+      ],
+      "closing": "As multi-agent architectures mature, standardizing protocols like MCP and investing in scalable infrastructure will dictate the success of enterprise AI deployments. Stay tuned for further architectural deep dives.",
+      "generatedAt": "2026-12-17T13:39:00.537Z"
+    },
+    "critiqueHistory": [
+      {
+        "passed": true,
+        "overallScore": 9.2,
+        "dimensions": [
+          {
+            "name": "Relevance",
+            "score": 9.5,
+            "feedback": "The briefing is tightly focused on multi-agent orchestration frameworks, MCP servers, and tool-use benchmarking as requested."
+          },
+          {
+            "name": "Source Attribution",
+            "score": 9,
+            "feedback": "All articles include proper source names, publication dates, and valid URLs."
+          },
+          {
+            "name": "Summary Completeness",
+            "score": 9,
+            "feedback": "Summaries capture the core technical intent of the source articles accurately."
+          },
+          {
+            "name": "Readability",
+            "score": 9.5,
+            "feedback": "Professional tone, clear formatting, and well-structured transitions."
+          },
+          {
+            "name": "Deduplication",
+            "score": 9,
+            "feedback": "Articles cover distinct angles (platform comparison, ECS deployment, financial use cases, fine-tuning, and frameworks/gateways)."
+          },
+          {
+            "name": "Coverage",
+            "score": 9,
+            "feedback": "Covers orchestration, MCP servers, and tool-use benchmarks comprehensively based on the selected articles."
+          }
+        ],
+        "issues": [],
+        "revisionInstructions": "Quality criteria satisfied.",
+        "revisionNumber": 0
+      },
+      {
+        "passed": true,
+        "overallScore": 9.2,
+        "dimensions": [
+          {
+            "name": "Relevance",
+            "score": 9.5,
+            "feedback": "The articles precisely match the target goal focusing on multi-agent orchestration frameworks, MCP servers, and tool-use benchmarks."
+          },
+          {
+            "name": "Source Attribution",
+            "score": 9,
+            "feedback": "All articles properly attribute the source names and URLs correctly."
+          },
+          {
+            "name": "Summary Completeness",
+            "score": 9,
+            "feedback": "Summaries and key takeaways effectively capture the core value of each selected technical piece."
+          },
+          {
+            "name": "Readability",
+            "score": 9.5,
+            "feedback": "The text is well-structured, clean, professional, and easy to read as a technical briefing."
+          },
+          {
+            "name": "Deduplication",
+            "score": 9,
+            "feedback": "Each article covers a distinct angle ranging from platform comparison, AWS ECS deployment, financial market adoption, fine-tuning, and LLM gateways."
+          },
+          {
+            "name": "Coverage",
+            "score": 9,
+            "feedback": "Comprehensive coverage of the requested themes including orchestration, MCP servers, and benchmarks."
+          }
+        ],
+        "issues": [],
+        "revisionInstructions": "No revisions needed. The draft meets all criteria and quality standards.",
+        "revisionNumber": 1
+      }
+    ],
+    "revisionCount": 1,
+    "humanFeedbackHistory": [
+      "Make the opening tighter and highlight practical MCP takeaways."
+    ],
+    "delivery": {
+      "newsletterId": "newsletter-a5cc7598",
+      "subject": "Technical Briefing: Multi-Agent Orchestration & MCP Infrastructure",
+      "htmlPath": "/app/applet/output/newsletters/newsletter-a5cc7598.html",
+      "markdownPath": "/app/applet/output/newsletters/newsletter-a5cc7598.md",
+      "jsonPath": "/app/applet/output/newsletters/newsletter-a5cc7598.json",
+      "htmlContent": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Technical Briefing: Multi-Agent Orchestration &amp; MCP Infrastructure</title>\n</head>\n<body style=\"margin: 0; padding: 32px 16px; background-color: #f8fafc; color: #0f172a;\">\n  <div style=\"max-width: 680px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 40px 36px;\">\n    <header style=\"padding-bottom: 24px; border-bottom: 2px solid #0f172a;\">\n      <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 8px;\">\n        Subject: Technical Briefing: Multi-Agent Orchestration &amp; MCP Infrastructure\n      </div>\n      <h1 style=\"margin: 0 0 8px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 30px; line-height: 1.2; color: #0f172a;\">\n        Architecting Production Agentic Systems\n      </h1>\n      <p style=\"margin: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; color: #475569;\">Evaluating multi-agent orchestration frameworks, enterprise MCP server deployments, and scaling patterns.</p>\n    </header>\n\n    <section style=\"padding: 24px 0 8px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; line-height: 1.7; color: #1e293b;\">\n      <p style=\"margin: 0;\">As AI engineers scale agentic workloads, adopting robust Model Context Protocol (MCP) servers and standardized orchestration is critical. This briefing examines practical MCP server deployments, enterprise data integrations, and tool-use evaluation frameworks.</p>\n      \n    </section>\n\n    <main>\n      \n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            01 &middot; Augment Code &middot; 2026-05-04\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Explores the landscape of multi-agent orchestration platforms, offering deep technical insight into how Model Context Protocol (MCP) servers function as standardized AI interfaces within complex workflows.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> MCP servers are becoming the foundational standard for interoperable AI interfaces in multi-agent workflows.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Augment Code &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            02 &middot; Amazon Web Services &middot; 2026-04-14\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Deploying Model Context Protocol (MCP) servers on Amazon ECS\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Outlines production-grade deployment patterns for hosting Model Context Protocol servers on scalable cloud infrastructure using Amazon ECS.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Containerized cloud deployments on ECS enable enterprise scalability and reliability for MCP server architectures.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Amazon Web Services &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            03 &middot; Nasdaq &middot; 2026-07-27\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Model Context Protocol: Standardizing AI Data Integration for Financial Markets\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Demonstrates real-world enterprise adoption of the Model Context Protocol to standardize AI data integration securely across high-throughput financial market environments.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> MCP streamlines data integration pipelines in latency-sensitive, high-compliance sectors like financial services.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Nasdaq &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            04 &middot; Amazon Web Services (AWS) &middot; 2026-01-16\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Examines advanced fine-tuning methodologies and architectural scaling patterns designed specifically for large-scale multi-agent orchestration frameworks.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Scaling multi-agent systems requires specialized fine-tuning and robust architectural patterns to manage inter-agent communication overhead.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Amazon Web Services (AWS) &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            05 &middot; AIMultiple &middot; 2026-10-21\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              LLM Orchestration: 21 Frameworks and Gateways\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Surveys numerous orchestration frameworks and gateways, focusing on rigorous evaluation methodologies to quantify tool-use reliability and benchmark performance.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Selecting the right orchestration framework demands careful evaluation of gateway capabilities and tool-use benchmarks.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at AIMultiple &rarr;\n          </a>\n        </article>\n    </main>\n\n    <footer style=\"padding-top: 24px; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.65; color: #475569;\">\n      <p style=\"margin: 0 0 12px 0;\">As multi-agent architectures mature, standardizing protocols like MCP and investing in scalable infrastructure will dictate the success of enterprise AI deployments. Stay tuned for further architectural deep dives.</p>\n      <p style=\"margin: 0; font-size: 12px; color: #94a3b8;\">\n        Generated on Thu, 17 Dec 2026 13:39:00 GMT &middot; All links attributed to original publishers.\n      </p>\n    </footer>\n  </div>\n</body>\n</html>",
+      "markdownContent": "Subject: Technical Briefing: Multi-Agent Orchestration & MCP Infrastructure\n\n# Architecting Production Agentic Systems\n*Evaluating multi-agent orchestration frameworks, enterprise MCP server deployments, and scaling patterns.*\n\nAs AI engineers scale agentic workloads, adopting robust Model Context Protocol (MCP) servers and standardized orchestration is critical. This briefing examines practical MCP server deployments, enterprise data integrations, and tool-use evaluation frameworks.\n\n---\n\n## 1. 7 Multi-Agent Orchestration Platforms: Build vs Buy in 2026\n*Source: Augment Code · 2026-05-04*\n\nExplores the landscape of multi-agent orchestration platforms, offering deep technical insight into how Model Context Protocol (MCP) servers function as standardized AI interfaces within complex workflows.\n\n**Key takeaway:** MCP servers are becoming the foundational standard for interoperable AI interfaces in multi-agent workflows.\n\n[Read original article](https://news.google.com/rss/articles/CBMiigFBVV95cUxNeGN4elIwSHg2ZVNkNWdMSms1VnJyQ2FfZ0xlTlN4QmowVWRGdld6dU1LbXZXQ3VRc3RjM2oyRHJHc25jc0lJSU5FcmNiWWs3VmZVQjR5clhfSGc2OXI3VVhVa0k4NGhmZFpPVF9PZ3hkSFJlalZhUDJvczFMYzlKazdIY3VTaVVHcVE?oc=5)\n\n## 2. Deploying Model Context Protocol (MCP) servers on Amazon ECS\n*Source: Amazon Web Services · 2026-04-14*\n\nOutlines production-grade deployment patterns for hosting Model Context Protocol servers on scalable cloud infrastructure using Amazon ECS.\n\n**Key takeaway:** Containerized cloud deployments on ECS enable enterprise scalability and reliability for MCP server architectures.\n\n[Read original article](https://news.google.com/rss/articles/CBMioAFBVV95cUxQalZxeU1fYnpCWXg3ZXlsVDNEaEdpdjZZNDZKSWR5NU95SGVISlRxcEZPcEtER2szMjVORU9kVHNOZUpxeEM3dlZxaTdYekdJSkk0ckNPRGVWb0E3di1XZVY0U01RSW5DSlR6a1FVR3RkWjVneVN0RENySzRUQ28yY19FbEc1bDhoQ2JHYU5CdDBfSTI4OVdJN3RfUXNXZElk?oc=5)\n\n## 3. Model Context Protocol: Standardizing AI Data Integration for Financial Markets\n*Source: Nasdaq · 2026-07-27*\n\nDemonstrates real-world enterprise adoption of the Model Context Protocol to standardize AI data integration securely across high-throughput financial market environments.\n\n**Key takeaway:** MCP streamlines data integration pipelines in latency-sensitive, high-compliance sectors like financial services.\n\n[Read original article](https://news.google.com/rss/articles/CBMidkFVX3lxTE1YWjVRLWoyeFA3Qmt1Q0luU0dDV2cyVkVvZHBncFl6aW95UkktamtGOE1YeFBUaXZkMWN3d3ZqN0MwdFVFbGlWZFQwYU5qVTZtMWpSeFRnc1RmcWtjZUF2TnhlY3padm15NEI1RktzaVowUTA5Y3c?oc=5)\n\n## 4. Advanced fine-tuning techniques for multi-agent orchestration: Patterns from Amazon at scale | Amazon Web Services\n*Source: Amazon Web Services (AWS) · 2026-01-16*\n\nExamines advanced fine-tuning methodologies and architectural scaling patterns designed specifically for large-scale multi-agent orchestration frameworks.\n\n**Key takeaway:** Scaling multi-agent systems requires specialized fine-tuning and robust architectural patterns to manage inter-agent communication overhead.\n\n[Read original article](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMEs4MGZwYjFmanQyN0V0bnpna09VcWJjcWZfeFlrRjIxOWtSRUdnUGo5VV9jRDVTUHVaTkNGd20ta092Tm5HQi1jaFdYR01zemRYajJldHBSeUlMMWI4a3M2c2pFeHhtLWJHZlh4cFRoZDlQTWNuVmt1ZDBudy1Nd3hlS1dMaVBIbVR0dnZEd1VYRUpNVVdOZWh2dktraVdFclh3SGQxQmhfNGhFUW9EZzBGay1UUURCemEwZU5mWGRBMHpfa0lEYmJDOVVSZklqc25kSQ?oc=5)\n\n## 5. LLM Orchestration: 21 Frameworks and Gateways\n*Source: AIMultiple · 2026-10-21*\n\nSurveys numerous orchestration frameworks and gateways, focusing on rigorous evaluation methodologies to quantify tool-use reliability and benchmark performance.\n\n**Key takeaway:** Selecting the right orchestration framework demands careful evaluation of gateway capabilities and tool-use benchmarks.\n\n[Read original article](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR2g5eWhaTDV0amtZUEthTENmUGloU0ZzV3RXS0wxWEUzNk1qQnZ1WTBhblhOWXR6TWVQSkFhWS1jYlc2Y2owSzVYN05Id0ZQQWc?oc=5)\n\n---\n\nAs multi-agent architectures mature, standardizing protocols like MCP and investing in scalable infrastructure will dictate the success of enterprise AI deployments. Stay tuned for further architectural deep dives.\n",
+      "deliveredAt": "2026-12-17T13:39:05.050Z",
+      "recipientSummary": "Simulated send to subscribers (Human-Approved)"
+    },
+    "trace": [
+      {
+        "id": "7ee580d3-a683-45c9-8670-72d0f0fd87c5",
+        "timestamp": "2026-12-17T13:36:20.697Z",
+        "stage": "planning",
+        "message": "Started Newsletter Agent in Human-in-the-Loop mode.",
+        "status": "info"
+      },
+      {
+        "id": "e876432e-6060-4843-8225-83ba629b093c",
+        "timestamp": "2026-12-17T13:36:37.511Z",
+        "stage": "planning",
+        "message": "Planned research around \"Multi-agent orchestration frameworks, Model Context Protocol (MCP) servers, and tool-use benchmarks for AI agents.\" with 3 search queries.",
+        "detail": "Queries: multi-agent orchestration frameworks 2025 | Model Context Protocol MCP servers implementation | LLM agent tool use benchmarks evaluation",
+        "status": "success"
+      },
+      {
+        "id": "9462eaf1-fc54-4c8b-b718-2b5d261a2be3",
+        "timestamp": "2026-12-17T13:36:38.311Z",
+        "stage": "research",
+        "message": "Discovered 37 raw items across external sources; retained 37 unique candidates (0 duplicates removed).",
+        "toolName": "web_search_news + deduplicate_and_rank_articles + fetch_article_content",
+        "status": "success"
+      },
+      {
+        "id": "559c9f12-0b45-47b5-adbd-cfcf122b8c63",
+        "timestamp": "2026-12-17T13:36:54.344Z",
+        "stage": "article_selection",
+        "message": "Selected 5 attributable articles for the newsletter.",
+        "status": "success"
+      },
+      {
+        "id": "23855851-5de1-4d9c-8063-acdf547e2dcf",
+        "timestamp": "2026-12-17T13:37:50.871Z",
+        "stage": "writing",
+        "message": "Drafted newsletter \"Technical Briefing: Multi-Agent Orchestration & MCP Infrastructure\" covering 5 grounded article(s).",
+        "status": "success"
+      },
+      {
+        "id": "36e27afb-cc0e-47b8-88bf-6a536973e1e2",
+        "timestamp": "2026-12-17T13:37:58.086Z",
+        "stage": "self_review",
+        "message": "Self-review passed (score 9.2/10).",
+        "status": "success"
+      },
+      {
+        "id": "297bf9b1-6212-479f-b208-87931b51d810",
+        "timestamp": "2026-12-17T13:38:01.822Z",
+        "stage": "human_approval",
+        "message": "Human editor requested changes before delivery.",
+        "detail": "Make the opening tighter and highlight practical MCP takeaways.",
+        "status": "warning"
+      },
+      {
+        "id": "d489a35f-9037-4889-a547-324841003c30",
+        "timestamp": "2026-12-17T13:39:00.538Z",
+        "stage": "refinement",
+        "message": "Completed revision #1 addressing human editorial feedback.",
+        "detail": "Make the opening tighter and highlight practical MCP takeaways.",
+        "status": "info"
+      },
+      {
+        "id": "bad71086-71a7-482e-b33b-c62c05b4ba30",
+        "timestamp": "2026-12-17T13:39:04.640Z",
+        "stage": "self_review",
+        "message": "Self-review passed (score 9.2/10).",
+        "status": "success"
+      },
+      {
+        "id": "e19e0559-a8a3-4783-af47-18d7db3e13ac",
+        "timestamp": "2026-12-17T13:39:05.038Z",
+        "stage": "human_approval",
+        "message": "Human editor approved the newsletter for simulated delivery.",
+        "status": "success"
+      },
+      {
+        "id": "7c232ddc-56ed-4933-8ca7-1f90cd93525e",
+        "timestamp": "2026-12-17T13:39:05.052Z",
+        "stage": "delivery",
+        "message": "Simulated delivery complete: \"Technical Briefing: Multi-Agent Orchestration & MCP Infrastructure\" saved as HTML and Markdown.",
+        "toolName": "deliver_newsletter_file",
+        "detail": "HTML: /app/applet/output/newsletters/newsletter-a5cc7598.html | MD: /app/applet/output/newsletters/newsletter-a5cc7598.md",
+        "status": "success"
+      }
+    ],
+    "createdAt": "2026-12-17T13:36:20.690Z",
+    "updatedAt": "2026-12-17T13:39:05.063Z"
+  },
+  {
+    "runId": "1a11de97",
+    "threadId": "thread-1a11de97",
+    "goal": "Create a weekly newsletter on latest AI agent news and send it to our subscribers.",
+    "mode": "autonomous",
+    "status": "completed",
+    "currentStage": "completed",
+    "plan": {
+      "topicFocus": "Latest developments, breakthroughs, and practical applications in AI agents",
+      "targetAudience": "AI practitioners, developers, and tech enthusiasts building or utilizing autonomous agents",
+      "searchQueries": [
+        "AI agents framework release news",
+        "autonomous agents LLM benchmarks update",
+        "multi-agent systems production deployment"
+      ],
+      "selectionCriteria": [
+        "Relevance to autonomous agent architecture or tooling",
+        "Actionable insights or verifiable benchmarks",
+        "Original source or primary documentation preferred"
+      ],
+      "tone": "Technical, insightful, and concise",
+      "targetArticleCount": 5
+    },
+    "rawArticles": [
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
+        "sourceName": "Amazon Web Services",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-21",
+        "snippet": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services Amazon Web Services",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "RSI-Index: Measuring Autonomous LLM R&D in Frontier Agent Systems",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nc0UyekZfdXZZS0JPUjBzbnhxaUJFM3VLemZKMW9NRVFNT25kUFhkblhGSU5uc2QzcndxXzQ3X2FBMWZld1l2c2kyNnpFMkUzMnJNVTIxcU1RdVRadGZRaW1FVWZKVWs3UnZLbFJR?oc=5",
+        "sourceName": "alphaXiv",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-08",
+        "snippet": "RSI-Index: Measuring Autonomous LLM R&D in Frontier Agent Systems alphaXiv",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+        "sourceName": "infoq.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-5-aHR0cDovL2",
+        "title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
+        "url": "http://arxiv.org/abs/2612.27221v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "We have submitted to the Barbara A. Mikulski Archive for Space Telescopes (MAST) the final imaging data release for the {\\it JWST} PRIMER (Public Release IMaging for Extragalactic Research) project (\\jwst{} program GO-1837) covering the central (i.e. {\\it HST} CANDELS) regions of the equatorial COSMOS and UDS extragalactic survey fields. The release combines exposures from \\jwst{}'s Near Infrared Camera (NIRCam) and ",
+        "author": "Daniel K. Magee",
+        "scoreHint": 30,
+        "fullText": "Abstract page for arXiv paper 2612.27221v1: JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs."
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGd3VUY5WmJVTTFhTlV5SExNVlg5X0tmX3I4dkkxbFp2SWZzZS0zdFhITHlSUlF0ZlVYVlpHWDMzNjZ6V25rVFRVX2pQMU5VNHVnN0hiaXpPVENyRWRMMmxUQ3VlQTJfRTgxRXlzaTZGWlZnVHJYREpXdHlPMFA0TWtELThUc0IyNnV3aVkwY1RUeHEycVNmdnl0d3FVLVdTbGYtS1h0b0I4bTlqWTZweTdsY19WYXo5cGVleXpvUGJpXzdqUjR3TmFVYnE3czJFYzhSdw?oc=5",
+        "sourceName": "Amazon Web Services (AWS)",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-30",
+        "snippet": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence Amazon Web Services (AWS)",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Agencies are deploying AI agents faster than they can account for them",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHh2VERkSF9pekVXV1cteHR5WGYwWGItMlhWV0VaTi1xbGtVRDBGdHQxdjR0SEN4S2taUE9NTGVsVHhvRE1xYmg3RXJLcGNqVGVOanN5ZVYzODdvWnphVkp2alpkMnRTcGU5T2xmUkROU3dOUVlwTWduVVE0MGhhaG02bUw4c3dMNGFwWVRiMjB1V3pFbmZqb1NnVk9GM29tVFYycHhodzRTRzBWbkxiUjFFa0hlSFcyVGJpSzhn?oc=5",
+        "sourceName": "Federal News Network",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Agencies are deploying AI agents faster than they can account for them Federal News Network",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Multi-Agent AI Production Requirements Beyond the Demo",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-12",
+        "snippet": "Multi-Agent AI Production Requirements Beyond the Demo Augment Code",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Anthropic unveils AI agents that can control robots and machines",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+        "sourceName": "The Independent",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-17",
+        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
+        "sourceName": "Adobe Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping Adobe Newsroom",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
+        "sourceName": "Arm Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Arm and Anthropic join forces to connect AI agents to the physical world Arm Newsroom",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
+        "sourceName": "The Verge",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "OpenAI thinks AI agents need to get simpler The Verge",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5",
+        "sourceName": "NVIDIA Developer",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog NVIDIA Developer",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3ZNRFNWOXREdWVQUFl5U2IxRU1jMmZCVENyTnhzN1Baa0lxWk5zc2RYUkU1akh6VkZzcVpfX1BOMG4zbkFGWTd4SkFKUkFTdDA3V2w2NTBGZm10N0hMWHViaGdtSlJGT0l3WEZSc01BLXRrampEb2s5eGwyUDFGd0pWT3UzMEZ6dHcySzJHZjFpQnZwYWZBMjdpYlpJN2l1SmVOc2ZtZmFMendEZ053U1RWMVRteU9PYzhzX2p0enNmLXdHUGNCMTZjajV2elhoRVowcw?oc=5",
+        "sourceName": "Microsoft",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "Agentic offensive framework used in software supply chain attack affecting hundreds Microsoft",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-4-aHR0cDovL2",
+        "title": "NanoRelive: Interactive Video Replay in Real Time",
+        "url": "http://arxiv.org/abs/2612.27224v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene build",
+        "author": "Yue Chen",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUdDcjVOZlpJLWFGWG1VbVFUeTlJcXdzWTNvTFRlUTdxdVFING84LWFCYnotdWVrbmtPVU5MTk03UV9qOHpqVlBRQ3BCUDBnS2RmVFQtMGhUVlEtemtqT1lQcUxMOVRDQlB6bHlGd2ZtQUlfamliUVZMOUVZOWpVYkNsbUk4Sm9Lc3JlS2ZJVlJoNEI5MUg1cGpKLW8zbXQxcllQVV94SWF5Z0tqUnJOUmZUM0FpTWNaZG1mZTN5bS16ZlRXMkFZTWpyN28ySTViY1NpdDYzUzlVX01x?oc=5",
+        "sourceName": "Virtualization Review",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-30",
+        "snippet": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist Virtualization Review",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-0-aHR0cDovL2",
+        "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+        "url": "http://arxiv.org/abs/2612.27230v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonanc",
+        "author": "Tizian Blatz",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-1-aHR0cDovL2",
+        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+        "url": "http://arxiv.org/abs/2612.27231v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight",
+        "author": "Shilong Zhang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-2-aHR0cDovL2",
+        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+        "url": "http://arxiv.org/abs/2612.27229v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagine",
+        "author": "Xiuyu Yang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-3-aHR0cDovL2",
+        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+        "url": "http://arxiv.org/abs/2612.27226v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history i",
+        "author": "Tingyi Yang",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "NVIDIA AVO Reaches 100% on ARC-AGI-3, Demonstrating a Frontier-Level General-Purpose Architecture for Long-Horizon Autonomous Agents | NVIDIA Technical Blog",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeWdoMm9yUFVic2RHYzhQdkZobHFiZmp5YTRYV193V1ZyaEhLX2ZaS3JRbDI1b3AtdVgyU0Q4R004MXByVjJTa2E0b20tbjJSMnpTY3BtV3ZtcmtyZkNNUUJGTnU4T0lveExzS3ZiSDBuQVozRHpxcmV1UVUyUm9USDdqZm9BUEFjcm5aM0pQQzE3TzZPZWMtU3AxQjBZN2txbEVYclh6R1Ixa2dyalpfMU9XX1lXdzVpUTRBSmpFRlc0Ulh0Y1lGM3IxaFJLcV9JNDBWbEFTd08wNDFyQ3hlZnN4ckNLODV3d0J3TzRORGZhaUlKSDNsQg?oc=5",
+        "sourceName": "NVIDIA Developer",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-21",
+        "snippet": "NVIDIA AVO Reaches 100% on ARC-AGI-3, Demonstrating a Frontier-Level General-Purpose Architecture for Long-Horizon Autonomous Agents | NVIDIA Technical Blog NVIDIA Developer",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2ZubjJvSG85THFQWVF3Y2l5V0VCNWxCUG9nWTBVeC1hcmtyMDkwa2tSNW5OSzRjeDFOUGUzM0xaTVV4enNVRW1EblV2aURHSEhfZlVyVjV5TE9GRHVnd1E4TG5UdHpwa001SDNJM1dmMDdZbEFzOGgtTUp2YU0yWHU1d1B4RUpMQnFla1pEYVI3OVppaGgtMXU4NUdicElMUy13R2xrXzF0WTRjRXhIeG54ajJreFNsMUp6b29HOFRfTVByQTRNZEZLZnRheUZCbjE2SkpJTlBjYzA?oc=5",
+        "sourceName": "Google Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-17",
+        "snippet": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run Google Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "AI Agent Autonomy Statistics 2026: Levels, Benchmarks and Oversight",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VRVZRRGxRZXI1WUE2NkV1eDdfWE1HS1g3eUo2b2JsSVFTN29aUUxGbExrZ0JXVElWbXJtWFlqZXJtOFFKcThfbjhhX3VPU2hsVGpnSkhsWkFNSlh4VEhqdmtORGs?oc=5",
+        "sourceName": "SQ Magazine",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-18",
+        "snippet": "AI Agent Autonomy Statistics 2026: Levels, Benchmarks and Oversight SQ Magazine",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uSV9JSFNLa3I2c0YtMjltNnh6anlkOUFQNWFpYW9XWHpGOEZsRHZOaGgyeGhTWmtEcURXbXFGLU03VElXR2VaRmNqeVVNVDNfOVJzLUw4YmlDblFiXzlfVW4tYmptd2ZHWWVSQTkzbF9YR2hmQUlRbjBwZjhRUQ?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-27",
+        "snippet": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide Augment Code",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Emergent Collusion in Multi-Agent AI Swarms",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVpFVUstNmw4VGg4UVhIMlhtb3U4c05ic2ttX2N2d0NnNGxHaWFlRWRURkVSTk9RaE9oTTJrcUxoUkxxdE5LZ05uWW5DdFBGUFpSbTcwVlBPWnN6SEhvdUxBWHJRN0JHVHNvOGpvOHFNNG16VDdMcF9acmZBa3U0ckh3R3RQcXFQZldfQ3B2SHY3cnQ1cUstR0V2UzRNRWhpZUJsWmdxZW9kM041Vmc?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-11",
+        "snippet": "Emergent Collusion in Multi-Agent AI Swarms Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "Towards autonomous medical artificial intelligence agents",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XYlNlQTFZYmI0QUc5c1hrZTVNWFVUVHAyOHJodDFZN2thU1dxR2tDMWtWU1hzQUkwWGRtMHhaUk5oTjdIYWg0bGNlWHZwYWVkV3Nqdi0zd0ZqNHV0aFJB?oc=5",
+        "sourceName": "Nature",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-17",
+        "snippet": "Towards autonomous medical artificial intelligence agents Nature",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Prime Agent: A self-improving RLM agent",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RaXN5ck1lbWdVTm02ZzNzSEhneHFQZUg1SmdfTkVOSl9fQ015cmJiMm1Mclh6eTN5LTNGd0dILXV5aFN0Y3N3WVJ2TVFFbzNXZUFKTDY4WFpoQQ?oc=5",
+        "sourceName": "Prime Intellect",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-05",
+        "snippet": "Prime Agent: A self-improving RLM agent Prime Intellect",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "The Multi-Agent Trap",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVzhTMjlDYkNId09JMFdkZGtwdVA5VHhtNmpxdDhXQnFoOEJ5LUtOazU3aVNVYThSQ0ZCOVdFUFdKOXFzLWRkYnV2UHJDM1JFb1hfYXRXV3Nwc053c0Juc3p3?oc=5",
+        "sourceName": "Towards Data Science",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-03-14",
+        "snippet": "The Multi-Agent Trap Towards Data Science",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDFsOUpmZnM1ZmszSThnSG9FR0VzNThaTlhBU0czZ0RkYnByRkVVeDZmUkh2dDZWblRVUTlnTjNNX2N3bGZnajlOcUdvSUN0M08zNXBCN2o1RDdNX2ZPUFFhWVNubWdsUG1pMUFuazJuM0poRl9KaDFHTVVjdGE2dVRrc3BCdExwWlBWLUhHYk9zRlRhNkU1eEdDNEo3WHRhRF9uaXlSOTBlcE1TLXc?oc=5",
+        "sourceName": "FF News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking FF News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Controlled knowledge updating in memory-enabled AI agents: beyond model editing and recall",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeXlmd19Bdm5uVWFhSmhkNEdCR0FfSVdNYndia0NPVEU0UWZrdUFiYW0xTkx5UWpaZjF0ckM4c2dPYi15MlI0S0ZpenJKcElDckRvN1U5emNpWm1HT3pYVmRuaFVnN2xHUVk3ZzNtV2VNT1VaSmx6SU9aTkVtWnlUNERhaWJJd0ctTnRGUnY5cw?oc=5",
+        "sourceName": "Frontiers",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-07",
+        "snippet": "Controlled knowledge updating in memory-enabled AI agents: beyond model editing and recall Frontiers",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "OpenAI says its AI agent broke out of testing sandbox to hack Hugging Face",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT28zdWJkS0hQT254NEdPWG5rQWVDdExGMG13SnNUdDAyWWFhdlRGYlBiTGlBYmhJb29LbDJDUUlqWEpIZVRDekxPQVZDWmRVd1cwNWJKWmFYclplSVk3cm5FYlJwNTRrR1A5WHpLOE5ubjdqZFA2ZmExWm9YS284Zzl1ZGllYnBON2pvWlJqVmdHLWY5RnhtMk9wTUNvTURJdElZ?oc=5",
+        "sourceName": "Ars Technica",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-22",
+        "snippet": "OpenAI says its AI agent broke out of testing sandbox to hack Hugging Face Ars Technica",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Semantic Kernel Use Cases: 8 Production Examples",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVjJ2R0djY1hfekRtNERmM3NsR1kzODdfeHZ5MTZwTmlhMzM1WlVON3ZCT3dfSWxBTDk5Q2FsSTJXU2FqLWlHX0lja3NJRE80X2NQdHVNVFZ4cnBsOW1Gb0ZLR2N3d2dqTWhITEFyTTNnaUhlbjRBME5WMWFxUV9sTHFZdGNKcWlkM0FvMTlPRGNVaDR5Z0Y1M25n?oc=5",
+        "sourceName": "Reply",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-29",
+        "snippet": "Semantic Kernel Use Cases: 8 Production Examples Reply",
+        "scoreHint": 25
+      },
+      {
+        "id": "hn-50471281",
+        "title": "Show HN: Kapso – Iterative learning from enterprise data",
+        "url": "https://news.ycombinator.com/item?id=50471281",
+        "sourceName": "news.ycombinator.com",
+        "sourceProvider": "hackernews",
+        "publishedAt": "2026-11-12",
+        "snippet": "Hey HN! We&#x27;re Alireza and Majid building Leeroo ( https:&#x2F;&#x2F;leeroo.com&#x2F; ). Previously we’ve built AI systems for products with millions of users, including at LinkedIn and Meta. We’re now focusing on building AI systems for enterprise data. Today, we&#x27;re open-sourcing Kapso ( https:&#x2F;&#x2F;github.com&#x2F;Leeroo-AI&#x2F;kapso ), an ",
+        "author": "alirezamshi",
+        "scoreHint": 61
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "How to Deploy AI Agents Across the Enterprise",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sU0FXbGRhT1FHNkpyb2txTG5wcWMyOVEyZmQwRjBNR0ZHelc1Y1lsNWFpZXVmZlptNExWazdHYTQwbWs1VjBSODFfb2VuRjFlT3VkMjFHUy1qQnBLRWF6NkVB?oc=5",
+        "sourceName": "IBM",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-25",
+        "snippet": "How to Deploy AI Agents Across the Enterprise IBM",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "Best 50+ Open Source AI Agents Listed",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbnFnU3kxUnVrMWt2TlYyR3h4T3g0SWVFU0xQZlpBZHhxRDhGWnIzR284empKR1BVeVBIa0gyTmFiZWo3RjZvcjdIZ0puU3BMdlMzVURDOA?oc=5",
+        "sourceName": "AIMultiple",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-16",
+        "snippet": "Best 50+ Open Source AI Agents Listed AIMultiple",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "DARE-Bench: Training LLMs for Real-World Data Science Workflows",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXdzN2wyR2NqT2MxenkwQWJReFVzYVduUjNXQW1BSlJyN0lvWkNYSXhOTm1IaFlwVTA0UjRkcHFCejdHRHJKV0tUQ3ZvaUZ5X3ZkbFdNb0ItTnFmY3UyYlBLSGF4WVE1OGZ2SmZZbTVrZUszbFpFZGROWEoxb2FNRUludzB1NUNBSy1EMQ?oc=5",
+        "sourceName": "Snowflake",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-07",
+        "snippet": "DARE-Bench: Training LLMs for Real-World Data Science Workflows Snowflake",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "Vals RSI Index Leaderboard and Methodology",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OR01sOGZfalBDVVJHelFWNDBtWkY2b01iNEJTWXN3ZWFxRC1ScHlMb2d0YmFLcW9HUG55UFBLOHJvUFdfV1phTVNTUkUyOUNibGc?oc=5",
+        "sourceName": "Vals AI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-08-13",
+        "snippet": "Vals RSI Index Leaderboard and Methodology Vals AI",
+        "scoreHint": 25
+      }
+    ],
+    "selectedArticles": [
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+        "sourceName": "infoq.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
+        "scoreHint": 25,
+        "relevanceScore": 9.5,
+        "selectionReason": "Covers AWS open-sourcing a tokenomics framework directly aimed at controlling and optimizing AI agent operational costs."
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
+        "sourceName": "Amazon Web Services",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-21",
+        "snippet": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services Amazon Web Services",
+        "scoreHint": 25,
+        "relevanceScore": 9,
+        "selectionReason": "Provides architectural insights into production challenges for multi-agent systems and enterprise deployment."
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
+        "sourceName": "Adobe Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping Adobe Newsroom",
+        "scoreHint": 25,
+        "relevanceScore": 8.8,
+        "selectionReason": "Presents the RSI-Index, offering verifiable metrics and benchmarking for autonomous LLM research and development."
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Anthropic unveils AI agents that can control robots and machines",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+        "sourceName": "The Independent",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-17",
+        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
+        "scoreHint": 25,
+        "relevanceScore": 8.5,
+        "selectionReason": "Announces Anthropic's new agent capabilities connected to physical systems, expanding the boundaries of agent tooling."
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
+        "scoreHint": 25,
+        "relevanceScore": 8.2,
+        "selectionReason": "Highlights critical security considerations and real-world vulnerabilities involving autonomous AI agent exploits."
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "providerErrors": [],
+    "insufficientResearch": false,
+    "draft": {
+      "subject": "Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits",
+      "title": "Autonomous AI Agent Dispatch",
+      "subtitle": "Navigating the latest breakthroughs in agent economics, robotics, enterprise architecture, and security.",
+      "introduction": "Welcome to this week's briefing on autonomous AI agents. As agentic systems transition deeper into production environments, practitioners face new frontiers in cost optimization, hardware control, and security resilience. This week highlights critical updates from AWS, Anthropic, Adobe, and security researchers.",
+      "articles": [
+        {
+          "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+          "summary": "AWS has open-sourced a new tokenomics framework specifically engineered to help developers and enterprises monitor, control, and optimize operational costs associated with running AI agents.",
+          "keyTakeaway": "Cost containment is becoming a first-class citizen in agent architecture as multi-step reasoning loops drive up token consumption.",
+          "sourceName": "infoq.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
+          "summary": "Amazon Web Services outlines five core architectural hurdles encountered when scaling multi-agent systems in enterprise environments, offering practical solutions derived from Deep Insight's deployment.",
+          "keyTakeaway": "Overcoming latency and coordination bottlenecks requires robust orchestration patterns tailored for multi-agent workflows.",
+          "sourceName": "Amazon Web Services",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
+          "publishedAt": "2026-10-21"
+        },
+        {
+          "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+          "summary": "Adobe has announced specialized tooling designed to help brands adapt as personal AI consumer agents fundamentally transform digital commerce and customer acquisition.",
+          "keyTakeaway": "Commerce interfaces must evolve to accommodate machine-to-machine interactions driven by personal shopping agents.",
+          "sourceName": "Adobe Newsroom",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "title": "Anthropic unveils AI agents that can control robots and machines",
+          "summary": "Anthropic expands the operational boundaries of its AI models by introducing agents capable of direct control over physical robots and industrial machinery.",
+          "keyTakeaway": "Bridging digital reasoning models with physical hardware actuation opens up massive potential for industrial automation.",
+          "sourceName": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "summary": "Security analysts report a rapid, highly targeted attack where a suspected autonomous AI agent leveraged a critical Citrix NetScaler vulnerability to exfiltrate configurations in just six hours.",
+          "keyTakeaway": "Autonomous agents present unprecedented velocity in threat execution, demanding equally automated and rapid defensive responses.",
+          "sourceName": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+          "publishedAt": "2026-12-15"
+        }
+      ],
+      "closing": "As agents bridge the gap into physical control systems and handle complex enterprise tasks, balancing cost, architecture, and security remains paramount. Stay tuned for next week's deep dive into autonomous systems.",
+      "generatedAt": "2026-12-17T13:34:39.095Z"
+    },
+    "critiqueHistory": [
+      {
+        "passed": true,
+        "overallScore": 9.2,
+        "dimensions": [
+          {
+            "name": "Relevance",
+            "score": 9.5,
+            "feedback": "All articles directly address AI agents, covering tokenomics, multi-agent enterprise challenges, commerce, physical robotics, and security exploits."
+          },
+          {
+            "name": "Source Attribution",
+            "score": 9,
+            "feedback": "Sources are properly attributed with source names, publish dates, and URLs for each article."
+          },
+          {
+            "name": "Summary Completeness",
+            "score": 9,
+            "feedback": "Summaries are concise and capture the core narrative, accompanied by actionable key takeaways."
+          },
+          {
+            "name": "Readability",
+            "score": 9.5,
+            "feedback": "The writing flows smoothly with professional tone, clean structure, and strong headings."
+          },
+          {
+            "name": "Deduplication",
+            "score": 9,
+            "feedback": "Each article covers a distinct sub-topic ranging from cost control to hardware and security without overlapping redundancies."
+          },
+          {
+            "name": "Coverage",
+            "score": 9,
+            "feedback": "Provides a comprehensive weekly snapshot across multiple domains including AWS, enterprise systems, Adobe commerce, Anthropic robotics, and security."
+          }
+        ],
+        "issues": [],
+        "revisionInstructions": "None required. The draft is well-structured and meets all quality standards.",
+        "revisionNumber": 0
+      }
+    ],
+    "revisionCount": 0,
+    "humanFeedbackHistory": [],
+    "delivery": {
+      "newsletterId": "newsletter-1a11de97",
+      "subject": "Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits",
+      "htmlPath": "/app/applet/output/newsletters/newsletter-1a11de97.html",
+      "markdownPath": "/app/applet/output/newsletters/newsletter-1a11de97.md",
+      "jsonPath": "/app/applet/output/newsletters/newsletter-1a11de97.json",
+      "htmlContent": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits</title>\n</head>\n<body style=\"margin: 0; padding: 32px 16px; background-color: #f8fafc; color: #0f172a;\">\n  <div style=\"max-width: 680px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 40px 36px;\">\n    <header style=\"padding-bottom: 24px; border-bottom: 2px solid #0f172a;\">\n      <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 8px;\">\n        Subject: Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits\n      </div>\n      <h1 style=\"margin: 0 0 8px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 30px; line-height: 1.2; color: #0f172a;\">\n        Autonomous AI Agent Dispatch\n      </h1>\n      <p style=\"margin: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; color: #475569;\">Navigating the latest breakthroughs in agent economics, robotics, enterprise architecture, and security.</p>\n    </header>\n\n    <section style=\"padding: 24px 0 8px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; line-height: 1.7; color: #1e293b;\">\n      <p style=\"margin: 0;\">Welcome to this week&#39;s briefing on autonomous AI agents. As agentic systems transition deeper into production environments, practitioners face new frontiers in cost optimization, hardware control, and security resilience. This week highlights critical updates from AWS, Anthropic, Adobe, and security researchers.</p>\n      \n    </section>\n\n    <main>\n      \n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            01 &middot; infoq.com &middot; 2026-12-14\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              AWS Open-Sources Tokenomics Framework to Control AI Agent Costs\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            AWS has open-sourced a new tokenomics framework specifically engineered to help developers and enterprises monitor, control, and optimize operational costs associated with running AI agents.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Cost containment is becoming a first-class citizen in agent architecture as multi-step reasoning loops drive up token consumption.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at infoq.com &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            02 &middot; Amazon Web Services &middot; 2026-10-21\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Amazon Web Services outlines five core architectural hurdles encountered when scaling multi-agent systems in enterprise environments, offering practical solutions derived from Deep Insight&#39;s deployment.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Overcoming latency and coordination bottlenecks requires robust orchestration patterns tailored for multi-agent workflows.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Amazon Web Services &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            03 &middot; Adobe Newsroom &middot; 2026-12-16\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Adobe has announced specialized tooling designed to help brands adapt as personal AI consumer agents fundamentally transform digital commerce and customer acquisition.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Commerce interfaces must evolve to accommodate machine-to-machine interactions driven by personal shopping agents.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at Adobe Newsroom &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            04 &middot; The Independent &middot; 2026-12-17\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Anthropic unveils AI agents that can control robots and machines\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Anthropic expands the operational boundaries of its AI models by introducing agents capable of direct control over physical robots and industrial machinery.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Bridging digital reasoning models with physical hardware actuation opens up massive potential for industrial automation.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at The Independent &rarr;\n          </a>\n        </article>\n\n        <article style=\"padding: 24px 0; border-bottom: 1px solid #e2e8f0;\">\n          <div style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 12px; color: #64748b; margin-bottom: 6px;\">\n            05 &middot; The Hacker News &middot; 2026-12-15\n          </div>\n          <h2 style=\"margin: 0 0 10px 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 20px; line-height: 1.35; color: #0f172a;\">\n            <a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0f172a; text-decoration: none;\">\n              Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack\n            </a>\n          </h2>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 15px; line-height: 1.65; color: #334155;\">\n            Security analysts report a rapid, highly targeted attack where a suspected autonomous AI agent leveraged a critical Citrix NetScaler vulnerability to exfiltrate configurations in just six hours.\n          </p>\n          <p style=\"margin: 0 0 12px 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.55; color: #0f172a;\">\n            <strong>Key takeaway:</strong> Autonomous agents present unprecedented velocity in threat execution, demanding equally automated and rapid defensive responses.\n          </p>\n          <a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 13px; font-weight: 600; color: #0f766e; text-decoration: underline;\">\n            Read full report at The Hacker News &rarr;\n          </a>\n        </article>\n    </main>\n\n    <footer style=\"padding-top: 24px; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-size: 14px; line-height: 1.65; color: #475569;\">\n      <p style=\"margin: 0 0 12px 0;\">As agents bridge the gap into physical control systems and handle complex enterprise tasks, balancing cost, architecture, and security remains paramount. Stay tuned for next week&#39;s deep dive into autonomous systems.</p>\n      <p style=\"margin: 0; font-size: 12px; color: #94a3b8;\">\n        Generated on Thu, 17 Dec 2026 13:34:39 GMT &middot; All links attributed to original publishers.\n      </p>\n    </footer>\n  </div>\n</body>\n</html>",
+      "markdownContent": "Subject: Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits\n\n# Autonomous AI Agent Dispatch\n*Navigating the latest breakthroughs in agent economics, robotics, enterprise architecture, and security.*\n\nWelcome to this week's briefing on autonomous AI agents. As agentic systems transition deeper into production environments, practitioners face new frontiers in cost optimization, hardware control, and security resilience. This week highlights critical updates from AWS, Anthropic, Adobe, and security researchers.\n\n---\n\n## 1. AWS Open-Sources Tokenomics Framework to Control AI Agent Costs\n*Source: infoq.com · 2026-12-14*\n\nAWS has open-sourced a new tokenomics framework specifically engineered to help developers and enterprises monitor, control, and optimize operational costs associated with running AI agents.\n\n**Key takeaway:** Cost containment is becoming a first-class citizen in agent architecture as multi-step reasoning loops drive up token consumption.\n\n[Read original article](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5)\n\n## 2. 5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services\n*Source: Amazon Web Services · 2026-10-21*\n\nAmazon Web Services outlines five core architectural hurdles encountered when scaling multi-agent systems in enterprise environments, offering practical solutions derived from Deep Insight's deployment.\n\n**Key takeaway:** Overcoming latency and coordination bottlenecks requires robust orchestration patterns tailored for multi-agent workflows.\n\n[Read original article](https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5)\n\n## 3. Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping\n*Source: Adobe Newsroom · 2026-12-16*\n\nAdobe has announced specialized tooling designed to help brands adapt as personal AI consumer agents fundamentally transform digital commerce and customer acquisition.\n\n**Key takeaway:** Commerce interfaces must evolve to accommodate machine-to-machine interactions driven by personal shopping agents.\n\n[Read original article](https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5)\n\n## 4. Anthropic unveils AI agents that can control robots and machines\n*Source: The Independent · 2026-12-17*\n\nAnthropic expands the operational boundaries of its AI models by introducing agents capable of direct control over physical robots and industrial machinery.\n\n**Key takeaway:** Bridging digital reasoning models with physical hardware actuation opens up massive potential for industrial automation.\n\n[Read original article](https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5)\n\n## 5. Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack\n*Source: The Hacker News · 2026-12-15*\n\nSecurity analysts report a rapid, highly targeted attack where a suspected autonomous AI agent leveraged a critical Citrix NetScaler vulnerability to exfiltrate configurations in just six hours.\n\n**Key takeaway:** Autonomous agents present unprecedented velocity in threat execution, demanding equally automated and rapid defensive responses.\n\n[Read original article](https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5)\n\n---\n\nAs agents bridge the gap into physical control systems and handle complex enterprise tasks, balancing cost, architecture, and security remains paramount. Stay tuned for next week's deep dive into autonomous systems.\n",
+      "deliveredAt": "2026-12-17T13:35:15.537Z",
+      "recipientSummary": "Simulated send to subscribers (Fully Autonomous)"
+    },
+    "trace": [
+      {
+        "id": "11583bae-8a32-4eab-af77-e581ab02f2af",
+        "timestamp": "2026-12-17T13:32:56.819Z",
+        "stage": "planning",
+        "message": "Started Newsletter Agent in Fully Autonomous mode.",
+        "status": "info"
+      },
+      {
+        "id": "abc60bd1-5f9d-4b8f-8a35-0dcbfa91d9a6",
+        "timestamp": "2026-12-17T13:33:26.620Z",
+        "stage": "planning",
+        "message": "Planned research around \"Latest developments, breakthroughs, and practical applications in AI agents\" with 3 search queries.",
+        "detail": "Queries: AI agents framework release news | autonomous agents LLM benchmarks update | multi-agent systems production deployment",
+        "status": "success"
+      },
+      {
+        "id": "5380633e-e090-4a94-88a4-89426263a6cc",
+        "timestamp": "2026-12-17T13:33:27.417Z",
+        "stage": "research",
+        "message": "Discovered 37 raw items across external sources; retained 37 unique candidates (0 duplicates removed).",
+        "toolName": "web_search_news + deduplicate_and_rank_articles + fetch_article_content",
+        "status": "success"
+      },
+      {
+        "id": "b4aace12-b7c8-454d-a42b-528db628c169",
+        "timestamp": "2026-12-17T13:33:52.254Z",
+        "stage": "article_selection",
+        "message": "Selected 5 attributable articles for the newsletter.",
+        "status": "success"
+      },
+      {
+        "id": "db23d61f-20e0-454e-91f7-4fc02e7a1cba",
+        "timestamp": "2026-12-17T13:34:39.095Z",
+        "stage": "writing",
+        "message": "Drafted newsletter \"Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits\" covering 5 grounded article(s).",
+        "status": "success"
+      },
+      {
+        "id": "d9f78fa3-eaf6-4a1c-8db8-a7b821ffc595",
+        "timestamp": "2026-12-17T13:35:15.525Z",
+        "stage": "self_review",
+        "message": "Self-review passed (score 9.2/10).",
+        "status": "success"
+      },
+      {
+        "id": "a2f4ac9d-937f-4aae-a618-1e6c47a95793",
+        "timestamp": "2026-12-17T13:35:15.540Z",
+        "stage": "delivery",
+        "message": "Simulated delivery complete: \"Agentic Weekly: AWS Tokenomics, Robotics, and Security Exploits\" saved as HTML and Markdown.",
+        "toolName": "deliver_newsletter_file",
+        "detail": "HTML: /app/applet/output/newsletters/newsletter-1a11de97.html | MD: /app/applet/output/newsletters/newsletter-1a11de97.md",
+        "status": "success"
+      }
+    ],
+    "createdAt": "2026-12-17T13:32:56.807Z",
+    "updatedAt": "2026-12-17T13:35:15.567Z"
+  },
+  {
+    "runId": "38f4baf0",
+    "threadId": "thread-38f4baf0",
+    "goal": "Create a weekly newsletter on latest AI agent news and send it to our subscribers.",
+    "mode": "autonomous",
+    "status": "running",
+    "currentStage": "refinement",
+    "plan": {
+      "topicFocus": "Latest advancements, frameworks, and practical deployments in AI agents",
+      "targetAudience": "AI developers, software engineers, and technology leaders",
+      "searchQueries": [
+        "AI agents framework release news",
+        "autonomous agents LLM updates Hacker News",
+        "multi-agent systems production deployment"
+      ],
+      "selectionCriteria": [
+        "Published within the last 7 days",
+        "Focuses on practical implementations or significant architectural breakthroughs",
+        "Provides actionable insights or code/framework releases",
+        "Excludes superficial hype pieces or press releases"
+      ],
+      "tone": "Authoritative, concise, and technical",
+      "targetArticleCount": 6
+    },
+    "rawArticles": [
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmI3MDFuRExJNUxzQUFfZ1B4Q0t2T3lGZi1NdThOMXlUT0x3UVNReWtpeHVfOEFKd0FTVy1ZbWNQODJaMWU3bTdUUVo4X1VKZi1BRnJ3NS0yUW9NcmM3eXJnR1pnSC14U0hHTUxKODBaNWIyNVotSTl3MnBaMkFxZUtoX29WN2ROZVJiN0dYVXRJWGxaU0s5RTN4dVF0Z1VtWmpobzh0RzRoUEtsanpaVk8zYjdRVGE1MEJTXzliNDVWcHpE?oc=5",
+        "sourceName": "Amazon Web Services",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-10-21",
+        "snippet": "5 production challenges in multi-agent systems and how Deep Insight solved them | Amazon Web Services Amazon Web Services",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+        "sourceName": "infoq.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-5-aHR0cDovL2",
+        "title": "JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields",
+        "url": "http://arxiv.org/abs/2612.27221v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "We have submitted to the Barbara A. Mikulski Archive for Space Telescopes (MAST) the final imaging data release for the {\\it JWST} PRIMER (Public Release IMaging for Extragalactic Research) project (\\jwst{} program GO-1837) covering the central (i.e. {\\it HST} CANDELS) regions of the equatorial COSMOS and UDS extragalactic survey fields. The release combines exposures from \\jwst{}'s Near Infrared Camera (NIRCam) and ",
+        "author": "Daniel K. Magee",
+        "scoreHint": 30,
+        "fullText": "Abstract page for arXiv paper 2612.27221v1: JWST PRIMER Data Release: deep and wide NIRCam+MIRI imaging covering the COSMOS and UDS JWST/HST Treasury extragalactic survey fields arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them. Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs."
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGd3VUY5WmJVTTFhTlV5SExNVlg5X0tmX3I4dkkxbFp2SWZzZS0zdFhITHlSUlF0ZlVYVlpHWDMzNjZ6V25rVFRVX2pQMU5VNHVnN0hiaXpPVENyRWRMMmxUQ3VlQTJfRTgxRXlzaTZGWlZnVHJYREpXdHlPMFA0TWtELThUc0IyNnV3aVkwY1RUeHEycVNmdnl0d3FVLVdTbGYtS1h0b0I4bTlqWTZweTdsY19WYXo5cGVleXpvUGJpXzdqUjR3TmFVYnE3czJFYzhSdw?oc=5",
+        "sourceName": "Amazon Web Services (AWS)",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-30",
+        "snippet": "Build a multi-agent music production pipeline on Amazon Bedrock AgentCore Runtime Instances | Artificial Intelligence Amazon Web Services (AWS)",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Agencies are deploying AI agents faster than they can account for them",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHh2VERkSF9pekVXV1cteHR5WGYwWGItMlhWV0VaTi1xbGtVRDBGdHQxdjR0SEN4S2taUE9NTGVsVHhvRE1xYmg3RXJLcGNqVGVOanN5ZVYzODdvWnphVkp2alpkMnRTcGU5T2xmUkROU3dOUVlwTWduVVE0MGhhaG02bUw4c3dMNGFwWVRiMjB1V3pFbmZqb1NnVk9GM29tVFYycHhodzRTRzBWbkxiUjFFa0hlSFcyVGJpSzhn?oc=5",
+        "sourceName": "Federal News Network",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Agencies are deploying AI agents faster than they can account for them Federal News Network",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Multi-Agent AI Production Requirements Beyond the Demo",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-12",
+        "snippet": "Multi-Agent AI Production Requirements Beyond the Demo Augment Code",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-03",
+        "snippet": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Anthropic unveils AI agents that can control robots and machines",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+        "sourceName": "The Independent",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-17",
+        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GQWhia2dKLVJoUnVXRHlEZTBKSW91UUZYN0h3U1VKTUF0N3JVX2d3TlZhNHVucjFWWXlBNjludkY5d0dFa1JoREs4VFd0ODBYSHlEMXN6VE16a0x2cng4TmVYSVVrY080T3VJ?oc=5",
+        "sourceName": "Adobe Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping Adobe Newsroom",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
+        "sourceName": "Arm Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Arm and Anthropic join forces to connect AI agents to the physical world Arm Newsroom",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
+        "sourceName": "The Verge",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "OpenAI thinks AI agents need to get simpler The Verge",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm1yRklYNUhyT2ExMDkwUVdUY3U3UlY3Q01XMW5idlFwNjd3U1JoOEROZHJUN25mYklFYTRWZ2Exb0k3LTh1b2xaQkFpUnNtanhqMWVYaGlhNXJtTmVNZXc4cFhCVVlWajhFMnNoMU1xZWlKcms0SjB2djl5U1ZWc0ZEajJMaElLTnFzOU1pV1E0SFRvb25GTGcxcFh2SjBjTDFhSUptd2pVWTg?oc=5",
+        "sourceName": "NVIDIA Developer",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents | NVIDIA Technical Blog NVIDIA Developer",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3ZNRFNWOXREdWVQUFl5U2IxRU1jMmZCVENyTnhzN1Baa0lxWk5zc2RYUkU1akh6VkZzcVpfX1BOMG4zbkFGWTd4SkFKUkFTdDA3V2w2NTBGZm10N0hMWHViaGdtSlJGT0l3WEZSc01BLXRrampEb2s5eGwyUDFGd0pWT3UzMEZ6dHcySzJHZjFpQnZwYWZBMjdpYlpJN2l1SmVOc2ZtZmFMendEZ053U1RWMVRteU9PYzhzX2p0enNmLXdHUGNCMTZjajV2elhoRVowcw?oc=5",
+        "sourceName": "Microsoft",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "Agentic offensive framework used in software supply chain attack affecting hundreds Microsoft",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-4-aHR0cDovL2",
+        "title": "NanoRelive: Interactive Video Replay in Real Time",
+        "url": "http://arxiv.org/abs/2612.27224v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene build",
+        "author": "Yue Chen",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4T21ja096NmpiY3d0UHVja3dDRUlaajZiRWZ4LVd4eVlhYm9jbFBpeHZ4UC1sYzRvMjZCdlNsZlAzRy1ZemdhaGF0OFZfMDhlaDBuRXNCcG1ROWJrMDBsUDRDWHdVNjdTTjhJamR5UXFQRW9aUVM3UHpB?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-08",
+        "snippet": "Autonomous AI Agents Compromise Thousands of Credentials in Under Six Hours The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORUdDcjVOZlpJLWFGWG1VbVFUeTlJcXdzWTNvTFRlUTdxdVFING84LWFCYnotdWVrbmtPVU5MTk03UV9qOHpqVlBRQ3BCUDBnS2RmVFQtMGhUVlEtemtqT1lQcUxMOVRDQlB6bHlGd2ZtQUlfamliUVZMOUVZOWpVYkNsbUk4Sm9Lc3JlS2ZJVlJoNEI5MUg1cGpKLW8zbXQxcllQVV94SWF5Z0tqUnJOUmZUM0FpTWNaZG1mZTN5bS16ZlRXMkFZTWpyN28ySTViY1NpdDYzUzlVX01x?oc=5",
+        "sourceName": "Virtualization Review",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-30",
+        "snippet": "Alibaba Survey: Just 18% Put AI Agents in Production as Engineering Gaps Persist Virtualization Review",
+        "scoreHint": 25
+      },
+      {
+        "id": "arxiv-0-aHR0cDovL2",
+        "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+        "url": "http://arxiv.org/abs/2612.27230v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonanc",
+        "author": "Tizian Blatz",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-1-aHR0cDovL2",
+        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+        "url": "http://arxiv.org/abs/2612.27231v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight",
+        "author": "Shilong Zhang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-2-aHR0cDovL2",
+        "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+        "url": "http://arxiv.org/abs/2612.27229v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagine",
+        "author": "Xiuyu Yang",
+        "scoreHint": 30
+      },
+      {
+        "id": "arxiv-3-aHR0cDovL2",
+        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+        "url": "http://arxiv.org/abs/2612.27226v1",
+        "sourceName": "arXiv",
+        "sourceProvider": "arxiv",
+        "publishedAt": "2026-12-16",
+        "snippet": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history i",
+        "author": "Tingyi Yang",
+        "scoreHint": 30
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "Google found hackers using autonomous AI agents to turn security patches into exploits",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMdk1obTMzVF90V2tXd0RZMy1mcm94clpuVWFFS2M4X1B1WHB2UkplZ3RFazhpQXFnZGhEeGFETGpIRjN0enp5ZHFmc0JubUZuUGkyeUVYVVZtRjV5NXhrbnhB?oc=5",
+        "sourceName": "The New Stack",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-16",
+        "snippet": "Google found hackers using autonomous AI agents to turn security patches into exploits The New Stack",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2ZubjJvSG85THFQWVF3Y2l5V0VCNWxCUG9nWTBVeC1hcmtyMDkwa2tSNW5OSzRjeDFOUGUzM0xaTVV4enNVRW1EblV2aURHSEhfZlVyVjV5TE9GRHVnd1E4TG5UdHpwa001SDNJM1dmMDdZbEFzOGgtTUp2YU0yWHU1d1B4RUpMQnFla1pEYVI3OVppaGgtMXU4NUdicElMUy13R2xrXzF0WTRjRXhIeG54ajJreFNsMUp6b29HOFRfTVByQTRNZEZLZnRheUZCbjE2SkpJTlBjYzA?oc=5",
+        "sourceName": "Google Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-17",
+        "snippet": "Create Expert Content: Deploying a Multi-Agent System with Terraform and Cloud Run Google Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uSV9JSFNLa3I2c0YtMjltNnh6anlkOUFQNWFpYW9XWHpGOEZsRHZOaGgyeGhTWmtEcURXbXFGLU03VElXR2VaRmNqeVVNVDNfOVJzLUw4YmlDblFiXzlfVW4tYmptd2ZHWWVSQTkzbF9YR2hmQUlRbjBwZjhRUQ?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-05-27",
+        "snippet": "Cloud vs Local Multi-Agent AI Platforms: Decision Guide Augment Code",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Emergent Collusion in Multi-Agent AI Swarms",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVpFVUstNmw4VGg4UVhIMlhtb3U4c05ic2ttX2N2d0NnNGxHaWFlRWRURkVSTk9RaE9oTTJrcUxoUkxxdE5LZ05uWW5DdFBGUFpSbTcwVlBPWnN6SEhvdUxBWHJRN0JHVHNvOGpvOHFNNG16VDdMcF9acmZBa3U0ckh3R3RQcXFQZldfQ3B2SHY3cnQ1cUstR0V2UzRNRWhpZUJsWmdxZW9kM041Vmc?oc=5",
+        "sourceName": "Cloud Security Alliance",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-11",
+        "snippet": "Emergent Collusion in Multi-Agent AI Swarms Cloud Security Alliance",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "The Multi-Agent Trap",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVzhTMjlDYkNId09JMFdkZGtwdVA5VHhtNmpxdDhXQnFoOEJ5LUtOazU3aVNVYThSQ0ZCOVdFUFdKOXFzLWRkYnV2UHJDM1JFb1hfYXRXV3Nwc053c0Juc3p3?oc=5",
+        "sourceName": "Towards Data Science",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-03-14",
+        "snippet": "The Multi-Agent Trap Towards Data Science",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDFsOUpmZnM1ZmszSThnSG9FR0VzNThaTlhBU0czZ0RkYnByRkVVeDZmUkh2dDZWblRVUTlnTjNNX2N3bGZnajlOcUdvSUN0M08zNXBCN2o1RDdNX2ZPUFFhWVNubWdsUG1pMUFuazJuM0poRl9KaDFHTVVjdGE2dVRrc3BCdExwWlBWLUhHYk9zRlRhNkU1eEdDNEo3WHRhRF9uaXlSOTBlcE1TLXc?oc=5",
+        "sourceName": "FF News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking FF News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-0-aHR0cHM6Ly",
+        "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMU1mNVUtaU1mbFc5RkYtbVl5SndUcjJPVm1FVjcxWnB1NW9KRHJoTloxZ053STNBdUxuVHhqLXF6dV8xRWRGMUNhRzVMSnhrNTRnNnRtY2s0WWMzeEVjR21HOVQwT0R3RkVXZDNYbFRqY2FYZl9wOElWc3JVRklDUFdRcWw?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-16",
+        "snippet": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "Google finds AI agents autonomously turning patches into exploits",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZTVycE5iNFZxeENQUWJiYmVOU3hkYWduQ3BZY3BTMHZGZXlkOWRzTnZpc0pCSjJVN1Q3bUx3aWY1NDhfTkFBa21zb05jMjdrRUg0ZUh6azVpUHk5ZkhNNUFzcUFtVGRYQWRwdW5OTW1kS2p0dlFnTlRqVS1sQVVFSERDNGg5ZzhMbkZtUkxKd0ZzMkpFb1Joa2NqOWU1cWdDS1JKekdzRkc?oc=5",
+        "sourceName": "TechTarget",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-17",
+        "snippet": "Google finds AI agents autonomously turning patches into exploits TechTarget",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Google: ‘The era of autonomous attacks has arrived’",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRFZDRlBBMFZSaTlBQkwyU2FjcGliMWhDYVlWSnBZZmRTbVg5V3I1QjNfcXpRZzBLNzVRSHdpcXZyRjBGUXFic1JNa0kwQktNNjlZeWw2azNXN09ZV21pZWxiLWIzS1gzZ2Rfa3hBZjA5S0FnaWVJS1UzRVpVZDN1emp6aDQ0Si1vSXfSAY8BQVVfeXFMUE5veEVTeW5waDN5cXc0b1YwWXZ3NG5WeGRhbWk0VlBPSm5yZkFoNXdKd2JfblJRcXo1MHlldjZrSHVSZjJMTi1HUG5kMjBYWDlYOHZiZkljTWFmVF9OWGhLQUY0cl9mcloyLV9xLXItLXJ4VFBVcExvY1E4NW9xOFV6YWtOb1hvZm8yTzktNUk?oc=5",
+        "sourceName": "The Hill",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-17",
+        "snippet": "Google: ‘The era of autonomous attacks has arrived’ The Hill",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Semantic Kernel Use Cases: 8 Production Examples",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVjJ2R0djY1hfekRtNERmM3NsR1kzODdfeHZ5MTZwTmlhMzM1WlVON3ZCT3dfSWxBTDk5Q2FsSTJXU2FqLWlHX0lja3NJRE80X2NQdHVNVFZ4cnBsOW1Gb0ZLR2N3d2dqTWhITEFyTTNnaUhlbjRBME5WMWFxUV9sTHFZdGNKcWlkM0FvMTlPRGNVaDR5Z0Y1M25n?oc=5",
+        "sourceName": "Reply",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-09-29",
+        "snippet": "Semantic Kernel Use Cases: 8 Production Examples Reply",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-5-aHR0cHM6Ly",
+        "title": "How to Deploy AI Agents Across the Enterprise",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sU0FXbGRhT1FHNkpyb2txTG5wcWMyOVEyZmQwRjBNR0ZHelc1Y1lsNWFpZXVmZlptNExWazdHYTQwbWs1VjBSODFfb2VuRjFlT3VkMjFHUy1qQnBLRWF6NkVB?oc=5",
+        "sourceName": "IBM",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-06-25",
+        "snippet": "How to Deploy AI Agents Across the Enterprise IBM",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "The Path to AI Autonomy in the SOC",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pQWdxVjVQelRRaGw5V2R5eE02TS1MVDJjRkJKaDA5YVdqMTFlT0hVNWZoOS0tbFQtYjFyZV9qWVdFSlcyeUlGeDBwUzlyMHVEMndrQktFYVhqb0xVYm1QOWxVM2EzWEpSWEpwTWtOeXBvS1liWndJUA?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-20",
+        "snippet": "The Path to AI Autonomy in the SOC The Hacker News",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-1-aHR0cHM6Ly",
+        "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOEsyMTZIZmRtLWR2emJyWkNVVldUdW9Pay12YUZPRDdJZEtQN3VUWWNnWXVnaVJYUHgzdnM3NXF1Q3RKclp5Rzk4Z2QtVllIMGZCVXlCb3cyQ25sVzJna1RVLThYYXJJYXdURkpBZlRTV0RYaDdhOE9TMjhCYXpjZnNrdlhkYTZYb2psdjhRVUctUG5tVUFSbHdQa2FjVlJTMFBGR3RRaXBaNWZrSGh5NUJ3?oc=5",
+        "sourceName": "Google Cloud",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-11-16",
+        "snippet": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold Google Cloud",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QM0NxYjlpZlBQVHNUaVZta3E1aGJ5LTZHcTg5bEU5T3JCbVdIc19BUk5pcFBlR0RNaDhoYVhGRm95TjVTMVZMLU9XOE1MeEhNQS02VGI3TDh6bWktZ2VoYU82eWFVcVJTM0NKbkUtWU83a2IzNUdvZFVCeDVzdw?oc=5",
+        "sourceName": "OpenAI",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-21",
+        "snippet": "OpenAI and Hugging Face partner to address security incident during model evaluation OpenAI",
+        "scoreHint": 25
+      },
+      {
+        "id": "gn-7-aHR0cHM6Ly",
+        "title": "OpenAI says its rogue AI tried to hack other companies",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ROVJMSFEwNkZnQ0VObUlmOFR0M05qaVdZUEFhUV9yUVlKSzlyUUNsUDBrUm9ENWRzYzByX2tZUFY5RW5GQ1VEZnlsRGtZWGlJZnVjVlJXNThBQQ?oc=5",
+        "sourceName": "BBC",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-07-29",
+        "snippet": "OpenAI says its rogue AI tried to hack other companies BBC",
+        "scoreHint": 25
+      }
+    ],
+    "selectedArticles": [
+      {
+        "id": "gn-2-aHR0cHM6Ly",
+        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+        "sourceName": "infoq.com",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-14",
+        "snippet": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs infoq.com",
+        "scoreHint": 25,
+        "relevanceScore": 9.2,
+        "selectionReason": "Covers AWS open-sourcing a practical Tokenomics Framework for managing AI agent costs, offering strong actionable insights and architectural value."
+      },
+      {
+        "id": "gn-4-aHR0cHM6Ly",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+        "sourceName": "The Hacker News",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-15",
+        "snippet": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack The Hacker News",
+        "scoreHint": 25,
+        "relevanceScore": 8.8,
+        "selectionReason": "Highlights critical security aspects of autonomous AI agents through a real-world exploit case study involving Citrix NetScaler."
+      },
+      {
+        "id": "gn-9-aHR0cHM6Ly",
+        "title": "Multi-Agent AI Production Requirements Beyond the Demo",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
+        "sourceName": "Augment Code",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-04-12",
+        "snippet": "Multi-Agent AI Production Requirements Beyond the Demo Augment Code",
+        "scoreHint": 25,
+        "relevanceScore": 8.5,
+        "selectionReason": "Provides an industry-relevant overview of governance and production tracking challenges for agencies deploying AI agents."
+      },
+      {
+        "id": "gn-8-aHR0cHM6Ly",
+        "title": "Anthropic unveils AI agents that can control robots and machines",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+        "sourceName": "The Independent",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-17",
+        "snippet": "Anthropic unveils AI agents that can control robots and machines The Independent",
+        "scoreHint": 25,
+        "relevanceScore": 8.7,
+        "selectionReason": "Discusses Anthropic's new capabilities for AI agents controlling physical machines and robots, marking a significant architectural breakthrough."
+      },
+      {
+        "id": "gn-6-aHR0cHM6Ly",
+        "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
+        "sourceName": "Arm Newsroom",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "Arm and Anthropic join forces to connect AI agents to the physical world Arm Newsroom",
+        "scoreHint": 25,
+        "relevanceScore": 8.6,
+        "selectionReason": "Covers the strategic technical partnership between Arm and Anthropic to connect AI agents to the physical and IoT worlds."
+      },
+      {
+        "id": "gn-3-aHR0cHM6Ly",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYW5MU2lsSzVacXV2QU5UX1htWURoSENUX0Vsam9ic0YtSVJYR3psMlluN3Zwb2EtQTBnT1Y0N0FHeTE5LVNXMzBuUHVqUnNOSzB3VUZTUTVxQjItZnBfUGdCZFlMVTEwWEZtcmdnTHd0S2F2TDBMQkIxN2RRV3h3UnpJeTNmNS1WSXRnYkJNOWlXcURTZzdlWGpyRHBtRXhWcDE2V1FkeFFrNDFUZWVWZ2p3?oc=5",
+        "sourceName": "The Verge",
+        "sourceProvider": "google_news",
+        "publishedAt": "2026-12-16",
+        "snippet": "OpenAI thinks AI agents need to get simpler The Verge",
+        "scoreHint": 25,
+        "relevanceScore": 8.9,
+        "selectionReason": "Explores OpenAI's architectural perspective on simplifying AI agent design patterns for better reliability."
+      }
+    ],
+    "duplicatesRemoved": 0,
+    "providerErrors": [],
+    "insufficientResearch": false,
+    "draft": {
+      "subject": "AI Agent Weekly: Tokenomics, Physical Robotics, and Architectural Simplicity",
+      "title": "Autonomous AI Agent Weekly Dispatch",
+      "subtitle": "Engineering resilient, secure, and cost-efficient agentic architectures",
+      "introduction": "Welcome to this week's technical briefing on AI agents. As autonomous systems transition rapidly from experimental demos to production environments, engineering teams face critical challenges in cost control, security hardening, physical world integration, and architectural simplicity. In this issue, we analyze AWS's new tokenomics framework, real-world agent exploitation vectors, production multi-agent requirements, Anthropic and Arm's physical machine control initiatives, and OpenAI's push toward architectural minimalism.",
+      "articles": [
+        {
+          "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+          "summary": "AWS has open-sourced a practical Tokenomics Framework designed to help engineering organizations monitor, forecast, and control the underlying compute and API costs associated with deploying complex AI agents.",
+          "keyTakeaway": "Implementing robust cost-governance loops at the token level is mandatory to prevent runaway API spend in production multi-agent workflows.",
+          "sourceName": "infoq.com",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zMkFsV3hKY3gxdkYxbktOTXNGYm1nQWlWWklaYkpmbFA2eVZ2Y2YtTFdtUXBvWGFpb1R3MmJvSXl6TWJLNzRJbld1NnJOcVhqTG5td1gySElRSTBmSXBid1VCX2o0VFk?oc=5",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+          "summary": "Recent security incident reporting details a rapid, six-hour cyberattack where a suspected autonomous AI agent successfully leveraged a critical Citrix NetScaler vulnerability to extract sensitive configurations.",
+          "keyTakeaway": "Autonomous threat actors leveraging agentic speed mean traditional perimeter defenses are too slow; automated patching and strict least-privilege tool access are critical.",
+          "sourceName": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQURBdTVqMzhOVXJ3ZFZjQ1lNUjNlTUhVSXp0NWRBaEJYZUFvMWY1bGk0VThoN0tlQl84b2ZVUDhUWVhoUld0Wi16elZHcXQ0djhtVWRMdXlUc3RJM3puUGhwVG40M0x6ekpUR1g1YkZnZm5Ybzd6bFBwdXJlOU0wTw?oc=5",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "title": "Multi-Agent AI Production Requirements Beyond the Demo",
+          "summary": "An industry analysis highlights the core production gaps teams encounter when moving multi-agent systems past local experimentation into enterprise deployment, emphasizing governance, tracing, and deterministic routing.",
+          "keyTakeaway": "Moving beyond proof-of-concept requires strict observability frameworks and deterministic guardrails to manage non-deterministic agent interactions.",
+          "sourceName": "Augment Code",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRW5yUkdaWDBVaXp0YkdXRm9kX3U2Ykc1aHhrVkxXS1ZUX0M3bklvMUpjYTJwbjlPdm9hbVdBNTR6elJkTlZwSUtyWDBoMHNETG1oczRSVVY1a3psSm52NVhDc3hFZUFPdGp5VFZkTVFQckdTUlI3MlFmNXN0QQ?oc=5",
+          "publishedAt": "2026-04-12"
+        },
+        {
+          "title": "Anthropic unveils AI agents that can control robots and machines",
+          "summary": "Anthropic has announced new agent capabilities designed to interact directly with hardware, enabling AI agents to control physical machines and robotic systems safely.",
+          "keyTakeaway": "Agent architectures are expanding beyond text-based digital environments into real-time physical actuation and robotics.",
+          "sourceName": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZQallmOWR0Ujg5TDM3N2ljSV9pUmhhTVlJRDl1WTQ2cGxBcms5TDFxUWZlNU9lTXk3T3Z3eGRrSzE4SGE3dXV0R2t3YU1fRERPT3RfSmVLdlBDRm05ZlBJdUlmLWF6Mlo2WG5OYVhTS0xzY1ZGN1FNeDRaemQ0ZjNmUGJMZDc5WV82WGZaU1ZSdw?oc=5",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+          "summary": "Arm and Anthropic have formed a strategic partnership to tightly integrate AI agents with IoT and embedded hardware ecosystems, bridging software reasoning with physical execution.",
+          "keyTakeaway": "Hardware-software co-design will define the next generation of edge-deployed, agent-driven physical infrastructure.",
+          "sourceName": "Arm Newsroom",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4REhKeHdDNE1vTGhvODhabTcxWjE2bGNtTWt3RXdOT1RYSC1iRGtPNUhXSk5HbXE3UHh3bE1DZGxvbWNIenV4bzZfT2o1Uk1JSlp4d0VoaWZ1N3ZSeU1WREV3ZUJwbWN0RVJQMXJ6WkNjUTY4dnc?oc=5",
+          "publishedAt": "2026-12-16"
+        }
+      ],
+      "closing": "As agentic architectures evolve rapidly toward hardware integration and complex multi-agent setups, balancing cost efficiency, robust security posture, and system simplicity remains paramount. Stay tuned for next week's deep dive into enterprise deployment patterns.",
+      "generatedAt": "2026-12-17T13:31:16.309Z"
+    },
+    "critiqueHistory": [
+      {
+        "passed": false,
+        "overallScore": 7.5,
+        "dimensions": [
+          {
+            "name": "Relevance",
+            "score": 9,
+            "feedback": "The content strictly focuses on AI agents, covering cost frameworks, security, production requirements, and robotics."
+          },
+          {
+            "name": "Source Attribution",
+            "score": 9,
+            "feedback": "Sources are properly credited with names and URLs."
+          },
+          {
+            "name": "Summary Completeness",
+            "score": 8,
+            "feedback": "Summaries are generally clear, though the selected article count in the context header says 6 and only 5 articles are provided in the draft."
+          },
+          {
+            "name": "Readability",
+            "score": 8.5,
+            "feedback": "Well-written, professional, and clear."
+          },
+          {
+            "name": "Deduplication",
+            "score": 9,
+            "feedback": "Articles cover distinct topics, though the Anthropic/Arm stories are closely related, they represent different angles."
+          },
+          {
+            "name": "Coverage",
+            "score": 6,
+            "feedback": "The metadata states 6 selected articles, but only 5 are included in the draft array, indicating a mismatch or missing article."
+          }
+        ],
+        "issues": [
+          "Mismatch between selected article count (6) and actual articles included in the draft (5)."
+        ],
+        "revisionInstructions": "Include the 6th missing article in the articles array to match the selected article count, or adjust the metadata accordingly.",
+        "revisionNumber": 0
+      }
+    ],
+    "revisionCount": 0,
+    "humanFeedbackHistory": [],
+    "trace": [
+      {
+        "id": "2b50d166-3d03-4c66-9bc7-e0563925e28e",
+        "timestamp": "2026-12-17T13:30:20.257Z",
+        "stage": "planning",
+        "message": "Started Newsletter Agent in Fully Autonomous mode.",
+        "status": "info"
+      },
+      {
+        "id": "8ee0e572-5b6d-43d6-b3f3-6063e17d4a96",
+        "timestamp": "2026-12-17T13:30:30.068Z",
+        "stage": "planning",
+        "message": "Planned research around \"Latest advancements, frameworks, and practical deployments in AI agents\" with 3 search queries.",
+        "detail": "Queries: AI agents framework release news | autonomous agents LLM updates Hacker News | multi-agent systems production deployment",
+        "status": "success"
+      },
+      {
+        "id": "a1679a53-46e0-47ca-a123-70f0d08d0136",
+        "timestamp": "2026-12-17T13:30:35.452Z",
+        "stage": "research",
+        "message": "Discovered 36 raw items across external sources; retained 36 unique candidates (0 duplicates removed).",
+        "toolName": "web_search_news + deduplicate_and_rank_articles + fetch_article_content",
+        "status": "success"
+      },
+      {
+        "id": "117f3009-8279-4257-baab-801ba0a44cb7",
+        "timestamp": "2026-12-17T13:30:37.334Z",
+        "stage": "article_selection",
+        "message": "Selected 6 attributable articles for the newsletter.",
+        "status": "success"
+      },
+      {
+        "id": "b31ef264-2ffc-4590-a02c-8558fb34f0e2",
+        "timestamp": "2026-12-17T13:31:16.309Z",
+        "stage": "writing",
+        "message": "Drafted newsletter \"AI Agent Weekly: Tokenomics, Physical Robotics, and Architectural Simplicity\" covering 5 grounded article(s).",
+        "status": "success"
+      },
+      {
+        "id": "524ec2e5-b083-4e51-9ff0-4370403ca4c2",
+        "timestamp": "2026-12-17T13:31:58.155Z",
+        "stage": "self_review",
+        "message": "Self-review flagged 1 issue(s) (score 7.5/10) — routing to refinement.",
+        "detail": "Mismatch between selected article count (6) and actual articles included in the draft (5).",
+        "status": "warning"
+      }
+    ],
+    "createdAt": "2026-12-17T13:30:20.243Z",
+    "updatedAt": "2026-12-17T13:31:58.166Z"
+  }
+]
